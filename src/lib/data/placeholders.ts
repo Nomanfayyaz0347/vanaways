@@ -265,6 +265,30 @@ export const PLACEHOLDER_NEWS: NewsArticle[] = [
 export const PLACEHOLDER_REVIEWS: Review[] = [
   {
     id: 1,
+    name: 'Michael Osinegaje',
+    rating: 5,
+    date: '31 October 2025',
+    text: 'Vanaways is really good. I can never describe them as the delivery can\'t be smoother than it was. Those guys are professional and I will use them time they help me...',
+    avatar: 'https://placehold.co/80x80/e5e5e5/666666?text=MO',
+  },
+  {
+    id: 2,
+    name: 'John Owens',
+    rating: 5,
+    date: '7 Jan 2025',
+    text: 'The whole service from start to finish I can fault it. We went to the vehicle that I wanted. Within 2 weeks the hire vehicle was sourced and delivered into me so well out of the logistics and taking care of me...',
+    avatar: 'https://placehold.co/80x80/e5e5e5/666666?text=JO',
+  },
+  {
+    id: 3,
+    name: 'Charles B',
+    rating: 5,
+    date: '30 May 2025',
+    text: 'I recently bought a new Ranger Platinum from Vanaways. Ideal! With Chris Bowers who talked right through the whole process really straight forward as hell me as I would highly recommend as all look forward to...',
+    avatar: 'https://placehold.co/80x80/e5e5e5/666666?text=CB',
+  },
+  {
+    id: 4,
     name: 'David Thompson',
     rating: 5,
     date: '2 weeks ago',
@@ -272,7 +296,7 @@ export const PLACEHOLDER_REVIEWS: Review[] = [
     avatar: 'https://placehold.co/80x80/e5e5e5/666666?text=DT',
   },
   {
-    id: 2,
+    id: 5,
     name: 'Emma Wilson',
     rating: 5,
     date: '1 month ago',
@@ -280,20 +304,12 @@ export const PLACEHOLDER_REVIEWS: Review[] = [
     avatar: 'https://placehold.co/80x80/e5e5e5/666666?text=EW',
   },
   {
-    id: 3,
+    id: 6,
     name: 'James Brown',
     rating: 5,
     date: '3 weeks ago',
     text: 'Best van dealer I\'ve dealt with. Transparent pricing, no hidden fees, and excellent after-sales support. Would definitely use again.',
     avatar: 'https://placehold.co/80x80/e5e5e5/666666?text=JB',
-  },
-  {
-    id: 4,
-    name: 'Sophie Clarke',
-    rating: 4,
-    date: '2 months ago',
-    text: 'Good experience overall. The van arrived on time and exactly as described. Very happy with my purchase.',
-    avatar: 'https://placehold.co/80x80/e5e5e5/666666?text=SC',
   },
 ]
 

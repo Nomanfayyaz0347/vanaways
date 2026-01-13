@@ -2,6 +2,10 @@ import Link from 'next/link'
 import Image from 'next/image'
 import { Button } from '@/components/ui/button'
 import { VanCard } from '@/components/shared/VanCard'
+import { ReviewsSection } from '@/components/shared/ReviewsSection'
+import { ManufacturersGrid } from '@/components/shared/ManufacturersGrid'
+import { ContactAboutSection } from '@/components/shared/ContactAboutSection'
+import { VanCategoriesSection } from '@/components/shared/VanCategoriesSection'
 import { Star, Truck, Package, RefreshCw, Calendar } from 'lucide-react'
 import {
   PLACEHOLDER_VANS,
@@ -121,6 +125,9 @@ export default function Home() {
         </div>
       </section>
 
+      {/* Van Categories Section */}
+      <VanCategoriesSection />
+
       {/* Latest News Section */}
       <section className="py-16 md:py-24 bg-white">
         <div className="container mx-auto px-4">
@@ -159,39 +166,14 @@ export default function Home() {
         </div>
       </section>
 
+      {/* Van Manufacturers Grid Section */}
+      <ManufacturersGrid manufacturers={manufacturers} />
+
+      {/* Contact & About Section */}
+      <ContactAboutSection />
+
       {/* Reviews Section */}
-      <section className="py-16 md:py-24 bg-gray-50">
-        <div className="container mx-auto px-4">
-          <h2 className="text-3xl md:text-4xl font-bold text-center mb-12 text-gray-900">
-            What Our Customers Say
-          </h2>
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
-            {reviews.map((review) => (
-              <div key={review.id} className="bg-white rounded-lg p-6 shadow-md">
-                <div className="flex items-center gap-1 mb-4">
-                  {[...Array(review.rating)].map((_, i) => (
-                    <Star key={i} className="w-5 h-5 fill-yellow-400 text-yellow-400" />
-                  ))}
-                </div>
-                <p className="text-gray-700 mb-4 text-sm">{review.text}</p>
-                <div className="flex items-center gap-3">
-                  <Image
-                    src={review.avatar}
-                    alt={review.name}
-                    width={40}
-                    height={40}
-                    className="rounded-full"
-                  />
-                  <div>
-                    <p className="font-semibold text-sm text-gray-900">{review.name}</p>
-                    <p className="text-xs text-gray-500">{review.date}</p>
-                  </div>
-                </div>
-              </div>
-            ))}
-          </div>
-        </div>
-      </section>
+      <ReviewsSection reviews={reviews} />
 
       {/* Newsletter Section */}
       <section className="relative py-16 md:py-24 bg-gradient-to-r from-[#0047AB] to-[#003d8f] text-white overflow-hidden">
