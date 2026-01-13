@@ -1,7 +1,7 @@
 # Project Context for Claude Code
 
 ## Current State
-- Next.js 14 initialized with App Router
+- Next.js 16 initialized with App Router
 - TypeScript enabled
 - Tailwind CSS configured
 - Shadcn/UI installed
@@ -30,7 +30,7 @@ All mock data goes in: `src/lib/data/placeholders.ts`
 
 ## Testing Process
 After each component:
-1. Run `npm run dev`
+1. Run `bun dev`
 2. Check http://localhost:3000
 3. Test mobile responsive
 4. Verify matches original site
