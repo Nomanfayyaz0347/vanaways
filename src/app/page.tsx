@@ -194,23 +194,66 @@ export default function Home() {
       </section>
 
       {/* Newsletter Section */}
-      <section className="py-16 md:py-24 bg-gradient-to-r from-[#E31E24] to-[#C41A1F] text-white">
-        <div className="container mx-auto px-4">
-          <div className="max-w-3xl mx-auto text-center">
+      <section className="relative py-16 md:py-24 bg-gradient-to-r from-[#0047AB] to-[#003d8f] text-white overflow-hidden">
+        {/* Decorative circles */}
+        <div className="absolute top-1/2 right-10 md:right-32 -translate-y-1/2 w-64 h-64 md:w-96 md:h-96 border-4 border-dashed border-white/30 rounded-full" />
+        <div className="absolute top-1/2 right-20 md:right-48 -translate-y-1/2 w-32 h-32 md:w-48 md:h-48 border-4 border-dashed border-white/30 rounded-full" />
+
+        {/* Paper plane graphic */}
+        <div className="absolute bottom-0 right-0 md:right-20 w-48 h-48 md:w-72 md:h-72 opacity-80">
+          <svg viewBox="0 0 200 200" className="w-full h-full">
+            <path
+              d="M 10 190 L 180 20 L 120 90 L 180 100 L 10 190 L 60 110 Z"
+              fill="#FF6B6B"
+              stroke="#E85D5D"
+              strokeWidth="2"
+            />
+          </svg>
+        </div>
+
+        <div className="container mx-auto px-4 relative z-10">
+          <div className="max-w-2xl">
             <h2 className="text-3xl md:text-4xl font-bold mb-4">
-              Stay Updated with Latest Van Deals
+              Subscribe to Our Newsletter
             </h2>
-            <p className="text-xl mb-8 text-white/90">
-              Subscribe to our newsletter for exclusive offers and news
+            <p className="text-lg mb-8 text-white/90">
+              Stay updated on the latest van deals, exclusive offers, tips and guides. Subscribe to the Vanaways newsletter for all things van, straight to your inbox.
             </p>
-            <form className="flex flex-col sm:flex-row gap-4 max-w-xl mx-auto">
-              <input
-                type="email"
-                placeholder="Enter your email address"
-                className="flex-1 px-6 py-4 rounded-lg text-gray-900 focus:outline-none focus:ring-2 focus:ring-white"
-              />
-              <Button type="submit" size="lg" className="bg-white text-[#E31E24] hover:bg-gray-100 px-8">
-                Subscribe
+            <form className="bg-white rounded-lg p-6 md:p-8 space-y-4 shadow-lg">
+              <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                <input
+                  type="text"
+                  placeholder="Name *"
+                  className="px-4 py-3 rounded-md bg-gray-100 text-gray-900 placeholder:text-gray-500 focus:outline-none focus:ring-2 focus:ring-[#E31E24] focus:bg-white border border-gray-200"
+                  required
+                />
+                <input
+                  type="email"
+                  placeholder="Email Address *"
+                  className="px-4 py-3 rounded-md bg-gray-100 text-gray-900 placeholder:text-gray-500 focus:outline-none focus:ring-2 focus:ring-[#E31E24] focus:bg-white border border-gray-200"
+                  required
+                />
+              </div>
+              <div className="flex items-start gap-2">
+                <input
+                  type="checkbox"
+                  id="privacy-consent"
+                  className="mt-1 w-4 h-4 rounded border-gray-300 text-[#E31E24] focus:ring-[#E31E24]"
+                  required
+                />
+                <label htmlFor="privacy-consent" className="text-sm text-gray-700">
+                  I have read and understand Vanaways{' '}
+                  <Link href="/legal/privacy-policy" className="text-[#E31E24] hover:underline font-medium">
+                    Privacy Policy
+                  </Link>
+                </label>
+              </div>
+              <Button
+                type="submit"
+                size="lg"
+                className="bg-[#E31E24] hover:bg-[#C41A1F] text-white px-10 py-3 text-base font-semibold rounded-md"
+              >
+                SUBSCRIBE
               </Button>
             </form>
           </div>
