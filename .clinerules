@@ -1,0 +1,42 @@
+# .clinerules
+
+## Project Context
+This is a Next.js 16+ App Router project cloning https://vanaways.co.uk
+
+## File Structure Rules
+- Always use TypeScript (.tsx, .ts)
+- Place pages in src/app/
+- Place components in src/components/
+- Place API clients in src/lib/api/
+- Use @/* imports (NOT relative paths)
+
+## Code Standards
+- Use "use client" directive ONLY when needed (forms, animations, interactivity)
+- Default to Server Components
+- Use async/await for data fetching in Server Components
+- Always add proper TypeScript types
+- Use Tailwind CSS classes (no inline styles)
+- Follow the component structure in LAYOUT_CLONING_SPEC.md
+
+## Component Naming
+- Components: PascalCase (VanCard.tsx, Header.tsx)
+- Pages: lowercase (page.tsx, layout.tsx)
+- Utilities: camelCase (formatters.ts, validators.ts)
+
+## Placeholder Strategy
+- Use PLACEHOLDER_* constants for data
+- Mark all TODOs with "// TODO: Connect to Strapi"
+- Use /placeholders/ directory for images
+- Add clear comments showing where real data plugs in
+
+## Critical Rules
+1. Visit https://vanaways.co.uk BEFORE building any page
+2. Match layouts pixel-perfect (colors, spacing, typography)
+3. Build responsive-first (mobile → tablet → desktop)
+4. Add hover states and animations matching the original
+5. Test each component before moving to next
+6. Never use external APIs during build (only placeholders)
+
+## Files to Reference
+- LAYOUT_CLONING_SPEC.md for visual specifications
+- PROJECT_SPEC.md for technical architecture
