@@ -1,0 +1,18 @@
+<svg id="delivery" data-name="Group 149" xmlns="http://www.w3.org/2000/svg" width="137" height="88.75" viewBox="0 0 137 88.75">
+  <line id="Line_56" data-name="Line 56" x2="123" transform="translate(12.75 87.5)" fill="none" stroke="#92b1e0" stroke-linecap="round" stroke-width="2.5"/>
+  <path id="Path_126" data-name="Path 126" d="M81.24,42.63V21.82H86.8s8.72-.05,21.49,20.81" fill="none" stroke="#292a2d" stroke-linecap="round" stroke-miterlimit="10" stroke-width="2.5"/>
+  <path id="Path_127" data-name="Path 127" d="M129.55,61.13a18.5,18.5,0,0,0-18.5-18.5H81.24V77.8h41.91a6.322,6.322,0,0,0,6.35-5.46,5.634,5.634,0,0,0,.04-.71V61.13Z" fill="none" stroke="#292a2d" stroke-linecap="round" stroke-miterlimit="10" stroke-width="2.5"/>
+  <path id="Path_128" data-name="Path 128" d="M19.52,56.29H81.24V77.8H24.8a5.281,5.281,0,0,1-5.28-5.28V56.29h0Z" fill="none" stroke="#292a2d" stroke-linecap="round" stroke-miterlimit="10" stroke-width="2.5"/>
+  <line id="Line_53" data-name="Line 53" x2="9.74" transform="translate(3.72 12.5)" fill="none" stroke="#92b1e0" stroke-linecap="round" stroke-miterlimit="10" stroke-width="2.5"/>
+  <line id="Line_54" data-name="Line 54" x2="9.73" transform="translate(3.71 37.07)" fill="none" stroke="#92b1e0" stroke-linecap="round" stroke-miterlimit="10" stroke-width="2.5"/>
+  <line id="Line_55" data-name="Line 55" x2="9.73" transform="translate(1.25 24.8)" fill="none" stroke="#92b1e0" stroke-linecap="round" stroke-miterlimit="10" stroke-width="2.5"/>
+  <path id="Rectangle_22" data-name="Rectangle 22" d="M4,0H50.75a4,4,0,0,1,4,4V48.42a0,0,0,0,1,0,0H4a4,4,0,0,1-4-4V4A4,4,0,0,1,4,0Z" transform="translate(19.5 1)" fill="#114598" stroke="#114598" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+  <circle id="Ellipse_10" data-name="Ellipse 10" cx="10.82" cy="10.82" r="10.82" transform="translate(97.47 65.73)" fill="#fff" stroke="#292a2d" stroke-linecap="round" stroke-miterlimit="10" stroke-width="2.5"/>
+  <circle id="Ellipse_11" data-name="Ellipse 11" cx="10.82" cy="10.82" r="10.82" transform="translate(36.26 65.73)" fill="#fff" stroke="#292a2d" stroke-linecap="round" stroke-miterlimit="10" stroke-width="2.5"/>
+  <circle id="Ellipse_12" data-name="Ellipse 12" cx="5.31" cy="5.31" r="5.31" transform="translate(41.77 71.24)" fill="#92b1e0"/>
+  <circle id="Ellipse_13" data-name="Ellipse 13" cx="5.31" cy="5.31" r="5.31" transform="translate(102.98 71.24)" fill="#92b1e0"/>
+  <g id="Group_165" data-name="Group 165" transform="translate(-1.12 -1.11)">
+    <circle id="Ellipse_14" data-name="Ellipse 14" cx="13.6" cy="13.6" r="13.6" transform="translate(34.12 12.61)" fill="#114598" stroke="#fff" stroke-width="2.5"/>
+    <path id="Path_129" data-name="Path 129" d="M40.83,26.93l4.11,4.11,9.66-9.66" fill="none" stroke="#fff" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5"/>
+  </g>
+</svg>

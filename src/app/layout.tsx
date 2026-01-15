@@ -3,7 +3,9 @@ import { Inter, Poppins } from "next/font/google";
 import { Analytics } from '@vercel/analytics/react'
 import { SpeedInsights } from '@vercel/speed-insights/next'
 import { Toaster } from 'sonner'
+import Script from 'next/script'
 import "./globals.css";
+import "./mega-menu.css";
 import { Header } from "@/components/layout/Header";
 import { Footer } from "@/components/layout/Footer";
 
@@ -80,20 +82,24 @@ export default function RootLayout({
   }
 
   return (
-    <html lang="en" className={`${inter.variable} ${poppins.variable}`}>
+    <html lang="en" className={`${inter.variable} ${poppins.variable}`} suppressHydrationWarning>
       <head>
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: JSON.stringify(organizationSchema) }}
         />
+        <link rel="stylesheet" href="/themes/vanaways/css/app.min0611.css" />
       </head>
-      <body className="font-sans antialiased">
+      <body className={`font-sans antialiased page-home loaded`}>
         <Header />
         {children}
         <Footer />
         <Toaster position="top-right" />
         <Analytics />
         <SpeedInsights />
+        <Script src="/themes/vanaways/scripts/plugins.min0b2d.js" strategy="afterInteractive" />
+        <Script src="/themes/vanaways/scripts/tingle.min.js" strategy="afterInteractive" />
+        <Script src="/themes/vanaways/scripts/main.min0611.js" strategy="afterInteractive" />
       </body>
     </html>
   );

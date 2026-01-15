@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 18 18" id="clock">
+    <g id="Group_7832" data-name="Group 7832" transform="translate(-722.383 -11)">
+        <path id="Subtraction_1" data-name="Subtraction 1" d="M2926.383,18a9,9,0,1,1,9-9A9.01,9.01,0,0,1,2926.383,18Zm-.221-14.41a1.5,1.5,0,0,0-1.5,1.5V9.5a1.506,1.506,0,0,0,.984,1.408l4,1.465a1.481,1.481,0,0,0,.516.093,1.5,1.5,0,0,0,.516-2.91l-3.018-1.105V5.09A1.5,1.5,0,0,0,2926.162,3.59Z" transform="translate(-2195 11)" fill="#fff"/>
+    </g>
+</svg>

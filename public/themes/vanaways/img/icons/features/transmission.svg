@@ -1,0 +1,8 @@
+<svg id="transmission" xmlns="http://www.w3.org/2000/svg" width="28.229" height="28.23" viewBox="0 0 28.229 28.23">
+    <g id="Group_127" data-name="Group 127" transform="translate(0 0)">
+        <path id="Path_112" data-name="Path 112" d="M27.229,14.115A13.115,13.115,0,1,1,14.114,1,13.115,13.115,0,0,1,27.229,14.115Z" fill="none" stroke="#114598" stroke-linecap="round" stroke-miterlimit="10" stroke-width="2"/>
+        <path id="Path_113" data-name="Path 113" d="M19.128,9.684V13.24a.976.976,0,0,1-.975.979h-8.6v4.728" fill="none" stroke="#114598" stroke-linecap="round" stroke-miterlimit="10" stroke-width="2"/>
+        <line id="Line_32" data-name="Line 32" y1="4.534" transform="translate(9.557 9.685)" fill="none" stroke="#114598" stroke-linecap="round" stroke-miterlimit="10" stroke-width="2"/>
+        <line id="Line_33" data-name="Line 33" y2="9.264" transform="translate(14.342 9.685)" fill="none" stroke="#114598" stroke-linecap="round" stroke-miterlimit="10" stroke-width="2"/>
+    </g>
+</svg>
