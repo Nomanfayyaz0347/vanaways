@@ -26,10 +26,14 @@ jobs:
           node-version: '22'
       
       - name: Install dependencies
-        run: npm install
+        run: |
+          npm install --include=optional
+          npm rebuild lightningcss --verbose
       
       - name: Build application
-        run: npm run build
+        run: npm run build || npm run build:webpack
+        env:
+          NEXT_TELEMETRY_DISABLED: 1
     
       - name: Build And Deploy
         id: builddeploy
