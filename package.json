@@ -5,6 +5,7 @@
   "scripts": {
     "dev": "next dev",
     "build": "next build",
+    "build:webpack": "next build --no-turbopack",
     "start": "next start",
     "lint": "eslint",
     "type-check": "tsc --noEmit"
@@ -51,6 +52,8 @@
   ],
   "trustedDependencies": [
     "sharp",
-    "unrs-resolver"
+    "unrs-resolver",
+    "lightningcss",
+    "@tailwindcss/postcss"
   ]
 }
