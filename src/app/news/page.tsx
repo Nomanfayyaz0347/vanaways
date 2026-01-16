@@ -1,6 +1,7 @@
-import { Breadcrumbs } from "@/components/shared/Breadcrumbs";
 import { ContactAboutSection } from "@/components/home/ContactAboutSection";
 import { ReviewsSlider } from "@/components/home/ReviewsSlider";
+import { NewsHeader } from "@/components/news/NewsHeader";
+import { NewsList } from "@/components/news/NewsList";
 import { Metadata } from "next";
 
 export const metadata: Metadata = {
@@ -11,9 +12,8 @@ export const metadata: Metadata = {
 export default function NewsPage() {
     return (
         <main>
-            <Breadcrumbs />
-            {/* Add specific News list content here later if needed */}
-            <div style={{ minHeight: "50vh" }}></div>
+            <NewsHeader />
+            <NewsList />
             <ContactAboutSection />
             <ReviewsSlider />
         </main>

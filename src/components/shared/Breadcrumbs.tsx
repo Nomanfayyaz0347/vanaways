@@ -4,7 +4,12 @@ import React from 'react'
 import Link from 'next/link'
 import { usePathname } from 'next/navigation'
 
-export const Breadcrumbs = () => {
+interface BreadcrumbsProps {
+    style?: React.CSSProperties;
+    className?: string;
+}
+
+export const Breadcrumbs = ({ style, className }: BreadcrumbsProps) => {
     const pathname = usePathname()
 
     // Don't show breadcrumbs on the homepage
@@ -22,7 +27,7 @@ export const Breadcrumbs = () => {
     }
 
     return (
-        <div className="breadcrumbs ctr breadcrumbs--dark" >
+        <div className={`breadcrumbs ctr breadcrumbs--dark ${className || ''}`} style={style}>
             <ul className="layout inline-list breadcrumbs-list" aria-labelledby="breadcrumbMenu">
                 <li><Link href="/">Home</Link></li>
                 {segments.map((segment, index) => {

@@ -1,4 +1,4 @@
-import { Breadcrumbs } from "@/components/shared/Breadcrumbs";
+
 import { ContactContent } from "@/components/contact/ContactContent";
 import { USPSection } from "@/components/home/USPSection";
 import { ReviewsSlider } from "@/components/home/ReviewsSlider";
@@ -12,7 +12,7 @@ export const metadata: Metadata = {
 export default function ContactPage() {
     return (
         <main>
-            <Breadcrumbs />
+
             <ContactContent />
             <USPSection />
             <ReviewsSlider />

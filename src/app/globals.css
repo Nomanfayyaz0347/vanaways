@@ -152,17 +152,35 @@
   /* short-section-bottom */
 }
 
+
 .reviews-wrapper-full {
   display: flex;
   flex-wrap: wrap;
   justify-content: center;
-  gap: 60px;
+  gap: 30px;
+  /* Reduced gap to fit 3 items */
 }
 
 .reviews-wrapper-full .review {
-  flex: 1 1 380px;
-  max-width: 500px;
+  flex: 0 0 calc(33.333% - 20px);
+  /* Strict 3 per row (minus gap adjustment) */
+  max-width: 400px;
   margin: 0;
+  box-sizing: border-box;
+}
+
+@media (max-width: 1024px) {
+  .reviews-wrapper-full .review {
+    flex: 0 0 calc(50% - 15px);
+    /* 2 per row on smaller screens */
+  }
+}
+
+@media (max-width: 768px) {
+  .reviews-wrapper-full .review {
+    flex: 0 0 100%;
+    /* 1 per row on mobile */
+  }
 }
 
 /* Review Buttons */
@@ -646,8 +664,101 @@
     letter-spacing: 0.02em;
   }
 
+
   /* Hide the legacy tingle modal menu */
   .tingle-modal.mobile-nav {
     display: none !important;
   }
+}
+
+/* React Accordion Override - Freed by Framer Motion */
+
+/* --- Accordion / Mobile Accordion --- */
+.mobile-accordion {
+  background: #fff;
+  border-radius: 5px;
+  margin-bottom: 20px;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05);
+  overflow: hidden;
+}
+
+.open-positions-list .mobile-accordion .mobile-accordion-header {
+  padding: 24px !important;
+}
+
+/* Footer accordion desktop override */
+@media (min-width: 768px) {
+  .mobile-accordion.mobile-accordion--footer {
+    background: transparent;
+    box-shadow: none;
+    border-radius: 0;
+    margin-bottom: 0;
+    overflow: visible;
+  }
+
+  .mobile-accordion.mobile-accordion--footer .mobile-accordion-header {
+    background: transparent;
+    padding: 0;
+    margin-bottom: 20px;
+    cursor: default;
+    pointer-events: none;
+  }
+
+  .mobile-accordion.mobile-accordion--footer .mobile-accordion-header:hover {
+    background: transparent;
+  }
+
+  .mobile-accordion.mobile-accordion--footer .mobile-accordion-header .plus {
+    display: none;
+  }
+
+  .mobile-accordion.mobile-accordion--footer .mobile-accordion-wrapper {
+    border-top: none;
+    display: block !important;
+    height: auto !important;
+  }
+}
+
+.mobile-accordion-header .plus {
+  position: relative;
+  width: 16px;
+  height: 16px;
+  display: block;
+}
+
+.mobile-accordion-header .plus::before,
+.mobile-accordion-header .plus::after {
+  content: '';
+  position: absolute;
+  background: #333;
+  transition: transform 0.3s ease;
+}
+
+.mobile-accordion-header .plus::before {
+  top: 7px;
+  left: 0;
+  width: 100%;
+  height: 2px;
+}
+
+.mobile-accordion-header .plus::after {
+  top: 0;
+  left: 7px;
+  width: 2px;
+  height: 100%;
+}
+
+.mobile-accordion.active .mobile-accordion-header .plus::after {
+  transform: rotate(90deg);
+}
+
+.mobile-accordion-wrapper {
+  border-top: 1px solid transparent;
+  transition: border-top-color 0.3s ease;
+}
+
+.mobile-accordion.active .mobile-accordion-wrapper {
+  border-top: 1px solid #eee;
+  /* Actually, let's keep it solid here but standard color */
+  border-top-color: #eee;
 }

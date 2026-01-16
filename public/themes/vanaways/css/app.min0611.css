@@ -7499,6 +7499,8 @@ img {
     position: relative;
 }
 
+
+
 @media only screen and (max-width: 768px) {
     .reviews-content {
         padding-bottom: 32px;
@@ -7513,7 +7515,7 @@ img {
     flex-wrap: wrap;
     -webkit-box-pack: center;
     -ms-flex-pack: center;
-    gap: 60px;
+    gap: 50px;
     justify-content: center;
 }
 
@@ -15256,6 +15258,9 @@ img {
     font-weight: 600;
     margin-top: 24px;
     white-space: nowrap;
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
 }
 
 @media only screen and (max-width: 480px) {
@@ -20753,3 +20758,52 @@ iframe {
 }
 
 /*# sourceMappingURL=app.min.css.map */
+
+section.van-insurance.full-header-ctr {
+    min-height: 550px !important;
+}
+
+section.block-single-text.align-center.ctr-triple.spacing-short.van-insurance {
+    padding: 60px 0px;
+}
+
+section.news.full-header {
+    background-color: #f5f6f7;
+    padding-bottom: 120px;
+    padding-top: 120px;
+    position: relative;
+    background-repeat: no-repeat;
+    background-position: right bottom;
+}
+
+section.guides-header.full-header-ctr {
+    min-height: 400px !important;
+}
+
+.flexible-content.about-page .ctr-double {
+    padding-top: 4vw;
+    padding-bottom: 4vw;
+}
+
+.guides-Form {
+    background: #fff;
+}
+
+.guides-Form-main {
+    max-width: 56%;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.guides-Form .form-control {
+    background-color: #f5f6f7;
+}
+
+.flexible-content.about-page {
+    background-color: #f5f6f7;
+}
+
+.topbottom {
+    padding-top: 40px;
+    padding-bottom: 40px;
+}

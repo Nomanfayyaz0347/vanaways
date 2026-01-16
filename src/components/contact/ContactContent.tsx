@@ -5,11 +5,15 @@ import { ContactLinks } from './ContactLinks'
 import { ContactForm } from './ContactForm'
 import { ContactInfoImage } from './ContactInfoImage'
 
+
 export const ContactContent = () => {
     return (
         <div className="contact-page">
+
             <div className="contact-details">
+
                 <div className="contact-info ctr-double">
+
                     <div className="contact-info-wrapper">
                         <ContactHero />
                         <div className="contact-info-inner">
