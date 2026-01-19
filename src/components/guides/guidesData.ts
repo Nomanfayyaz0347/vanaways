@@ -138,7 +138,7 @@ export const guides: Guide[] = [
         title: 'Van Accessories',
         excerpt: 'New van accessories serve multiple purposes and functions aside from just looking ‘aesthetically pleasing’.',
         image: '/uploads/guide-2.jpg',
-        headerImage: '/uploads/Vehicle-Accessories-Banner-High-Quality2-image.jpg',
+        headerImage: '/uploads/Vehicle-Accessories-Banner-High-Quality2-image().jpg',
         content: [
             {
                 type: 'single-text',
@@ -453,7 +453,7 @@ export const guides: Guide[] = [
         title: 'Clean Air Zones Explained',
         excerpt: 'Clean air zones are an initiative by the UK government to tackle air pollution in major cities. Find out what this means for you.',
         image: '/uploads/guide-1.jpg',
-        headerImage: '/uploads/CAZ-Website-Banner-High-Quality-image(.html).jpg',
+        headerImage: '/uploads/clean-air-zones-explained.jpg',
         headerTitle: 'Clean Air Zones Explained',
         content: [
             {
@@ -668,113 +668,8 @@ export const guides: Guide[] = [
             }
         ]
     },
-    {
-        slug: 'service-maintenance',
-        title: 'Service & Maintenance',
-        excerpt: 'We have teams of technicians who can service and maintain your vehicle to the highest standards. We can also provide a courtesy van while yours is with us.',
-        image: '/uploads/guide-2.jpg',
-        headerImage: '/uploads/service-maintenance-banner-image(.html).jpg',
-        content: [
-            {
-                type: 'single-text',
-                spacing: 'short',
-                alignment: 'left',
-                content: `
-                    <h2><strong>How often should you service your van?</strong></h2>
-                    <p>Most manufacturers recommend that you service your van every 12,000 miles or every 12 months, whichever comes first. However, this can vary depending on the make and model of your vehicle, so it's always best to check your owner's manual.</p>
-                    <p>Regular servicing helps to identify any potential issues before they become major problems, saving you time and money in the long run. It also helps to maintain the resale value of your vehicle.</p>
-                `
-            },
-            {
-                type: 'single-text',
-                spacing: 'short',
-                alignment: 'left',
-                content: `
-                    <h2><strong>Servicing Electric Vehicles</strong></h2>
-                    <p>Electric vehicles (EVs) have fewer moving parts than traditional internal combustion engine (ICE) vehicles, which means they generally require less maintenance. However, they still need to be serviced regularly to ensure that the battery, motor, and other components are working correctly.</p>
-                    <p>During an EV service, technicians will check the battery health, charging system, brakes, tyres, and suspension. They will also perform any necessary software updates.</p>
-                `
-            },
-            {
-                type: 'columns-puff',
-                variant: 'image-left',
-                spacing: 'short',
-                items: [
-                    {
-                        image: '/uploads/Service-Maintenance-image(960x732-crop).jpg',
-                        title: 'Benefits of a Service & Maintenance Plan',
-                        content: `
-                            <p>Taking out a service and maintenance plan can provide you with peace of mind knowing that your vehicle is being looked after by professionals. It also allows you to spread the cost of servicing over a period of time, making it more manageable.</p>
-                            <ul>
-                            <li><strong>Cost savings:&nbsp;</strong>Plans often offer discounted rates on parts and labour.</li>
-                            <li><strong>Convenience:&nbsp;</strong>We can arrange for your vehicle to be collected and delivered, minimizing downtime.</li>
-                            <li><strong>Expertise:&nbsp;</strong>Our technicians are fully trained and experienced in working on all makes and models of vans.</li>
-                            </ul>
-                        `,
-                        imageWidth: 960,
-                        imageHeight: 732
-                    }
-                ]
-            },
-            {
-                type: 'single-text',
-                spacing: 'short',
-                alignment: 'left',
-                content: `
-                    <h2>The Process</h2>
-                    <p>Booking a service with Vanaways is easy. Simply give us a call or fill out our online booking form. We will arrange a convenient time for you to bring your vehicle in, or we can collect it from your home or workplace.</p>
-                    <p>We will keep you informed throughout the process and let you know if any additional work is required. Once the service is complete, we will return your vehicle to you, fully valeted and ready to go.</p>
-                `
-            },
-            {
-                type: 'contact-section'
-            }
-        ]
-    },
-    {
-        slug: 'the-complete-guide-to-van-leasing-with-maintenance',
-        title: 'The Complete Guide To Van Leasing With Maintenance',
-        excerpt: 'Benefit from maintenance services when you lease a Van from Vanaways Leasing today...',
-        image: '/uploads/guide-3.jpg',
-        headerImage: '/uploads/pexels-cottonbro-4489749.jpg',
-        content: [
-            {
-                type: 'single-text',
-                spacing: 'medium',
-                alignment: 'left',
-                content: `
-                     <div class="blog-content-inner">
-                        <p>If you choose to lease your next van it can be even more cost effective to include the service and maintenance package within your agreement.&nbsp;</p>
-                        <p>Maintaining your vehicle can soon add up, including it within your agreement ensures you have it all covered within one fixed monthly cost.&nbsp;</p>
-                        <p>Here&rsquo;s all you need to know about leasing with maintenance.&nbsp;</p>
-                        <h2>What is included?</h2>
-                        <p>Including maintenance can be a great idea, fixed monthly costs that cover you for the most common and costs associated with running any vehicle.&nbsp;</p>
-                        <p>What is included:</p>
-                        <h3>MOT</h3>
-                        <p>MOTs are included for the full length of the agreement, for new vans the first is due after 3 years.&nbsp;</p>
-                        <h3>Servicing</h3>
-                        <p>Routine servicing is included for the full term of the agreement, as part of any lease agreement you need to service the vehicle in accordance to the manufacturers schedule.</p>
-                        <h3>Breakdown</h3>
-                        <p>Breakdown cover is included which is essential to keep drivers mobile, most manufacturers offer 1 year&rsquo;s free cover but including a full maintenance package ensures you have cover for the full period of the contract.&nbsp;</p>
-                        <p>&nbsp;</p>
-                        <h2>What isn&rsquo;t included?</h2>
-                        <p>Always make sure you&rsquo;re well informed about what is and isn&rsquo;t included in the maintenance package.</p>
-                        <p>Normally the below aren&rsquo;t included:</p>
-                        <h3>Bodywork repairs</h3>
-                        <p>Wear and tear are completely normal especially during a long lease, however, when damage occurs as a result of an accident you will usually need to cover the repair costs although this is often covered by your insurance cover.&nbsp;</p>
-                        <h3><strong>Glass repairs</strong></h3>
-                        <p>Stone chips or windscreen repairs/repalcements aren't included, these though are normally included within your insurance cover.&nbsp;</p>
-                        <h3>Insurance</h3>
-                        <p>You must insure your vehicle regardless of what type of finance you take, normally insurance is not included within the maintenance package.</p>
-                        <p>We understand that everyone&rsquo;s requirements are different which is why our expert team is on hand to advise you on the best models and offer competitive rates. <a href="../contact.html">Get in touch</a> with us today for more information.</p>
-                    </div>
-                `
-            },
-            {
-                type: 'contact-section'
-            }
-        ]
-    },
+
+
     {
         slug: 'end-of-contract',
         title: 'End of Contract',
@@ -813,7 +708,7 @@ export const guides: Guide[] = [
         title: 'Fair Wear and Tear Guide',
         excerpt: 'The fair wear and tear guide is produced by the British Vehicle Rental and Leasing Association (BVRLA) and offers an industry-standard description of acceptable levels of fair wear and tear.',
         image: '/uploads/guide-2.jpg',
-        headerImage: '/uploads/AdobeStock_181296475%20(2.html)-image().jpg',
+        headerImage: '/uploads/AdobeStock_181296475 (2)-image(800x600-crop).jpg',
         content: [
             {
                 type: 'single-text',

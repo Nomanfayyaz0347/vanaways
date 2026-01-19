@@ -15442,10 +15442,9 @@ img {
 }
 
 .full-header-guide:after {
-    background-image: url(../img/lines-overlay-12.svg);
-    background-position: right -412px bottom -170px;
+    background-image: url(../img/lines-overlay-11.svg);
+    background-position: top right;
     background-repeat: no-repeat;
-    background-size: 730px;
     bottom: 0;
     content: "";
     height: 100%;
@@ -20806,4 +20805,10 @@ section.guides-header.full-header-ctr {
 .topbottom {
     padding-top: 40px;
     padding-bottom: 40px;
+}
+
+.team-strip-content .team-list-item-icon img {
+    border-radius: 50%;
+    height: 100%;
+    width: 100%;
 }

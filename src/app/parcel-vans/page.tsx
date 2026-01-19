@@ -2,6 +2,8 @@ import { Breadcrumbs } from "@/components/shared/Breadcrumbs";
 import { ContactAboutSection } from "@/components/home/ContactAboutSection";
 import { ReviewsSlider } from "@/components/home/ReviewsSlider";
 import { Metadata } from "next";
+import { ParcelVansBanner } from "@/components/parcel-vans/ParcelVansBanner";
+import { ParcelVansContent } from "@/components/parcel-vans/ParcelVansContent";
 
 export const metadata: Metadata = {
     title: "Parcel Vans",
@@ -12,8 +14,8 @@ export default function ParcelVansPage() {
     return (
         <main>
             <Breadcrumbs />
-            {/* Add specific Parcel Vans content here later if needed */}
-            <div style={{ minHeight: "50vh" }}></div>
+            <ParcelVansBanner />
+            <ParcelVansContent />
             <ContactAboutSection />
             <ReviewsSlider />
         </main>

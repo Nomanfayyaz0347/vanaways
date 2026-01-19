@@ -28,13 +28,15 @@ export const CleanAirZonesPage = ({ guide }: Props) => {
                         <div className="flexible-content-inner">
 
                             {/* Accent Text: Red Title */}
-                            <section className="block-accent-text theme-red layout-one-column spacing-short">
-                                <div className="band">
-                                    <div className="row">
-                                        <div className="medium-12 large-12 columns">
-                                            <div className="row">
-                                                <div className="small-12 medium-12 large-12 columns">
-                                                    <h1 style={{ textAlign: 'center' }}>Beat the charge! Check your van is Clean Air Zone Friendly</h1>
+                            <section className="block-accent-text block-accent-text--one-column align-left spacing-short" style={{ order: '1' }}>
+                                <div className="text theme-red">
+                                    <div className="band ">
+                                        <div className="row">
+                                            <div className="medium-12 large-12 columns">
+                                                <div className="row ">
+                                                    <div className="small-12 medium-12 large-12 columns ">
+                                                        <h1 style={{ textAlign: 'center' }}>Beat the charge! Check your van is Clean Air Zone Friendly</h1>
+                                                    </div>
                                                 </div>
                                             </div>
                                         </div>
@@ -43,7 +45,7 @@ export const CleanAirZonesPage = ({ guide }: Props) => {
                             </section>
 
                             {/* Accent Text: Light Blue - Live Zones */}
-                            <section className="block-accent-text theme-light-blue layout-two-column spacing-short">
+                            <section className="topbottom block-accent-text block-accent-text--two-column align-left spacing-short">
                                 <div className="text theme-light-blue">
                                     <h2>Where are the live Clean Air Zones in the UK?</h2>
                                     <ul>
@@ -56,10 +58,6 @@ export const CleanAirZonesPage = ({ guide }: Props) => {
                                         <li>Bradford (Since September 2022)</li>
                                     </ul>
                                 </div>
-                            </section>
-
-                            {/* Accent Text: Dark Blue - Potential Zones */}
-                            <section className="block-accent-text theme-dark-blue layout-one-column spacing-short">
                                 <div className="text theme-dark-blue">
                                     <h2>Areas considering clean air zones:</h2>
                                     <ul style={{ listStyleType: 'disc' }}>
@@ -72,6 +70,11 @@ export const CleanAirZonesPage = ({ guide }: Props) => {
                                     </ul>
                                     <p>&nbsp;</p>
                                 </div>
+                            </section>
+
+                            {/* Accent Text: Dark Blue - Potential Zones */}
+                            <section className="block-accent-text theme-dark-blue layout-one-column spacing-short">
+
                             </section>
 
                             {/* Costs on entry */}
@@ -87,18 +90,17 @@ export const CleanAirZonesPage = ({ guide }: Props) => {
                             </section>
 
                             {/* Full Width Image: Pricing */}
-                            <section className="block-columns-puff spacing-short">
+                            <section className="topbottom block-columns-puff spacing-short">
                                 <div className="image image-grid image-grid--one-column">
                                     <div className="image-wrapper">
-                                        <div className="image-aspect-ratio-placeholder" style={{ paddingBottom: '76.25%' }}>
-                                            <Image
-                                                src="/uploads/Clean%20Air%20Zone%20Pricing-image().png"
-                                                alt="Clean Air Zone Pricing"
-                                                fill
-                                                sizes="100vw"
-                                                className="image-fit"
-                                            />
-                                        </div>
+                                        <Image
+                                            src="/uploads/Clean20Air20Zone20Pricing-image.png"
+                                            alt="Clean Air Zone Pricing"
+                                            width={1000}
+                                            height={763}
+                                            style={{ width: '100%', height: 'auto' }}
+                                            sizes="100vw"
+                                        />
                                     </div>
                                 </div>
                             </section>
@@ -148,33 +150,53 @@ export const CleanAirZonesPage = ({ guide }: Props) => {
                             </section>
 
                             {/* Exempt Vans Grid */}
-                            <section className="block-columns-puff spacing-short">
+                            <section className="topbottom block-columns-puff spacing-short">
                                 <div className="image image-grid image-grid--four-column">
                                     <div className="image-wrapper">
-                                        <div className="image-aspect-ratio-placeholder" style={{ paddingBottom: '76.25%' }}>
-                                            <Image src="/uploads/CAZ%20-%20Exempt%20Vans-High-Quality-image().jpg" alt="Exempt Van" fill className="image-fit" sizes="(max-width: 768px) 100vw, 25vw" />
-                                        </div>
+                                        <Image
+                                            src="/uploads/CAZ - Exempt Vans-High-Quality-image().jpg"
+                                            alt="Exempt Van"
+                                            width={600}
+                                            height={400}
+                                            style={{ width: '100%', height: 'auto' }}
+                                            sizes="(max-width: 768px) 100vw, 25vw"
+                                        />
                                     </div>
                                     <div className="image-wrapper">
-                                        <div className="image-aspect-ratio-placeholder" style={{ paddingBottom: '76.25%' }}>
-                                            <Image src="/uploads/CAZ%20-%20Exempt%20Vans%20copy%20copy-High-Quality-image().jpg" alt="Exempt Van" fill className="image-fit" sizes="(max-width: 768px) 100vw, 25vw" />
-                                        </div>
+                                        <Image
+                                            src="/uploads/CAZ - Exempt Vans copy copy-High-Quality-image().jpg"
+                                            alt="Exempt Van"
+                                            width={600}
+                                            height={400}
+                                            style={{ width: '100%', height: 'auto' }}
+                                            sizes="(max-width: 768px) 100vw, 25vw"
+                                        />
                                     </div>
                                     <div className="image-wrapper">
-                                        <div className="image-aspect-ratio-placeholder" style={{ paddingBottom: '76.25%' }}>
-                                            <Image src="/uploads/CAZ%20-%20Exempt%20Vans%20copy-High-Quality-image().jpg" alt="Exempt Van" fill className="image-fit" sizes="(max-width: 768px) 100vw, 25vw" />
-                                        </div>
+                                        <Image
+                                            src="/uploads/CAZ - Exempt Vans copy-High-Quality-image().jpg"
+                                            alt="Exempt Van"
+                                            width={600}
+                                            height={400}
+                                            style={{ width: '100%', height: 'auto' }}
+                                            sizes="(max-width: 768px) 100vw, 25vw"
+                                        />
                                     </div>
                                     <div className="image-wrapper">
-                                        <div className="image-aspect-ratio-placeholder" style={{ paddingBottom: '76.25%' }}>
-                                            <Image src="/uploads/CAZ%20-%20Exempt%20Vans%20copy%20copy%20copy-High-Quality-image().jpg" alt="Exempt Van" fill className="image-fit" sizes="(max-width: 768px) 100vw, 25vw" />
-                                        </div>
+                                        <Image
+                                            src="/uploads/CAZ - Exempt Vans copy copy copy-High-Quality-image().jpg"
+                                            alt="Exempt Van"
+                                            width={600}
+                                            height={400}
+                                            style={{ width: '100%', height: 'auto' }}
+                                            sizes="(max-width: 768px) 100vw, 25vw"
+                                        />
                                     </div>
                                 </div>
                             </section>
 
                             {/* Government Funding */}
-                            <section className="block-single-text align-left spacing-short">
+                            <section className=" block-single-text align-left spacing-short">
                                 <div className="text">
                                     <h2><strong>Government Funding</strong></h2>
                                     <p>Due to the government commitment to improving air quality in major cities, there is various support available to both individuals and business owners affected by the clean air zone schemes. The&nbsp;<a href="https://www.gov.uk/government/organisations/office-for-zero-emission-vehicles" target="_blank" rel="noopener">Office for Zero Emission Vehicles</a>&nbsp;are a governmental team working to support the take-up of zero emission vehicles and funding to improve the UK charge point infrastructure.</p>
@@ -184,7 +206,7 @@ export const CleanAirZonesPage = ({ guide }: Props) => {
                             </section>
 
                             {/* Accent Text: Red - Funding Info */}
-                            <section className="block-accent-text theme-red layout-one-column spacing-short">
+                            <section className="topbottom block-accent-text theme-red layout-one-column spacing-short">
                                 <div className="text theme-red">
                                     <p>In Bristol there is financial assistance available for SMEs and self-employed businesses that meet at least two of the following criteria:</p>
                                     <ul>
@@ -200,12 +222,61 @@ export const CleanAirZonesPage = ({ guide }: Props) => {
 
                             {/* Carousel */}
                             {/* Re-using the ColumnsPuffBlock for carousel functionality as it wraps Glider */}
-                            <ColumnsPuffBlock block={{
-                                type: 'columns-puff',
-                                variant: 'image-carousel',
-                                spacing: 'short',
-                                items: carouselItems
-                            }} />
+                            {/* Static Images Grid */}
+                            <section className="topbottom block-columns-puff spacing-short">
+                                <div className="image image-grid image-grid--three-column">
+                                    <div className="image-wrapper">
+                                        <Image
+                                            src="/uploads/Slide-2-image().jpg"
+                                            alt="Clean Air Zone Info"
+                                            width={600}
+                                            height={450}
+                                            style={{ width: '100%', height: 'auto' }}
+                                            sizes="(max-width: 768px) 100vw, 33vw"
+                                        />
+                                    </div>
+                                    <div className="image-wrapper">
+                                        <Image
+                                            src="/uploads/Slide-3-image().jpg"
+                                            alt="Clean Air Zone Info"
+                                            width={600}
+                                            height={450}
+                                            style={{ width: '100%', height: 'auto' }}
+                                            sizes="(max-width: 768px) 100vw, 33vw"
+                                        />
+                                    </div>
+                                    <div className="image-wrapper">
+                                        <Image
+                                            src="/uploads/Slide-1-image().jpg"
+                                            alt="Clean Air Zone Info"
+                                            width={600}
+                                            height={450}
+                                            style={{ width: '100%', height: 'auto' }}
+                                            sizes="(max-width: 768px) 100vw, 33vw"
+                                        />
+                                    </div>
+                                    <div className="image-wrapper">
+                                        <Image
+                                            src="/uploads/Slide-4-image().jpg"
+                                            alt="Clean Air Zone Info"
+                                            width={600}
+                                            height={450}
+                                            style={{ width: '100%', height: 'auto' }}
+                                            sizes="(max-width: 768px) 100vw, 33vw"
+                                        />
+                                    </div>
+                                    <div className="image-wrapper">
+                                        <Image
+                                            src="/uploads/Slide-5-image().jpg"
+                                            alt="Clean Air Zone Info"
+                                            width={600}
+                                            height={450}
+                                            style={{ width: '100%', height: 'auto' }}
+                                            sizes="(max-width: 768px) 100vw, 33vw"
+                                        />
+                                    </div>
+                                </div>
+                            </section>
 
                             {/* What can Vanaways do for you */}
                             <section className="block-single-text align-left spacing-short">
@@ -220,12 +291,7 @@ export const CleanAirZonesPage = ({ guide }: Props) => {
 
                         </div>
                     </div>
-                    {/* Order 4: Contact Section (Implied) */}
-                    <div className="guides-Form" style={{ order: 4 }}>
-                        <div className="guides-Form-main">
-                            <ContactSectionBlock />
-                        </div>
-                    </div>
+
                 </div>
             </div>
         </div>

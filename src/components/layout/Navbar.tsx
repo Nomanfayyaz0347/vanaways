@@ -169,8 +169,8 @@ export function Navbar({ mobileMenuOpen, setMobileMenuOpen }: NavbarProps) {
                             <li className="single"><Link href="/guides/buying-guide" onClick={handleLinkClick}>Buying Guide</Link></li>
                             <li className="single"><Link href="/guides/clean-air-zones-explained" onClick={handleLinkClick}>Clean Air Zones</Link></li>
                             <li className="single"><Link href="/guides/fair-wear-tear-guide" onClick={handleLinkClick}>Fair Wear &amp; Tear Guide</Link></li>
-                            <li className="single"><Link href="/guides/the-complete-guide-to-van-leasing-with-maintenance" onClick={handleLinkClick}>Guide to Full Maintenance</Link></li>
-                            <li className="single"><Link href="/guides/service-maintenance" onClick={handleLinkClick}>Service &amp; Maintenance</Link></li>
+                            {/* <li className="single"><Link href="/guides/the-complete-guide-to-van-leasing-with-maintenance" onClick={handleLinkClick}>Guide to Full Maintenance</Link></li>
+                            <li className="single"><Link href="/guides/service-maintenance" onClick={handleLinkClick}>Service &amp; Maintenance</Link></li> */}
                             <li className="single"><Link href="/guides/van-accessories" onClick={handleLinkClick}>Van Accessories</Link></li>
                             <li className="single"><Link href="/guides/end-of-contract" onClick={handleLinkClick}>End of Contract</Link></li>
                         </ul>

@@ -93,6 +93,35 @@ export const BuyingGuidePage = ({ guide }: Props) => {
                             </section>
 
                             {/* Order 99: Payload & Towing Capacity - Image Left */}
+                            <section className="block-columns-puff spacing-medium" style={{ order: 99 }}>
+                                <div className="column image-left">
+                                    <div className="image">
+                                        <picture style={{ maxHeight: 'unset' }}>
+                                            <img
+                                                srcSet="/uploads/Citroen Dispatch NP-image(960x732-crop).png 1x, /uploads/Citroen Dispatch NP-image(1920x1464-crop).png 2x"
+                                                src="/uploads/Citroen Dispatch NP-image(960x732-crop).png"
+                                                loading="lazy"
+                                                width="960"
+                                                height="732"
+                                                alt="Payload & Towing Capacity"
+                                            />
+                                        </picture>
+                                    </div>
+                                    <div className="text">
+                                        <h2>Payload &amp; Towing Capacity</h2>
+                                        <p>To determine your vehicle’s maximum payload, you first need to know the gross vehicle weight rating (GVWR). The GVWR is your car’s maximum total weight, including cargo and passengers. It is important to establish your van’s GVW (gross vehicle weight) to avoid any long-lasting damage to the vehicle and to ensure it satisfies the legal requirement for payload limits.</p>
+                                        <p>In order to work out your vehicles payload capacity, you will need to subtract the kerbweight of the vehicle from the GVW; the kerbweight refers to how much weight the vehicle can handle when its’s empty. The remaining figure is the weight amount your vehicle can legally carry.</p>
+                                        <p>Overloaded vehicles oppose a serious hazard to the safety of drivers on the road due to braking times and handling ability. You may be pulled over and fined if caught on the road driving an overweight vehicle. The DVSA outlines state the following fines are in place for vehicle overloading offences:</p>
+                                        <ul>
+                                            <li>5-9% overloaded – £100</li>
+                                            <li>10-14% overloaded – £200</li>
+                                            <li>15% and above overloaded – £300</li>
+                                        </ul>
+                                        <p>Lets have a look at some basic examples of payload capacities for some of the most popular vans, please note that depending on the exact model and spec payloads may vary.</p>
+                                        <p><Link className="button" href="/contact-us">Get in Touch</Link></p>
+                                    </div>
+                                </div>
+                            </section>
 
 
                             {/* Order 99: Range & Charging */}
@@ -181,12 +210,7 @@ export const BuyingGuidePage = ({ guide }: Props) => {
 
                         </div>
                     </div>
-                    {/* Order 4: Contact Section (Implied) */}
-                    <div className="guides-Form" style={{ order: 99 }}>
-                        <div className="guides-Form-main">
-                            <ContactSectionBlock />
-                        </div>
-                    </div>
+
                 </div>
             </div>
         </div>

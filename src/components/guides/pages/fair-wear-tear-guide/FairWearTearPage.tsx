@@ -16,40 +16,65 @@ export const FairWearTearPage = ({ guide }: Props) => {
                 <div className="flexible-content about-page" id="main">
                     <div className="ctr-double">
                         <div className="flexible-content-inner">
-                            <section className="block-single-text align-left spacing-medium">
-                                <div className="text text-center">
-                                    <h2 style={{ textAlign: 'center' }}>What is Fair Wear and Tear?</h2>
-                                    <p style={{ textAlign: 'center' }}>Fair wear and tear occurs when normal usage causes deterioration to a vehicle. It is not to be confused with damage, which occurs as a result of a specific event or series of events such as impact, inappropriate stowing of items, harsh-treatment, negligent acts or omissions.</p>
-                                    <p style={{ textAlign: 'center' }}><strong><a href="https://www.bvrla.co.uk/guidance/fair-wear-tear.html" target="_blank" rel="noopener">VISIT THE BVRLA WEBSITE FOR MORE INFO</a></strong></p>
+                            <section className="block-single-text align-left spacing-medium" style={{ order: 1 }}>
+                                <div className="text">
+                                    <h2>End of your lease agreement</h2>
+                                    <p>At the end of your lease agreement if the vehicle is being returned to the funder ( e.g Contract Hire &amp; Finanace Lease) it's condition needs to be to the standard as outlined in the BVRLA and finance company’s fair wear and tear guidelines.</p>
+                                    <p>A representative from the finance provider will collect your vehicle and check its overall condition. All damage will be recorded, and in the event that the vehicle is returned in poorer condition than ‘fair wear and tear’ allows, you may be charged.</p>
+                                    <p>The fair wear and tear guide is produced by the British Vehicle Rental and Leasing Association (BVRLA) and offers an industry-standard description of acceptable levels of fair wear and tear. We recommend that you read this information both at the start and again towards the end of your car lease.&nbsp;</p>
+                                    <p>For more information from the BVRLA please see here <a href="https://www.bvrla.co.uk/guidance/fair-wear-tear.html">BVRLA</a></p>
+                                    <p>Each finance company also produces its own set of fair wear and tear guidelines which we also recommend you read, below is some main points to consider.&nbsp;</p>
                                 </div>
                             </section>
 
-                            {/* Full Width Image similar to the one found */}
-                            <section className="block-columns-puff spacing-short">
-                                <div className="image image-grid image-grid--one-column">
-                                    <div className="image-wrapper">
-                                        <div className="image-aspect-ratio-placeholder" style={{ paddingBottom: '50%' }}>
-                                            <Image
-                                                src="/uploads/Van-Wear-And-Tear-And-How-To-Prevent-It-image(1523x762-crop).jpg"
-                                                alt="Fair Wear and Tear"
-                                                fill
-                                                sizes="100vw"
-                                                className="image-fit"
-                                            />
-                                        </div>
-                                    </div>
+                            <section className="topbottom block-accent-text block-accent-text--one-column align-left spacing-medium" style={{ order: 2 }}>
+                                <div className="text theme-dark-blue">
+                                    <h2>Appraising your vehicle:</h2>
+                                    <ul>
+                                        <li>Appraise your vehicle a few weeks before its due to be returned to allow time to carry out any repairs that maybe required.</li>
+                                        <li>Be honest, ask someone for a second opinion.&nbsp;</li>
+                                        <li>Do so in good light, doing so in poor light can lead to things being missed.&nbsp;</li>
+                                        <li>Always best to appraise the car once in a clean condition.</li>
+                                        <li>Inspect and check all controls, lights and equipment.</li>
+                                        <li>Check all tyres including any spare tyre to ensure not damaged.</li>
+                                        <li>Check the funders alloy damage charges, they can often be a fixed cost and less than getting them repaired.&nbsp;</li>
+                                    </ul>
+                                </div>
+                            </section>
+
+                            <section className="topbottom block-accent-text block-accent-text--one-column align-left spacing-medium" style={{ order: 3 }}>
+                                <div className="text theme-red">
+                                    <h2>Ensure:</h2>
+                                    <ul>
+                                        <li>Your vehicle has been maintained according to manufacturer standards.</li>
+                                        <li>Electronic features are working correctly.</li>
+                                        <li>You have a full set of keys and documentation.</li>
+                                        <li>The interior is in good condition.</li>
+                                        <li>The exterior has only minor surface damage.</li>
+                                    </ul>
+                                </div>
+                            </section>
+
+                            <section className="topbottom block-accent-text block-accent-text--one-column align-left spacing-medium" style={{ order: 4 }}>
+                                <div className="text theme-dark-blue">
+                                    <h2>Common Problems:</h2>
+                                    <ul>
+                                        <li>Stains, rips, tears and burns on seat.</li>
+                                        <li>Scratched or scuffed paintwork.</li>
+                                        <li>Chips and dents on the bodywork.</li>
+                                        <li>Damage to wheels and trims.</li>
+                                        <li>Scratches over 25mm (relative to the vehicle's age and mileage).</li>
+                                        <li>Scratches under 25mm (where the primer and bare metal is showing).</li>
+                                        <li>Accident damage and dents.</li>
+                                        <li>Missing sets of keys.</li>
+                                    </ul>
                                 </div>
                             </section>
 
 
                         </div>
                     </div>
-                    {/* Order 4: Contact Section (Implied) */}
-                    <div className="guides-Form" style={{ order: 4 }}>
-                        <div className="guides-Form-main">
-                            <ContactSectionBlock />
-                        </div>
-                    </div>
+
                 </div>
             </div>
         </div>
