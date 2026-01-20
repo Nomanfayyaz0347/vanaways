@@ -57,13 +57,13 @@ export const IsElectricContent = () => {
                             <p>Access to a reliable and widespread charging network is crucial for electric van fleets to minimise downtime and ensure efficient operations.</p>
                             <p>Rapid charging facilities enable quick turnarounds, enhancing productivity, while strategic route planning helps mitigate range anxiety and maximise vehicle utilisation. A robust charging infrastructure fosters confidence among businesses looking to transition to electric fleets, aligning with environmental goals, driving innovation towards a greener future.</p>
                             <p>In Zapmap’s EV charging statistics 2024, the end of January saw a total of 55,301 charging points across the UK which is a 46% increase since January 2023.</p>
-                            <p style={{ position: 'relative', paddingBottom: '56.25%', height: 0, overflow: 'hidden' }}>
+                            <p style={{ position: 'relative', paddingBottom: '20.25%', height: 0, overflow: 'hidden' }}>
                                 <iframe
                                     src="https://map.openchargemap.io/?mode=embedded"
                                     width="100%"
-                                    height="500px"
+                                    height="300px"
                                     allowFullScreen
-                                    style={{ border: 0, position: 'absolute', top: 0, left: 0, width: '100%', height: '100%' }}
+                                    style={{ border: 0, position: 'absolute', top: 0, left: 0, width: '100%', height: '300px' }}
                                     title="Open Charge Map"
                                 ></iframe>
                             </p>

@@ -20812,3 +20812,8 @@ section.guides-header.full-header-ctr {
     height: 100%;
     width: 100%;
 }
+
+.nav-strip-grid-item--title,
+.nav-strip-grid-item--title .nav-strip-grid-item-content {
+    padding: 3em 2em 6em;
+}

@@ -1,5 +1,5 @@
 import React from 'react';
-import { GlobalContactForm } from "@/components/shared/GlobalContactForm";
+
 
 export const UlezCazContent = () => {
     return (

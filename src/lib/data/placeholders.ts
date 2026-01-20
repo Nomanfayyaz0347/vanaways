@@ -29,6 +29,7 @@ export interface Manufacturer {
   name: string
   slug: string
   logo: string
+  models?: Array<{ id: number; name: string; slug: string }>
 }
 
 export interface NewsArticle {
@@ -212,15 +213,105 @@ export const PLACEHOLDER_VANS: Van[] = [
 ]
 
 export const PLACEHOLDER_MANUFACTURERS: Manufacturer[] = [
-  { id: 1, name: 'Ford', slug: 'ford', logo: 'https://placehold.co/160x80/fff/666?text=Ford' },
-  { id: 2, name: 'Mercedes-Benz', slug: 'mercedes-benz', logo: 'https://placehold.co/160x80/fff/666?text=Mercedes' },
-  { id: 3, name: 'Volkswagen', slug: 'volkswagen', logo: 'https://placehold.co/160x80/fff/666?text=VW' },
-  { id: 4, name: 'Renault', slug: 'renault', logo: 'https://placehold.co/160x80/fff/666?text=Renault' },
-  { id: 5, name: 'Peugeot', slug: 'peugeot', logo: 'https://placehold.co/160x80/fff/666?text=Peugeot' },
-  { id: 6, name: 'Citroën', slug: 'citroen', logo: 'https://placehold.co/160x80/fff/666?text=Citroen' },
-  { id: 7, name: 'Nissan', slug: 'nissan', logo: 'https://placehold.co/160x80/fff/666?text=Nissan' },
-  { id: 8, name: 'Toyota', slug: 'toyota', logo: 'https://placehold.co/160x80/fff/666?text=Toyota' },
-  { id: 9, name: 'Vauxhall', slug: 'vauxhall', logo: 'https://placehold.co/160x80/fff/666?text=Vauxhall' },
+  {
+    id: 1,
+    name: 'Ford',
+    slug: 'ford',
+    logo: 'https://placehold.co/160x80/fff/666?text=Ford',
+    models: [
+      { id: 101, name: 'Transit', slug: 'transit' },
+      { id: 102, name: 'Transit Custom', slug: 'transit-custom' },
+      { id: 103, name: 'Transit Connect', slug: 'transit-connect' },
+      { id: 104, name: 'Ranger', slug: 'ranger' },
+    ]
+  },
+  {
+    id: 2,
+    name: 'Mercedes-Benz',
+    slug: 'mercedes-benz',
+    logo: 'https://placehold.co/160x80/fff/666?text=Mercedes',
+    models: [
+      { id: 201, name: 'Sprinter', slug: 'sprinter' },
+      { id: 202, name: 'Vito', slug: 'vito' },
+      { id: 203, name: 'Citan', slug: 'citan' },
+    ]
+  },
+  {
+    id: 3,
+    name: 'Volkswagen',
+    slug: 'volkswagen',
+    logo: 'https://placehold.co/160x80/fff/666?text=VW',
+    models: [
+      { id: 301, name: 'Caddy', slug: 'caddy' },
+      { id: 302, name: 'Transporter', slug: 'transporter' },
+      { id: 303, name: 'Crafter', slug: 'crafter' },
+    ]
+  },
+  {
+    id: 4,
+    name: 'Renault',
+    slug: 'renault',
+    logo: 'https://placehold.co/160x80/fff/666?text=Renault',
+    models: [
+      { id: 401, name: 'Kangoo', slug: 'kangoo' },
+      { id: 402, name: 'Trafic', slug: 'trafic' },
+      { id: 403, name: 'Master', slug: 'master' },
+    ]
+  },
+  {
+    id: 5,
+    name: 'Peugeot',
+    slug: 'peugeot',
+    logo: 'https://placehold.co/160x80/fff/666?text=Peugeot',
+    models: [
+      { id: 501, name: 'Partner', slug: 'partner' },
+      { id: 502, name: 'Expert', slug: 'expert' },
+      { id: 503, name: 'Boxer', slug: 'boxer' },
+    ]
+  },
+  {
+    id: 6,
+    name: 'Citroën',
+    slug: 'citroen',
+    logo: 'https://placehold.co/160x80/fff/666?text=Citroen',
+    models: [
+      { id: 601, name: 'Berlingo', slug: 'berlingo' },
+      { id: 602, name: 'Dispatch', slug: 'dispatch' },
+      { id: 603, name: 'Relay', slug: 'relay' },
+    ]
+  },
+  {
+    id: 7,
+    name: 'Nissan',
+    slug: 'nissan',
+    logo: 'https://placehold.co/160x80/fff/666?text=Nissan',
+    models: [
+      { id: 701, name: 'Primastar', slug: 'primastar' },
+      { id: 702, name: 'Interstar', slug: 'interstar' },
+    ]
+  },
+  {
+    id: 8,
+    name: 'Toyota',
+    slug: 'toyota',
+    logo: 'https://placehold.co/160x80/fff/666?text=Toyota',
+    models: [
+      { id: 801, name: 'Proace', slug: 'proace' },
+      { id: 802, name: 'Proace City', slug: 'proace-city' },
+      { id: 803, name: 'Hilux', slug: 'hilux' },
+    ]
+  },
+  {
+    id: 9,
+    name: 'Vauxhall',
+    slug: 'vauxhall',
+    logo: 'https://placehold.co/160x80/fff/666?text=Vauxhall',
+    models: [
+      { id: 901, name: 'Combo', slug: 'combo' },
+      { id: 902, name: 'Vivaro', slug: 'vivaro' },
+      { id: 903, name: 'Movano', slug: 'movano' },
+    ]
+  },
 ]
 
 export const PLACEHOLDER_NEWS: NewsArticle[] = [
