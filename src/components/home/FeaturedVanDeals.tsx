@@ -77,7 +77,7 @@ const vanDeals: VanDeal[] = [
         model: '2.0 EcoBlue 130ps Limited',
         price: '289',
         image: '/uploads/Ford%20Transit%20Custom%20280%20L1%20Diesel%20FWD%20Limited.png',
-        link: '/vans/ford/transit-custom',
+        link: '/vans/ford/transit-custom-280-l1-limited',
         features: {
             transmission: 'Manual',
             fuelType: 'Diesel',

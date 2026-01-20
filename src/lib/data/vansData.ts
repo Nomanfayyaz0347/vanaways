@@ -26,6 +26,7 @@ export interface VanData {
         loadLength: string
     }
     url: string
+    featuresList?: string[] // Optional list of specific features like 'Air conditioning', 'Bluetooth'
 }
 
 export const VANS_DATA: VanData[] = [
@@ -808,6 +809,173 @@ export const VANS_DATA: VanData[] = [
             loadLength: '2512mm'
         },
         url: '/vans/fiat/scudo/scudo-l1-diesel/15-multijet-120-primo-van-2024'
+    },
+    {
+        id: 31,
+        name: 'Nissan Interstar',
+        slug: 'nissan-interstar',
+        manufacturer: { name: 'Nissan', slug: 'nissan' },
+        model: 'Interstar',
+        variant: 'Panel Van',
+        monthlyPrice: 222,
+        image: '/uploads/New Nissan Interstar Panel Van-image(1472x1000-crop).jpg',
+        highlight: 'Versatile Large Van',
+        badges: { primary: 'Best Seller', secondary: 'In Stock' },
+        features: { transmission: 'Manual', fuelType: 'Diesel', bodyType: 'Large Van', loadHeight: '1800mm', loadLength: '3000mm' },
+        featuresList: ['Air conditioning', 'Cruise control', 'Heated windows', '7" touch screen', 'Android Auto', 'Apple Carplay', 'Bluetooth', 'Rear parking sensor'],
+        url: '/vans/nissan/interstar'
+    },
+    {
+        id: 32,
+        name: 'Nissan Primastar',
+        slug: 'nissan-primastar',
+        manufacturer: { name: 'Nissan', slug: 'nissan' },
+        model: 'Primastar',
+        variant: 'Panel Van',
+        monthlyPrice: 229,
+        image: '/uploads/NISSAN PRIMASTAR 30 L1-image(1472x1000-crop).jpg',
+        highlight: 'Medium Van',
+        badges: { primary: 'Special Offer', secondary: 'Fast Delivery' },
+        features: { transmission: 'Manual', fuelType: 'Diesel', bodyType: 'Medium Van', loadHeight: '1400mm', loadLength: '2500mm' },
+        featuresList: ['Air conditioning', 'Cruise control', 'Heated windows', '7" touch screen', 'Android Auto', 'Apple Carplay', 'Bluetooth', 'Rear parking sensor'],
+        url: '/vans/nissan/primastar'
+    },
+    {
+        id: 33,
+        name: 'Nissan Townstar',
+        slug: 'nissan-townstar',
+        manufacturer: { name: 'Nissan', slug: 'nissan' },
+        model: 'Townstar',
+        variant: 'Panel Van',
+        monthlyPrice: 169,
+        image: '/uploads/New Nissan Townstar-image(1472x1000-crop).jpg',
+        highlight: 'Compact Van',
+        badges: { primary: 'City Friendly', secondary: 'Efficient' },
+        features: { transmission: 'Manual', fuelType: 'Petrol', bodyType: 'Small Van', loadHeight: '1200mm', loadLength: '1800mm' },
+        featuresList: ['Air conditioning', 'Cruise control', 'Heated windows', '7" touch screen', 'Android Auto', 'Apple Carplay', 'Bluetooth', 'Rear parking sensor'],
+        url: '/vans/nissan/townstar'
+    },
+    {
+        id: 34,
+        name: 'Citroen Berlingo',
+        slug: 'berlingo',
+        manufacturer: { name: 'Citroën', slug: 'citroen' },
+        model: 'Berlingo',
+        variant: 'Panel Van',
+        monthlyPrice: 199,
+        image: '/uploads/New%20Shape%20Citroen%20Berlingo%20Van%20M.jpg',
+        highlight: 'Small Van',
+        badges: { primary: 'Value', secondary: 'Stock' },
+        features: { transmission: 'Manual', fuelType: 'Diesel', bodyType: 'Small Van', loadHeight: '1200mm', loadLength: '1800mm' },
+        url: '/vans/citroen/berlingo'
+    },
+    {
+        id: 35,
+        name: 'Peugeot Partner',
+        slug: 'partner',
+        manufacturer: { name: 'Peugeot', slug: 'peugeot' },
+        model: 'Partner',
+        variant: 'Panel Van',
+        monthlyPrice: 209,
+        image: '/themes/vanaways/img/placeholder.png',
+        highlight: 'Partner Van',
+        badges: { primary: 'Reliable', secondary: 'Stock' },
+        features: { transmission: 'Manual', fuelType: 'Diesel', bodyType: 'Small Van', loadHeight: '1200mm', loadLength: '1800mm' },
+        url: '/vans/peugeot/partner'
+    },
+    {
+        id: 36,
+        name: 'Iveco Daily',
+        slug: 'daily',
+        manufacturer: { name: 'Iveco', slug: 'iveco' },
+        model: 'Daily',
+        variant: 'Large Van',
+        monthlyPrice: 329,
+        image: '/themes/vanaways/img/placeholder.png',
+        highlight: 'Heavy Duty',
+        badges: { primary: 'Tough', secondary: 'Stock' },
+        features: { transmission: 'Manual', fuelType: 'Diesel', bodyType: 'Large Van', loadHeight: '1900mm', loadLength: '3500mm' },
+        url: '/vans/iveco/daily'
+    },
+    {
+        id: 39,
+        name: 'Citroën Dispatch',
+        slug: 'dispatch',
+        manufacturer: { name: 'Citroën', slug: 'citroen' },
+        model: 'Dispatch',
+        variant: 'M Diesel Enterprise',
+        monthlyPrice: 219,
+        image: '/uploads/New%20Citroen%20Dispatch%20Panel%20Van.jpg',
+        highlight: 'Medium Van',
+        badges: { primary: 'Special Offer', secondary: 'Fast Delivery' },
+        features: { transmission: 'Manual', fuelType: 'Diesel', bodyType: 'Panel Van Medium', loadHeight: '1397mm', loadLength: '2512mm' },
+        url: '/vans/citroen/dispatch'
+    },
+    {
+        id: 40,
+        name: 'Citroën Relay',
+        slug: 'relay',
+        manufacturer: { name: 'Citroën', slug: 'citroen' },
+        model: 'Relay',
+        variant: '35 L3 Diesel Enterprise',
+        monthlyPrice: 249,
+        image: '/uploads/New%20Citroen%20Relay%20Panel%20Van.jpg',
+        highlight: 'Large Van',
+        badges: { primary: 'Special Offer', secondary: 'Stock' },
+        features: { transmission: 'Manual', fuelType: 'Diesel', bodyType: 'Panel Van Large', loadHeight: '1932mm', loadLength: '3705mm' },
+        url: '/vans/citroen/relay'
+    },
+    {
+        id: 37,
+        name: 'Land Rover Defender',
+        slug: 'defender',
+        manufacturer: {
+            name: 'Land Rover',
+            slug: 'land-rover'
+        },
+        model: 'Defender',
+        variant: '90 Hard Top',
+        monthlyPrice: 362,
+        image: '/uploads/Land%20Rover%20Defender%2090%20Diesel%20Auto.png',
+        highlight: 'Luxurious Workhorse',
+        badges: {
+            primary: 'Premium',
+            secondary: 'In Stock'
+        },
+        features: {
+            transmission: 'Automatic',
+            fuelType: 'Diesel',
+            bodyType: 'Commercial 4x4',
+            loadHeight: '900mm',
+            loadLength: '1030mm'
+        },
+        url: '/vans/land-rover/defender'
+    },
+    {
+        id: 38,
+        name: 'KIA PV5',
+        slug: 'pv5',
+        manufacturer: {
+            name: 'KIA',
+            slug: 'kia'
+        },
+        model: 'PV5',
+        variant: 'Cargo Electric Auto',
+        monthlyPrice: 153,
+        image: '/uploads/KIA%20PV5%20CARGO%20ELECTRIC%20Auto.png',
+        highlight: 'Future of Logistics',
+        badges: {
+            primary: 'New Arrival',
+            secondary: 'Electric'
+        },
+        features: {
+            transmission: 'Automatic',
+            fuelType: 'Electric',
+            bodyType: 'Panel Van Medium',
+            loadHeight: '1400mm',
+            loadLength: '2400mm'
+        },
+        url: '/vans/kia/pv5'
     }
 ]
 

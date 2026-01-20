@@ -8,6 +8,7 @@ import "./mega-menu.css";
 
 import { Header } from "@/components/layout/Header";
 import { Footer } from "@/components/layout/Footer";
+import { PageLoader } from "@/components/shared/PageLoader";
 
 const inter = Inter({
   variable: "--font-inter",
@@ -108,6 +109,7 @@ export default function RootLayout({
         <link rel="stylesheet" href="/themes/vanaways/css/app.min0611.css" />
       </head>
       <body className={`font-sans antialiased page-home loaded`}>
+        <PageLoader />
         <Header />
         {children}
         <Footer />

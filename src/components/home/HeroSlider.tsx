@@ -5,7 +5,7 @@ import Link from 'next/link'
 
 const heroSlides = [
     {
-        href: "/vans/ford/transit-custom",
+        href: "/vans/ford/transit-custom-280-l1-limited",
         title: "Ford Transit Custom",
         subtitle: "Limited",
         price: "£289.00",
