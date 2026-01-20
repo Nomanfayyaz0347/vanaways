@@ -10117,6 +10117,7 @@ img {
 
 .derivative-wrapper .deal-bottom .deal-spec {
     padding-top: 72px;
+    padding-bottom: 72px;
 }
 
 @media only screen and (max-width: 1200px) {
