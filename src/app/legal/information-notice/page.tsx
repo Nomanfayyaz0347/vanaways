@@ -1,0 +1,33 @@
+import type { Metadata } from 'next'
+import { informationNoticeData } from './data'
+import { Breadcrumbs } from "@/components/shared/Breadcrumbs";
+
+export const metadata: Metadata = {
+    title: 'Information Notice | Vanaways',
+    description: 'Vanaways Information Notice',
+}
+
+export default function InformationNoticePage() {
+    return (
+        <main className="page-content">
+            <Breadcrumbs />
+            <div className="ctr-double default">
+                <h1>Information Notice</h1>
+                <div className="content">
+                    {informationNoticeData.map((section, index) => (
+                        <div className='legal_box' key={index}>
+                            {section.title && (
+                                <>
+                                    <div className='legal_hea'><h3><strong>{section.title}</strong></h3></div>
+                                </>
+                            )}
+                            {section.content.map((paragraph, pIndex) => (
+                                <div className='legal_pra' key={pIndex} dangerouslySetInnerHTML={{ __html: paragraph }} />
+                            ))}
+                        </div>
+                    ))}
+                </div>
+            </div>
+        </main>
+    )
+}

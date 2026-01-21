@@ -1,47 +1,7 @@
 'use client';
 
 // Define the reviews data (static for now, matching the HTML provided)
-const reviewsData = [
-    {
-        name: "Sarah Ward",
-        image: "https://lh3.googleusercontent.com/a/ACg8ocLQEnIfCGcoUlZ4-I04GRLOBdD6NctqiIRaeA618D0Kbs-GUg=s128-c0x00000000-cc-rp-mo",
-        date: "01 September 2025",
-        text: "\"We have used Vanaways on two occasions now and the customer service has always been great.  I contacted them as our team grew and withing 2 weeks we had the vans in our yard.  Quick and efficient service all round. Tyler in the delivery department kept me up to date throughout the process.  Would certainly recommend.\""
-    },
-    {
-        name: "Michael Orimogunje",
-        image: "https://lh3.googleusercontent.com/a/ACg8ocLqbnb8zS7vY1DM8ESBWZfvZky7OW2qYi39GcyBjWBTgJ5Xag=s128-c0x00000000-cc-rp-mo-ba2",
-        date: "03 October 2025",
-        text: "\"Vanaways is really great, from contacting them up to the delivery can't be smoother than it was. These guys are professionals and I believe the best in the industry. Thanks to Philip Jones, Ross Davies, Jihad Khan and one or two individuals I had contact with throughout the process. I recommend Vanaways and will use them again.\""
-    },
-    {
-        name: "John Owens",
-        image: "https://lh3.googleusercontent.com/a-/ALV-UjWFgmWhesvKxt7hDNlkZFT_X4NskuHus3ZfT93TEIFI1MIPNYk=s128-c0x00000000-cc-rp-mo",
-        date: "17 October 2025",
-        text: "\"Fantastic service from start to finish. Liam took the time to listen to the vehicle that I wanted. Within 2 weeks the right vehicle was sourced and delivered\nJoe was on point with work out the logistics and taking care of my part ex with exception customer service\n\nThank you both\""
-    },
-    {
-        name: "Charlie B",
-        image: "https://lh3.googleusercontent.com/a/ACg8ocJ2gEI5EaUQQBfkBmziFYWflz2lAQmxmwZWk9G-Y3IFvHvkKw=s128-c0x00000000-cc-rp-mo",
-        date: "28 May 2025",
-        text: "\"I recently bought a new Ranger Platinum from Vanaways. I dealt with Chris Baxter who helped make the whole process really straight forward and kept me up to date. I would highly recommend and look forward to further business! Many thanks\""
-    },
-    {
-        name: "Stal",
-        image: "https://lh3.googleusercontent.com/a-/ALV-UjUQA8gC7j3SKYan0cC26Yd8gIs1GBcwrhByiB5P8vj73E_rtLOP-A=s128-c0x00000000-cc-rp-mo",
-        date: "31 October 2025",
-        text: "\"Staff here are so courteous & helpful, genuine in how they talk rather than that dreaded ‘business speak’.\n\nReception and offices are modern & relaxing to be in, very cool music in background too!\n\nSome place just give you the basics - but I found Vanaways completely charming throughout, really appreciated thank you.\""
-    }
-];
-
-const awardsData = [
-    "/uploads/Awards-Logos-3-image(400x400).png",
-    "/uploads/Broker%20News%20Awards%20(1)%20(1)-image(400x400).png",
-    "/uploads/CC%20AND%20V%20AWARDS-image(400x400).jpg",
-    "/uploads/Awards-Logos-6-image(400x400).png",
-    "/uploads/WVA_Finalist%20Logo-300x250-MPU-image(400x400).jpg",
-    "/uploads/Awards-Logos-8-image(400x400).png"
-];
+import { reviewsData, awardsData } from './reviewsData';
 
 const GoogleLogo = () => (
     <svg id="Google_2015_logo" xmlns="http://www.w3.org/2000/svg" width="142.035" height="46.755" viewBox="0 0 142.035 46.755">
@@ -74,7 +34,7 @@ export const ReviewsList = () => {
                                     </div>
                                 </div>
                                 <div className="review-stars star-rating">
-                                    <span className="star-rating-active star-rating-active--gold" style={{ width: '100%' }}></span>
+                                    <span className="star-rating-active star-rating-active--gold" style={{ width: `${review.rating}%` }}></span>
                                 </div>
                             </div>
                             <p className="review-text whitespace-pre-line">{review.text}</p>

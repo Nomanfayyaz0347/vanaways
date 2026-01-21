@@ -19,13 +19,9 @@ export function Navbar({ mobileMenuOpen, setMobileMenuOpen }: NavbarProps) {
         setActiveDropdown(null)
     }, [pathname, setMobileMenuOpen])
 
-    // Click outside listener removed from here as it requires a ref to the container in parent or handling it globally.
-    // However, the logic in Header.tsx was handling clicks outside 'navRef'.
-    // We can handle dropdown logic here, but if the ref is in Header (wrapping logo + menu), we might need to be careful.
-    // For now, let's keep the internal dropdown toggling logic.
-
     const toggleDropdown = (e: React.MouseEvent, name: string) => {
         e.preventDefault()
+        e.stopPropagation()
         if (activeDropdown === name) {
             setActiveDropdown(null)
         } else {
@@ -39,25 +35,23 @@ export function Navbar({ mobileMenuOpen, setMobileMenuOpen }: NavbarProps) {
     }
 
     const handleLinkClick = () => {
+        // Allow time for navigation to start before closing logic interferes, though usually fine.
         setMobileMenuOpen(false)
         setActiveDropdown(null)
     }
 
-    // Effect to close dropdowns when clicking outside - simplest way is to listen on document
     useEffect(() => {
         const handleClickOutside = (event: MouseEvent) => {
-            // Check if the click was inside the navbar. 
-            // Since we don't have a ref to the specific menu elements easily available across the split,
-            // we can rely on the fact that if it wasn't on a dropdown toggle, we close.
-            // But better: assume standard behavior. If user clicks outside the menu area.
             const target = event.target as HTMLElement;
-            if (!target.closest('.site-menu')) {
+            if (!target.closest('.site-menu') && mobileMenuOpen) {
+                // Optional: Close menu if clicking outside content on mobile?
+                // Usually handled by overlay, but resetting dropdowns helps.
                 setActiveDropdown(null)
             }
         }
         document.addEventListener('click', handleClickOutside)
         return () => document.removeEventListener('click', handleClickOutside)
-    }, [])
+    }, [mobileMenuOpen])
 
 
     return (
@@ -113,7 +107,7 @@ export function Navbar({ mobileMenuOpen, setMobileMenuOpen }: NavbarProps) {
                                         <li className="with-logo"><Link href="/vans/toyota" onClick={handleLinkClick}><img src="/themes/vanaways/img/manufacturer/toyota.svg" alt="Toyota" />Toyota</Link></li>
                                         <li className="with-logo"><Link href="/vans/vauxhall" onClick={handleLinkClick}><img src="/themes/vanaways/img/manufacturer/vauxhall.svg" alt="Vauxhall" />Vauxhall</Link></li>
                                         <li className="with-logo"><Link href="/vans/volkswagen" onClick={handleLinkClick}><img src="/themes/vanaways/img/manufacturer/volkswagen.svg" alt="Volkswagen" />Volkswagen</Link></li>
-                                        <li><Link href="/vans/manufacturers" className="text-link--accent">View All</Link></li>
+                                        <li><Link href="/vans/manufacturers" className="text-link--accent" onClick={handleLinkClick}>View All</Link></li>
                                     </ul>
                                 </div>
                             </li>
@@ -169,8 +163,6 @@ export function Navbar({ mobileMenuOpen, setMobileMenuOpen }: NavbarProps) {
                             <li className="single"><Link href="/guides/buying-guide" onClick={handleLinkClick}>Buying Guide</Link></li>
                             <li className="single"><Link href="/guides/clean-air-zones-explained" onClick={handleLinkClick}>Clean Air Zones</Link></li>
                             <li className="single"><Link href="/guides/fair-wear-tear-guide" onClick={handleLinkClick}>Fair Wear &amp; Tear Guide</Link></li>
-                            {/* <li className="single"><Link href="/guides/the-complete-guide-to-van-leasing-with-maintenance" onClick={handleLinkClick}>Guide to Full Maintenance</Link></li>
-                            <li className="single"><Link href="/guides/service-maintenance" onClick={handleLinkClick}>Service &amp; Maintenance</Link></li> */}
                             <li className="single"><Link href="/guides/van-accessories" onClick={handleLinkClick}>Van Accessories</Link></li>
                             <li className="single"><Link href="/guides/end-of-contract" onClick={handleLinkClick}>End of Contract</Link></li>
                         </ul>
@@ -183,7 +175,7 @@ export function Navbar({ mobileMenuOpen, setMobileMenuOpen }: NavbarProps) {
                         <ul className="layout module columns-8">
                             <li className="single"><Link href="/about" onClick={handleLinkClick}>Vanaways</Link></li>
                             <li className="single"><Link href="/about/meet-our-team" onClick={handleLinkClick}>Meet Our Team</Link></li>
-                            <li className="single"><Link href="https://www.assetfundinguk.co.uk/" target="_blank">Asset Funding</Link></li>
+                            <li className="single"><Link href="https://www.assetfundinguk.co.uk/" target="_blank" onClick={handleLinkClick}>Asset Funding</Link></li>
                             <li className="single"><Link href="/join-our-team" onClick={handleLinkClick}>Join Our Team</Link></li>
                             <li className="single"><Link href="/about/reviews" onClick={handleLinkClick}>Customer Reviews</Link></li>
                             <li className="single"><Link href="/faq" onClick={handleLinkClick}>FAQs</Link></li>

@@ -3,6 +3,7 @@
 import Link from 'next/link'
 import { TopBar } from './TopBar'
 import { Navbar } from './Navbar'
+import { MobileMenu } from './MobileMenu'
 import { useState, useRef } from 'react'
 import { usePathname } from 'next/navigation'
 
@@ -23,13 +24,16 @@ export function Header() {
               <img src={isHome ? "/themes/vanaways/img/logos/vanaways-red-reverse.png" : "/themes/vanaways/img/logos/logo.png"} alt="Vanaways" />
             </Link>
 
-            <Navbar mobileMenuOpen={mobileMenuOpen} setMobileMenuOpen={setMobileMenuOpen} />
+            {/* Pass false to mobileMenuOpen to disable legacy mobile menu styles while keeping the setter for route change logic */}
+            <Navbar mobileMenuOpen={false} setMobileMenuOpen={setMobileMenuOpen} />
 
             <ul className="nav-toggles inline-list layout">
               <li className="nav-toggles__nav">
+                {/* Dummy hidden element to satisfy legacy script looking for #hamburger */}
+                <div id="hamburger" style={{ display: 'none' }} />
                 <button
                   className={`hamburger hamburger--slider mobile-nav ${mobileMenuOpen ? 'active is-active' : ''}`}
-                  id="hamburger"
+                  id="mobile-menu-trigger"
                   type="button"
                   aria-label="Menu"
                   aria-controls="navigation"
@@ -45,7 +49,7 @@ export function Header() {
           </div>
         </div>
       </header>
-      {/* Mobile Menu Overlay/Container would natively be handled by the CSS logic for .site-menu.is-active if legacy CSS is used correctly */}
+      <MobileMenu isOpen={mobileMenuOpen} onClose={() => setMobileMenuOpen(false)} />
     </>
   )
 }

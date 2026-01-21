@@ -1,0 +1,315 @@
+/* Mobile Menu Styles - Dark Theme */
+
+.mm-overlay {
+    position: fixed;
+    inset: 0;
+    background-color: rgba(0, 0, 0, 0.7);
+    z-index: 99998;
+    backdrop-filter: blur(2px);
+}
+
+.mm-drawer {
+    position: fixed;
+    top: 0;
+    right: 0;
+    height: 100%;
+    width: 100%;
+    background-color: #1c1f23;
+    z-index: 99999;
+    box-shadow: -4px 0 24px rgba(0, 0, 0, 0.5);
+    display: flex;
+    flex-direction: column;
+    overflow-y: auto;
+    color: #ffffff;
+}
+
+@media (min-width: 640px) {
+    .mm-drawer {
+        width: 100%;
+    }
+}
+
+.mm-header {
+    padding: 1.5rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+    background-color: #1c1f23;
+}
+
+.mm-logo {
+    height: 2.5rem;
+    width: auto;
+}
+
+.mm-close-btn {
+    padding: 0.5rem;
+    color: #ffffff;
+    cursor: pointer;
+    background: transparent;
+    border: none;
+    transition: transform 0.2s, color 0.2s;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.mm-close-btn:hover {
+    color: #e92a3e;
+    transform: rotate(90deg);
+}
+
+.mm-nav {
+    padding: 0;
+    flex-grow: 1;
+    background: #1c1f23;
+}
+
+.mm-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+}
+
+.mm-list-item {
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+    padding: 14px 30px;
+}
+
+ul:not(.layout):not(.slick-dots):not(.list-table) {
+    margin-top: 1em !important;
+    margin-bottom: 1em !important;
+}
+
+ul:not(.layout):not(.slick-dots):not(.list-table) li:before {
+    color: #114598;
+    content: "•";
+    display: inline-block;
+    font-weight: 700;
+    margin-left: -1em;
+    width: 1em;
+    position: absolute;
+}
+
+.mm-list-item-simple {
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+    padding: 14px 30px;
+}
+
+.mm-item-toggle {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    cursor: pointer;
+    font-size: 18px;
+    font-weight: 200;
+
+    color: #ffffff;
+    transition: background-color 0.2s, color 0.2s;
+}
+
+
+.mm-item-toggle.active {
+    color: #e92a3e;
+
+}
+
+.mm-chevron {
+    color: rgba(255, 255, 255, 0.5);
+    transition: transform 0.3s ease, color 0.2s;
+}
+
+.mm-item-toggle.active .mm-chevron {
+    color: #e92a3e;
+}
+
+.mm-chevron.rotated {
+    transform: rotate(180deg);
+}
+
+.mm-accordion-content {
+    background-color: rgba(0, 0, 0, 0.2);
+    padding: 3px 0px;
+}
+
+.mm-subtitle {
+    font-weight: 600;
+    color: #9ca3af;
+    margin: 1rem 1.5rem 0.5rem;
+    font-size: 0.9rem;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+}
+
+.mm-section {
+    padding-top: 0.5rem;
+}
+
+.mm-subitem-toggle {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    cursor: pointer;
+    padding: 0.75rem 1.5rem;
+    transition: background-color 0.2s;
+}
+
+.mm-subitem-toggle:hover {
+    background-color: rgba(255, 255, 255, 0.05);
+}
+
+.mm-subtitle-interactive {
+    color: #fff;
+    font-size: 14px;
+    font-weight: 400;
+}
+
+.mm-chevron-small {
+    color: rgba(255, 255, 255, 0.5);
+    transition: transform 0.3s ease;
+}
+
+.mm-chevron-small.rotated {
+    transform: rotate(90deg);
+}
+
+.mm-sublist {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+}
+
+.mm-link {
+    color: #d1d5db;
+    border-left: 3px solid #0000;
+    padding: 2px 10px;
+    font-size: 14px;
+    text-decoration: none;
+    transition: color .2s, background-color .2s;
+    display: block;
+}
+
+.mm-link:hover {
+    color: #ffffff;
+    background-color: rgba(255, 255, 255, 0.05);
+    border-left-color: #e92a3e;
+}
+
+.mm-grid-2 {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 0.5rem;
+    padding: 0.5rem 1rem;
+    list-style: none;
+    margin: 0;
+}
+
+.mm-link-icon {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    padding: 0.75rem;
+    color: #d1d5db;
+    text-decoration: none;
+    background-color: rgba(255, 255, 255, 0.05);
+    border-radius: 6px;
+    font-size: 12px;
+    transition: background-color 0.2s;
+}
+
+.mm-link-icon:hover {
+    background-color: rgba(255, 255, 255, 0.1);
+    color: #ffffff;
+}
+
+.mm-icon {
+    width: 1.5rem;
+    height: 1.5rem;
+    object-fit: contain;
+    filter: brightness(0) invert(1);
+    /* Make logos white */
+}
+
+.mm-col-span-2 {
+    grid-column: span 2;
+}
+
+.mm-link-accent {
+    color: #e92a3e;
+    display: block;
+    padding: 0.75rem;
+    text-decoration: none;
+    font-weight: 600;
+    text-align: center;
+    background-color: rgba(233, 42, 62, 0.1);
+    border-radius: 6px;
+    margin-top: 0.5rem;
+    transition: background-color 0.2s;
+}
+
+.mm-link-accent:hover {
+    background-color: rgba(233, 42, 62, 0.2);
+}
+
+.mm-link-block {
+    display: block;
+
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 18px;
+    font-weight: 200;
+    transition: background-color 0.2s, color 0.2s;
+}
+
+.mm-link-block:hover {
+    color: #e92a3e;
+
+}
+
+.mm-list-item-contact {
+    padding: 1rem 1.5rem;
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+    margin-top: auto;
+}
+
+.mm-link-block-bold {
+    display: block;
+    padding: 1rem;
+    background-color: #e92a3e;
+    color: #ffffff;
+    font-weight: 700;
+    text-decoration: none;
+    text-align: center;
+    border-radius: 6px;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    transition: background-color 0.2s;
+}
+
+.mm-link-block-bold:hover {
+    background-color: #c91e30;
+}
+
+.mm-footer {
+    padding: 1.5rem;
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+    background-color: #15171a;
+}
+
+.mm-copyright {
+    color: #6b7280;
+    text-align: center;
+    font-size: 12px;
+}
+
+/* Fix visibility of hamburger icon on light header pages */
+.site-header:not(.site-header--home) .hamburger-inner,
+.site-header:not(.site-header--home) .hamburger-inner::before,
+.site-header:not(.site-header--home) .hamburger-inner::after {
+    background-color: #114598;
+}

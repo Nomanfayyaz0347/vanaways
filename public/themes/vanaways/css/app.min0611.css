@@ -194,11 +194,7 @@ html {
     line-height: 10px;
 }
 
-@media only screen and (max-width: 480px) {
-    html {
-        font-size: 9px;
-    }
-}
+
 
 @media only screen and (max-width: 320px) {
     html {
@@ -19404,7 +19400,7 @@ a {
 
     .dropdown-menu:not(.datepicker-dropdown)>a:before {
         background-image: url(../img/icons/caret.svg);
-        left: -14px;
+        left: 0px;
         right: unset;
         top: 1.1em;
         -webkit-transform: rotate(0);
@@ -20818,4 +20814,134 @@ section.guides-header.full-header-ctr {
 .nav-strip-grid-item--title,
 .nav-strip-grid-item--title .nav-strip-grid-item-content {
     padding: 3em 2em 6em;
+}
+
+.legal_box {
+    margin: 30px 0px;
+}
+
+.legal_hea {
+    margin-bottom: 12px;
+}
+
+
+
+
+
+
+
+
+
+
+
+@media only screen and (max-width: 480px) {
+    html {
+        font-size: 9px;
+    }
+
+    .road-svg {
+        transform: scale(0.4) !important;
+        bottom: -48px !important;
+        right: 86px !important;
+        height: 407px !important;
+        top: auto !important;
+        left: -269px !important;
+        margin: auto !important;
+        width: 100% !important;
+    }
+
+    .deal-box .padding {
+        padding: 6px 6px;
+    }
+
+    .deal-box-features .feature-list {
+        grid-template-columns: 1fr 1fr 1fr;
+        gap: 2px 2px;
+    }
+
+    .deal-box-features .feature-list .feature {
+        gap: 5px;
+        flex-direction: row;
+    }
+
+    .deal-box-features .feature-list .feature-icon {
+        width: 20px;
+        min-width: 20px;
+    }
+
+    .deal-box .deal-box-title .deal-box-content h3 a {
+        font-size: 18px;
+        font-weight: 400;
+    }
+
+    .deal-box .deal-box-title .deal-box-content p.text-grey {
+        font-size: 14px;
+    }
+
+    .blog-strip-list .blog-article .blog-article-img {
+
+        width: 100%;
+    }
+
+    .offers-strip .glider-arrows .glider-arrow {
+
+        padding: 0px 10px;
+
+    }
+
+    .blog-info {
+        justify-content: flex-start;
+    }
+
+    .full-header-intro-search.ctr-triple {
+        padding: 0;
+    }
+
+    .quick-search .search-form .form .form-group .select-css {
+
+        padding-bottom: 6px;
+        padding-top: 6px;
+        background-position: right 4px top 50%;
+        font-size: 14px;
+        padding-left: 6px;
+    }
+
+
+    .quick-search .search-form .form>.form-row {
+        display: grid;
+        grid-template-columns: 50% 50%;
+        gap: 0;
+        margin: 0;
+        padding: 0;
+    }
+
+    .quick-search .search-form .form .form-group button {
+        font-size: 14px;
+        padding: 0;
+    }
+
+    .quick-search .search-form .form .form-group button .icon {
+
+        font-size: 0;
+        width: 0;
+        height: 0;
+    }
+
+    .full-header-home .full-header-intro {
+
+        gap: 20px 0px;
+    }
+
+    .full-header-ctr .full-header-intro p {
+
+        margin-bottom: 4px;
+    }
+
+
+
+
+
+
+
+
 }

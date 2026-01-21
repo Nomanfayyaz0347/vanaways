@@ -6,6 +6,7 @@ import { Toaster } from 'sonner'
 import Script from 'next/script'
 import "./mega-menu.css";
 
+
 import { Header } from "@/components/layout/Header";
 import { Footer } from "@/components/layout/Footer";
 import { PageLoader } from "@/components/shared/PageLoader";
@@ -107,6 +108,7 @@ export default function RootLayout({
           dangerouslySetInnerHTML={{ __html: JSON.stringify(organizationSchema) }}
         />
         <link rel="stylesheet" href="/themes/vanaways/css/app.min0611.css" />
+        <link rel="stylesheet" href="/themes/vanaways/css/alertify.min.css" />
       </head>
       <body className={`font-sans antialiased page-home loaded`}>
         <PageLoader />

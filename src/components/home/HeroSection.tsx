@@ -71,7 +71,7 @@ export const HeroSection = () => {
                     xmlns="http://www.w3.org/2000/svg"
                     viewBox="0 0 848.143 739.698"
                     preserveAspectRatio="xMaxYMid meet"
-                    style={{ position: 'absolute', right: 0, top: 0, height: '100%', width: 'auto', transform: 'scale(0.8)', transformOrigin: 'right center' }}
+                    style={{ position: 'absolute', right: -48, top: 51, height: '100%', width: 'auto', transform: 'scale(0.8)', transformOrigin: 'right center' }}
                 >
                     <g transform="translate(0.418 1.966)">
                         <g transform="translate(5.082 5.083)">
