@@ -13975,6 +13975,7 @@ img {
     -ms-flex-align: center;
     align-items: center;
     gap: 10px;
+    justify-content: center;
 }
 
 .blog-info svg {
