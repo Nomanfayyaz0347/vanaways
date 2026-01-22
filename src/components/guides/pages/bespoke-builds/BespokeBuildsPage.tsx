@@ -2,6 +2,7 @@ import { Guide } from "../../guidesData";
 import { GuideHeader } from "../../GuideHeader";
 import { ContactSectionBlock } from "../../blocks/ContactSectionBlock";
 import Image from "next/image";
+import { getCloudinaryUrl } from '@/lib/cloudinary';
 
 interface Props {
     guide: Guide;
@@ -55,7 +56,7 @@ export const BespokeBuildsPage = ({ guide }: Props) => {
                                     <div className="image-wrapper">
                                         <div className="image-aspect-ratio-placeholder" style={{ paddingBottom: '76.25%' }}>
                                             <Image
-                                                src="/uploads/Tippers-image(1440x1098-crop).png"
+                                                src={getCloudinaryUrl("/uploads/Tippers-image(1440x1098-crop).png")}
                                                 alt="Tippers"
                                                 fill
                                                 sizes="(max-width: 768px) 100vw, 33vw"
@@ -66,7 +67,7 @@ export const BespokeBuildsPage = ({ guide }: Props) => {
                                     <div className="image-wrapper">
                                         <div className="image-aspect-ratio-placeholder" style={{ paddingBottom: '76.25%' }}>
                                             <Image
-                                                src="/uploads/Low Loader Vans-image(1440x1098-crop).png"
+                                                src={getCloudinaryUrl("/uploads/Low Loader Vans-image(1440x1098-crop).png")}
                                                 alt="Low Loader Vans"
                                                 fill
                                                 sizes="(max-width: 768px) 100vw, 33vw"
@@ -77,7 +78,7 @@ export const BespokeBuildsPage = ({ guide }: Props) => {
                                     <div className="image-wrapper">
                                         <div className="image-aspect-ratio-placeholder" style={{ paddingBottom: '76.25%' }}>
                                             <Image
-                                                src="/uploads/Curtainside Vans-image(1440x1098-crop).png"
+                                                src={getCloudinaryUrl("/uploads/Curtainside Vans-image(1440x1098-crop).png")}
                                                 alt="Curtainside Vans"
                                                 fill
                                                 sizes="(max-width: 768px) 100vw, 33vw"
@@ -88,7 +89,7 @@ export const BespokeBuildsPage = ({ guide }: Props) => {
                                     <div className="image-wrapper">
                                         <div className="image-aspect-ratio-placeholder" style={{ paddingBottom: '76.25%' }}>
                                             <Image
-                                                src="/uploads/Luton Vans-image(1440x1098-crop).png"
+                                                src={getCloudinaryUrl("/uploads/Luton Vans-image(1440x1098-crop).png")}
                                                 alt="Luton Vans"
                                                 fill
                                                 sizes="(max-width: 768px) 100vw, 33vw"

@@ -1,6 +1,7 @@
 import React from 'react';
 import Image from 'next/image';
 import Link from 'next/link';
+import { getCloudinaryUrl } from '@/lib/cloudinary';
 
 export const RunningCostsContent = () => {
     return (
@@ -100,7 +101,7 @@ export const RunningCostsContent = () => {
                                 <div className="image">
                                     <picture style={{ maxHeight: 'unset' }}>
                                         <Image
-                                            src="/uploads/closeup-motorhome-electricity-outlet-attached-white-rv-campervan_729110-267-image(960x732-crop).jpg"
+                                            src={getCloudinaryUrl("/uploads/closeup-motorhome-electricity-outlet-attached-white-rv-campervan_729110-267-image(960x732-crop).jpg")}
                                             alt="Electric Van Charging"
                                             width={960}
                                             height={732}
@@ -119,7 +120,7 @@ export const RunningCostsContent = () => {
                             <div className="image image-grid image-grid--one-column">
                                 <div className="image-wrapper">
                                     <picture style={{ height: 'fit-content' }}>
-                                        <Image src="/uploads/Screenshot 2024-09-18 143100-image().png" alt="Running Cost Chart 1" width={1440} height={1098} style={{ maxWidth: '100%', height: 'auto' }} />
+                                        <Image src={getCloudinaryUrl("/uploads/Screenshot 2024-09-18 143100-image().png")} alt="Running Cost Chart 1" width={1440} height={1098} style={{ maxWidth: '100%', height: 'auto' }} />
                                     </picture>
                                 </div>
                             </div>
@@ -129,12 +130,12 @@ export const RunningCostsContent = () => {
                             <div className="image image-grid image-grid--two-column">
                                 <div className="image-wrapper">
                                     <picture style={{ height: 'fit-content' }}>
-                                        <Image src="/uploads/Screenshot 2024-09-18 151848-image().png" alt="Running Cost Chart 2" width={1440} height={1098} style={{ maxWidth: '100%', height: 'auto' }} />
+                                        <Image src={getCloudinaryUrl("/uploads/Screenshot 2024-09-18 151848-image().png")} alt="Running Cost Chart 2" width={1440} height={1098} style={{ maxWidth: '100%', height: 'auto' }} />
                                     </picture>
                                 </div>
                                 <div className="image-wrapper">
                                     <picture style={{ height: 'fit-content' }}>
-                                        <Image src="/uploads/Screenshot 2024-09-18 151909-image().png" alt="Running Cost Chart 3" width={1440} height={1098} style={{ maxWidth: '100%', height: 'auto' }} />
+                                        <Image src={getCloudinaryUrl("/uploads/Screenshot 2024-09-18 151909-image().png")} alt="Running Cost Chart 3" width={1440} height={1098} style={{ maxWidth: '100%', height: 'auto' }} />
                                     </picture>
                                 </div>
                             </div>
@@ -144,7 +145,7 @@ export const RunningCostsContent = () => {
                             <div className="image image-grid image-grid--one-column">
                                 <div className="image-wrapper">
                                     <picture style={{ height: 'fit-content' }}>
-                                        <Image src="/uploads/Screenshot 2024-09-18 153541-image().png" alt="Running Cost Chart 4" width={1440} height={1098} style={{ maxWidth: '100%', height: 'auto' }} />
+                                        <Image src={getCloudinaryUrl("/uploads/Screenshot 2024-09-18 153541-image().png")} alt="Running Cost Chart 4" width={1440} height={1098} style={{ maxWidth: '100%', height: 'auto' }} />
                                     </picture>
                                 </div>
                             </div>
@@ -154,12 +155,12 @@ export const RunningCostsContent = () => {
                             <div className="image image-grid image-grid--two-column">
                                 <div className="image-wrapper">
                                     <picture style={{ height: 'fit-content' }}>
-                                        <Image src="/uploads/test-image().png" alt="Running Cost Chart 5" width={1440} height={1098} style={{ maxWidth: '100%', height: 'auto' }} />
+                                        <Image src={getCloudinaryUrl("/uploads/test-image().png")} alt="Running Cost Chart 5" width={1440} height={1098} style={{ maxWidth: '100%', height: 'auto' }} />
                                     </picture>
                                 </div>
                                 <div className="image-wrapper">
                                     <picture style={{ height: 'fit-content' }}>
-                                        <Image src="/uploads/Screenshot 2024-09-18 110914-image().png" alt="Running Cost Chart 6" width={1440} height={1098} style={{ maxWidth: '100%', height: 'auto' }} />
+                                        <Image src={getCloudinaryUrl("/uploads/Screenshot 2024-09-18 110914-image().png")} alt="Running Cost Chart 6" width={1440} height={1098} style={{ maxWidth: '100%', height: 'auto' }} />
                                     </picture>
                                 </div>
                             </div>
@@ -195,17 +196,17 @@ export const RunningCostsContent = () => {
                             <div className="image image-grid image-grid--three-column">
                                 <div className="image-wrapper">
                                     <picture style={{ height: 'fit-content' }}>
-                                        <Image src="/uploads/Service Tyre-image().jpg" alt="Service Tyre" width={1440} height={1098} style={{ maxWidth: '100%', height: 'auto' }} />
+                                        <Image src={getCloudinaryUrl("/uploads/Service Tyre-image().jpg")} alt="Service Tyre" width={1440} height={1098} style={{ maxWidth: '100%', height: 'auto' }} />
                                     </picture>
                                 </div>
                                 <div className="image-wrapper">
                                     <picture style={{ height: 'fit-content' }}>
-                                        <Image src="/uploads/eLECTRIC sERVICE-image().jpg" alt="Electric Service" width={1440} height={1098} style={{ maxWidth: '100%', height: 'auto' }} />
+                                        <Image src={getCloudinaryUrl("/uploads/eLECTRIC sERVICE-image().jpg")} alt="Electric Service" width={1440} height={1098} style={{ maxWidth: '100%', height: 'auto' }} />
                                     </picture>
                                 </div>
                                 <div className="image-wrapper">
                                     <picture style={{ height: 'fit-content' }}>
-                                        <Image src="/uploads/Electric Service 2-image().jpg" alt="Electric Service 2" width={1440} height={1098} style={{ maxWidth: '100%', height: 'auto' }} />
+                                        <Image src={getCloudinaryUrl("/uploads/Electric Service 2-image().jpg")} alt="Electric Service 2" width={1440} height={1098} style={{ maxWidth: '100%', height: 'auto' }} />
                                     </picture>
                                 </div>
                             </div>

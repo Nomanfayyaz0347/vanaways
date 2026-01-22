@@ -1,6 +1,7 @@
 'use client'
 
 import Link from 'next/link'
+import { getCloudinaryUrl } from '@/lib/cloudinary'
 
 export default function NotFound() {
     return (
@@ -8,7 +9,7 @@ export default function NotFound() {
             <div className="ctr-double centered" style={{ padding: '100px 20px', textAlign: 'center' }}>
                 <div style={{ marginBottom: '40px' }}>
                     <img
-                        src="/themes/vanaways/img/logos/logo.png"
+                        src={getCloudinaryUrl("/themes/vanaways/img/logos/logo.png")}
                         alt="Vanaways Logo"
                         style={{ maxWidth: '250px', margin: '0 auto' }}
                     />

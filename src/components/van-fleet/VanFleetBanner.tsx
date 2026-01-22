@@ -1,5 +1,6 @@
 import React from 'react';
 import Image from 'next/image';
+import { getCloudinaryUrl } from '@/lib/cloudinary';
 
 export const VanFleetBanner = () => {
     return (
@@ -14,7 +15,7 @@ export const VanFleetBanner = () => {
             </div>
             <div className="full-header-background full-header-background--alt" id="full-header-background">
                 <Image
-                    src="/uploads/isolated-delivery-three-vans-3d-illustration-image().png"
+                    src={getCloudinaryUrl("/uploads/isolated-delivery-three-vans-3d-illustration-image().png")}
                     alt="Van Fleets"
                     width={810}
                     height={630}

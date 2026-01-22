@@ -1,5 +1,6 @@
 import React from 'react';
 import Image from 'next/image';
+import { getCloudinaryUrl } from '@/lib/cloudinary';
 
 export const IsElectricContent = () => {
     return (
@@ -17,7 +18,7 @@ export const IsElectricContent = () => {
                             <div className="image">
                                 <picture style={{ maxHeight: '400px', width: '100%' }}>
                                     <Image
-                                        src="/uploads/Electric van small-image(960x732-crop).jpg"
+                                        src={getCloudinaryUrl("/uploads/Electric van small-image(960x732-crop).jpg")}
                                         alt="Electric Van"
                                         width={960}
                                         height={732}
@@ -39,7 +40,7 @@ export const IsElectricContent = () => {
                         <div className="text">
                             <p>
                                 <Image
-                                    src="/uploads/Electric-Vans-Website-1.png"
+                                    src={getCloudinaryUrl("/uploads/Electric-Vans-Website-1.png")}
                                     alt="Electric Vans Info"
                                     width={1920}
                                     height={432}
@@ -85,7 +86,7 @@ export const IsElectricContent = () => {
                             <div className="image">
                                 <picture style={{ maxHeight: '400px' }}>
                                     <Image
-                                        src="/uploads/Electric-Vans-Resized (1)-image().png"
+                                        src={getCloudinaryUrl("/uploads/Electric-Vans-Resized (1)-image().png")}
                                         alt="Environmental Impact"
                                         width={960}
                                         height={732}

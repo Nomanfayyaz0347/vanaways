@@ -3,6 +3,7 @@
 import React, { useState, useEffect } from 'react'
 import Link from 'next/link'
 import { usePathname } from 'next/navigation'
+import { getCloudinaryUrl } from '@/lib/cloudinary'
 
 interface NavbarProps {
     mobileMenuOpen: boolean
@@ -95,18 +96,18 @@ export function Navbar({ mobileMenuOpen, setMobileMenuOpen }: NavbarProps) {
                                 <p className="semi-bold">Manufacturers</p>
                                 <div className="dropdown-level-2">
                                     <ul className="layout module">
-                                        <li className="with-logo"><Link href="/vans/citroen" onClick={handleLinkClick}><img src="/themes/vanaways/img/manufacturer/citroën.svg" alt="Citroën" />Citroën</Link></li>
-                                        <li className="with-logo"><Link href="/vans/fiat" onClick={handleLinkClick}><img src="/themes/vanaways/img/manufacturer/fiat.svg" alt="Fiat" />Fiat</Link></li>
-                                        <li className="with-logo"><Link href="/vans/ford" onClick={handleLinkClick}><img src="/themes/vanaways/img/manufacturer/ford.svg" alt="Ford" />Ford</Link></li>
-                                        <li className="with-logo"><Link href="/vans/iveco" onClick={handleLinkClick}><img src="/themes/vanaways/img/manufacturer/iveco.svg" alt="Iveco" />Iveco</Link></li>
-                                        <li className="with-logo"><Link href="/vans/maxus" onClick={handleLinkClick}><img src="/themes/vanaways/img/manufacturer/maxus.svg" alt="Maxus" />Maxus</Link></li>
-                                        <li className="with-logo"><Link href="/vans/mercedes-benz" onClick={handleLinkClick}><img src="/themes/vanaways/img/manufacturer/mercedes-benz.svg" alt="Mercedes-Benz" />Mercedes-Benz</Link></li>
-                                        <li className="with-logo"><Link href="/vans/nissan" onClick={handleLinkClick}><img src="/themes/vanaways/img/manufacturer/nissan.svg" alt="Nissan" />Nissan</Link></li>
-                                        <li className="with-logo"><Link href="/vans/peugeot" onClick={handleLinkClick}><img src="/themes/vanaways/img/manufacturer/peugeot.svg" alt="Peugeot" />Peugeot</Link></li>
-                                        <li className="with-logo"><Link href="/vans/renault" onClick={handleLinkClick}><img src="/themes/vanaways/img/manufacturer/renault.svg" alt="Renault" />Renault</Link></li>
-                                        <li className="with-logo"><Link href="/vans/toyota" onClick={handleLinkClick}><img src="/themes/vanaways/img/manufacturer/toyota.svg" alt="Toyota" />Toyota</Link></li>
-                                        <li className="with-logo"><Link href="/vans/vauxhall" onClick={handleLinkClick}><img src="/themes/vanaways/img/manufacturer/vauxhall.svg" alt="Vauxhall" />Vauxhall</Link></li>
-                                        <li className="with-logo"><Link href="/vans/volkswagen" onClick={handleLinkClick}><img src="/themes/vanaways/img/manufacturer/volkswagen.svg" alt="Volkswagen" />Volkswagen</Link></li>
+                                        <li className="with-logo"><Link href="/vans/citroen" onClick={handleLinkClick}><img src={getCloudinaryUrl("/themes/vanaways/img/manufacturer/citroën.svg")} alt="Citroën" />Citroën</Link></li>
+                                        <li className="with-logo"><Link href="/vans/fiat" onClick={handleLinkClick}><img src={getCloudinaryUrl("/themes/vanaways/img/manufacturer/fiat.svg")} alt="Fiat" />Fiat</Link></li>
+                                        <li className="with-logo"><Link href="/vans/ford" onClick={handleLinkClick}><img src={getCloudinaryUrl("/themes/vanaways/img/manufacturer/ford.svg")} alt="Ford" />Ford</Link></li>
+                                        <li className="with-logo"><Link href="/vans/iveco" onClick={handleLinkClick}><img src={getCloudinaryUrl("/themes/vanaways/img/manufacturer/iveco.svg")} alt="Iveco" />Iveco</Link></li>
+                                        <li className="with-logo"><Link href="/vans/maxus" onClick={handleLinkClick}><img src={getCloudinaryUrl("/themes/vanaways/img/manufacturer/maxus.svg")} alt="Maxus" />Maxus</Link></li>
+                                        <li className="with-logo"><Link href="/vans/mercedes-benz" onClick={handleLinkClick}><img src={getCloudinaryUrl("/themes/vanaways/img/manufacturer/mercedes-benz.svg")} alt="Mercedes-Benz" />Mercedes-Benz</Link></li>
+                                        <li className="with-logo"><Link href="/vans/nissan" onClick={handleLinkClick}><img src={getCloudinaryUrl("/themes/vanaways/img/manufacturer/nissan.svg")} alt="Nissan" />Nissan</Link></li>
+                                        <li className="with-logo"><Link href="/vans/peugeot" onClick={handleLinkClick}><img src={getCloudinaryUrl("/themes/vanaways/img/manufacturer/peugeot.svg")} alt="Peugeot" />Peugeot</Link></li>
+                                        <li className="with-logo"><Link href="/vans/renault" onClick={handleLinkClick}><img src={getCloudinaryUrl("/themes/vanaways/img/manufacturer/renault.svg")} alt="Renault" />Renault</Link></li>
+                                        <li className="with-logo"><Link href="/vans/toyota" onClick={handleLinkClick}><img src={getCloudinaryUrl("/themes/vanaways/img/manufacturer/toyota.svg")} alt="Toyota" />Toyota</Link></li>
+                                        <li className="with-logo"><Link href="/vans/vauxhall" onClick={handleLinkClick}><img src={getCloudinaryUrl("/themes/vanaways/img/manufacturer/vauxhall.svg")} alt="Vauxhall" />Vauxhall</Link></li>
+                                        <li className="with-logo"><Link href="/vans/volkswagen" onClick={handleLinkClick}><img src={getCloudinaryUrl("/themes/vanaways/img/manufacturer/volkswagen.svg")} alt="Volkswagen" />Volkswagen</Link></li>
                                         <li><Link href="/vans/manufacturers" className="text-link--accent" onClick={handleLinkClick}>View All</Link></li>
                                     </ul>
                                 </div>

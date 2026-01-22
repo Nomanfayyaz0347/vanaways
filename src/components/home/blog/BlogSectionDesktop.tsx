@@ -1,6 +1,7 @@
 import React from 'react'
 import Link from 'next/link'
 import { blogData } from './blogData'
+import { getCloudinaryUrl } from '@/lib/cloudinary'
 
 export const BlogSectionDesktop = () => {
     // Featured article is the first one
@@ -19,12 +20,12 @@ export const BlogSectionDesktop = () => {
                     <div className="blog-article blog-article-first">
                         <Link href={featuredArticle.href}>
                             <div className="blog-article-img">
-                                <img src={featuredArticle.image} alt={featuredArticle.alt} loading="lazy" />
+                                <img src={getCloudinaryUrl(featuredArticle.image)} alt={featuredArticle.alt} loading="lazy" />
                             </div>
                             <div className="blog-article-content">
                                 <h3>{featuredArticle.title}</h3>
                                 <div className="blog-info">
-                                    <img src="/themes/vanaways/img/logos/v-icon.svg" alt="Vanaways" width="41" height="41" />
+                                    <img src={getCloudinaryUrl("/themes/vanaways/img/logos/v-icon.svg")} alt="Vanaways" width="41" height="41" />
                                     <div className="blog-info-inner">
                                         <div className="blog-author">{featuredArticle.author}</div>
                                         <div className="blog-date"><span>{featuredArticle.date}</span></div>
@@ -40,12 +41,12 @@ export const BlogSectionDesktop = () => {
                             <div className="blog-article" key={article.id}>
                                 <Link href={article.href}>
                                     <div className="blog-article-img">
-                                        <img src={article.image} alt={article.alt} loading="lazy" />
+                                        <img src={getCloudinaryUrl(article.image)} alt={article.alt} loading="lazy" />
                                     </div>
                                     <div className="blog-article-content">
                                         <h3>{article.title}</h3>
                                         <div className="blog-info">
-                                            <img src="/themes/vanaways/img/logos/v-icon.svg" alt="Vanaways" width="41" height="41" />
+                                            <img src={getCloudinaryUrl("/themes/vanaways/img/logos/v-icon.svg")} alt="Vanaways" width="41" height="41" />
                                             <div className="blog-info-inner">
                                                 <div className="blog-author">{article.author}</div>
                                                 <div className="blog-date"><span>{article.date}</span></div>

@@ -4,9 +4,10 @@ import React from 'react'
 import Link from 'next/link'
 import { HeroSlider } from './HeroSlider'
 import { SearchBar } from './SearchBar'
+import { getCloudinaryUrl } from '@/lib/cloudinary'
 
 const heroContent = {
-    backgroundImage: "url('/themes/vanaways/img/lines-overlay.svg')",
+    backgroundImage: `url('${getCloudinaryUrl("/themes/vanaways/img/lines-overlay.svg")}')`,
     heading: "Brand New Vans, Free Fast Delivery",
     subheading: "We won’t be beaten on price or customer service.",
     cta: {
@@ -15,7 +16,7 @@ const heroContent = {
     },
     reviews: {
         href: "/about/reviews",
-        icon: "/themes/vanaways/img/icons/google-g-logo.svg",
+        icon: getCloudinaryUrl("/themes/vanaways/img/icons/google-g-logo.svg"),
         label: "Google Rating",
         score: "4.8",
         starWidth: "96%"

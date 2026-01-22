@@ -1,5 +1,6 @@
 import React from 'react';
 import Image from 'next/image';
+import { getCloudinaryUrl } from '@/lib/cloudinary';
 
 export const FleetExperts = () => {
     return (
@@ -15,7 +16,7 @@ export const FleetExperts = () => {
                         <div className="team-list-item" style={{ order: 7 }}>
                             <div className="team-list-item-icon">
                                 <Image
-                                    src="/uploads/Linkedin Frame (1)-image(226x226-crop).png"
+                                    src={getCloudinaryUrl("/uploads/Linkedin Frame (1)-image(226x226-crop).png")}
                                     alt="Business Development Manager"
                                     width={226}
                                     height={226}
@@ -72,7 +73,7 @@ export const FleetExperts = () => {
                         <div className="team-list-item" style={{ order: 5 }}>
                             <div className="team-list-item-icon">
                                 <Image
-                                    src="/uploads/Linkedin Frame-image(226x226-crop).png"
+                                    src={getCloudinaryUrl("/uploads/Linkedin Frame-image(226x226-crop).png")}
                                     alt="Business Development Director"
                                     width={226}
                                     height={226}
@@ -129,7 +130,7 @@ export const FleetExperts = () => {
                         <div className="team-list-item" style={{ order: 6 }}>
                             <div className="team-list-item-icon">
                                 <Image
-                                    src="/uploads/Linkedin Frame (3)-image(226x226-crop).png"
+                                    src={getCloudinaryUrl("/uploads/Linkedin Frame (3)-image(226x226-crop).png")}
                                     alt="Business Development Manager"
                                     width={226}
                                     height={226}

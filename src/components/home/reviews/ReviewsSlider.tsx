@@ -7,6 +7,7 @@ import "slick-carousel/slick/slick-theme.css";
 import { reviewsData, awardsData } from '@/components/about/reviews/reviewsData';
 import "./reviews-section.css";
 import { AwardsLogos } from './AwardsLogos';
+import { getCloudinaryUrl } from '@/lib/cloudinary';
 
 const GoogleLogo = () => (
     <svg id="Google_2015_logo" xmlns="http://www.w3.org/2000/svg" width="142.035" height="46.755" viewBox="0 0 142.035 46.755">
@@ -96,7 +97,7 @@ export const ReviewsSlider = () => {
                                 <article className="review" style={{ height: '100%', marginBottom: 0 }}>
                                     <div className="review-top">
                                         <div className="review-top-inner">
-                                            <img src={review.image} alt={review.name} width="46" height="46" />
+                                            <img src={getCloudinaryUrl(review.image)} alt={review.name} width="46" height="46" />
                                             <div>
                                                 <p className="review-name">{review.name}</p>
                                                 <p className="review-timestamp">{review.date}</p>

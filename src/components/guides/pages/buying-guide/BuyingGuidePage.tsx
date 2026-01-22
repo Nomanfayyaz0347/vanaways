@@ -4,6 +4,7 @@ import { ContactSectionBlock } from "../../blocks/ContactSectionBlock";
 import { ColumnsPuffBlock } from "../../blocks/ColumnsPuffBlock";
 import Image from "next/image";
 import Link from "next/link";
+import { getCloudinaryUrl } from '@/lib/cloudinary';
 
 interface Props {
     guide: Guide;
@@ -11,10 +12,10 @@ interface Props {
 
 export const BuyingGuidePage = ({ guide }: Props) => {
     const carouselItems = [
-        { image: '/uploads/New-VS-Used-7-image().png', imageWidth: 960, imageHeight: 732 },
-        { image: '/uploads/New-VS-Used-10-image().png', imageWidth: 960, imageHeight: 732 },
-        { image: '/uploads/New-VS-Used-8-image().png', imageWidth: 960, imageHeight: 732 },
-        { image: '/uploads/New-VS-Used-11-image().png', imageWidth: 960, imageHeight: 732 }
+        { image: getCloudinaryUrl('/uploads/New-VS-Used-7-image().png'), imageWidth: 960, imageHeight: 732 },
+        { image: getCloudinaryUrl('/uploads/New-VS-Used-10-image().png'), imageWidth: 960, imageHeight: 732 },
+        { image: getCloudinaryUrl('/uploads/New-VS-Used-8-image().png'), imageWidth: 960, imageHeight: 732 },
+        { image: getCloudinaryUrl('/uploads/New-VS-Used-11-image().png'), imageWidth: 960, imageHeight: 732 }
     ];
 
     return (
@@ -98,8 +99,8 @@ export const BuyingGuidePage = ({ guide }: Props) => {
                                     <div className="image">
                                         <picture style={{ maxHeight: 'unset' }}>
                                             <img
-                                                srcSet="/uploads/Citroen Dispatch NP-image(960x732-crop).png 1x, /uploads/Citroen Dispatch NP-image(1920x1464-crop).png 2x"
-                                                src="/uploads/Citroen Dispatch NP-image(960x732-crop).png"
+                                                srcSet={`${getCloudinaryUrl("/uploads/Citroen Dispatch NP-image(960x732-crop).png")} 1x, ${getCloudinaryUrl("/uploads/Citroen Dispatch NP-image(1920x1464-crop).png")} 2x`}
+                                                src={getCloudinaryUrl("/uploads/Citroen Dispatch NP-image(960x732-crop).png")}
                                                 loading="lazy"
                                                 width="960"
                                                 height="732"

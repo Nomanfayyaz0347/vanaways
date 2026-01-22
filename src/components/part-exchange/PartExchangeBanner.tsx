@@ -1,5 +1,6 @@
 import Image from 'next/image';
 import React from 'react';
+import { getCloudinaryUrl } from '@/lib/cloudinary';
 
 export const PartExchangeBanner = () => {
     return (
@@ -16,7 +17,7 @@ export const PartExchangeBanner = () => {
             <div className="full-header-background--alt" id="full-header-background">
                 <picture>
                     <Image
-                        src="/uploads/Mask Group 29-image().png"
+                        src={getCloudinaryUrl("/uploads/Mask Group 29-image().png")}
                         alt="Part Exchange"
                         width={810}
                         height={630}

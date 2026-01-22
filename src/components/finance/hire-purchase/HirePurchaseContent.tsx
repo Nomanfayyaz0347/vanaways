@@ -1,5 +1,6 @@
 import React from 'react';
 import Image from 'next/image';
+import { getCloudinaryUrl } from '@/lib/cloudinary';
 import { GlobalContactForm } from "@/components/shared/GlobalContactForm";
 
 export const HirePurchaseContent = () => {
@@ -30,7 +31,7 @@ export const HirePurchaseContent = () => {
                         <div className="column image-left">
                             <div className="image">
                                 <Image
-                                    src="/uploads/Revolutionise Your Fleet Management with Van Tracking Technology-image(960x732-crop).jpg"
+                                    src={getCloudinaryUrl("/uploads/Revolutionise Your Fleet Management with Van Tracking Technology-image(960x732-crop).jpg")}
                                     alt="Hire Purchase"
                                     width={960}
                                     height={732}

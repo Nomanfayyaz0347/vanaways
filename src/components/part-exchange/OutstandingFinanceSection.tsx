@@ -1,5 +1,6 @@
 import Image from 'next/image';
 import React from 'react';
+import { getCloudinaryUrl } from '@/lib/cloudinary';
 
 export const OutstandingFinanceSection = () => {
     return (
@@ -15,7 +16,7 @@ export const OutstandingFinanceSection = () => {
                     </div>
                     <picture>
                         <Image
-                            src="/uploads/high-angle-delivery-service-man-talking-phone-image(810x630-crop).png"
+                            src={getCloudinaryUrl("/uploads/high-angle-delivery-service-man-talking-phone-image(810x630-crop).png")}
                             alt="Part Exchange"
                             width={810}
                             height={630}

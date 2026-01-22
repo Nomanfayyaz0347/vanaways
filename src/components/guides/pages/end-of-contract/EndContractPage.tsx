@@ -1,6 +1,7 @@
 import { Guide } from "../../guidesData";
 import { GuideHeader } from "../../GuideHeader";
 import { ContactSectionBlock } from "../../blocks/ContactSectionBlock";
+import { getCloudinaryUrl } from '@/lib/cloudinary';
 
 interface Props {
     guide: Guide;
@@ -16,7 +17,7 @@ export const EndContractPage = ({ guide }: Props) => {
                     <div className="full-header-intro ctr-double">
                         <div className="full-header-intro-heading text-white">
                             <picture className="flex aling-center justify-center">
-                                <img src="/themes/vanaways/img/logos/v-icon.svg" alt="Vanaways" loading="lazy" width="41" height="41" />
+                                <img src={getCloudinaryUrl("/themes/vanaways/img/logos/v-icon.svg")} alt="Vanaways" loading="lazy" width="41" height="41" />
                             </picture>
 
                             <h1>End of Contract</h1>

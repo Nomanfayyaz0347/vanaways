@@ -1,6 +1,7 @@
 'use client';
 import Image from 'next/image';
 import React, { useState } from 'react';
+import { getCloudinaryUrl } from '@/lib/cloudinary';
 
 export const VideoSection = () => {
     const [isPlaying, setIsPlaying] = useState(false);
@@ -17,7 +18,7 @@ export const VideoSection = () => {
                     >
                         <picture>
                             <Image
-                                src="/uploads/Group 7569-image().png"
+                                src={getCloudinaryUrl("/uploads/Group 7569-image().png")}
                                 alt="Part Exchange"
                                 width={1275}
                                 height={673}

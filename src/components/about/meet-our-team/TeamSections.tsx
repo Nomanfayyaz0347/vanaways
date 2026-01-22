@@ -1,5 +1,6 @@
 import React from 'react'
 import { TeamMemberCard } from './TeamMemberCard'
+import { getCloudinaryUrl } from '@/lib/cloudinary'
 
 const teamData = [
     {

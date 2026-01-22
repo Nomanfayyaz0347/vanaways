@@ -9,6 +9,7 @@ import { ReviewsSlider } from '@/components/home/reviews/ReviewsSlider'
 import { ContactAboutSection } from '@/components/home/ContactAboutSection'
 import { Breadcrumbs } from '@/components/shared/Breadcrumbs'
 import Link from 'next/link'
+import { getCloudinaryUrl } from '@/lib/cloudinary'
 
 // NEW COMPONENTS
 import { VanBreadcrumbs } from '@/components/vans/details/VanBreadcrumbs'
@@ -163,7 +164,7 @@ export default async function CatchAllVansPage({ params }: PageProps) {
                             <section className="nav-strip nav-strip--contact ctr">
                                 <div className="nav-strip-grid">
                                     <div className="nav-strip-grid-item nav-strip-grid-item--circle">
-                                        <div className="nav-strip-grid-item-bg nav-strip-grid-item-bg--top-xl nav-strip-grid-item-bg--no-mobile" style={{ backgroundImage: "url('/themes/vanaways/img/contact-strip-3.png')" }}></div>
+                                        <div className="nav-strip-grid-item-bg nav-strip-grid-item-bg--top-xl nav-strip-grid-item-bg--no-mobile" style={{ backgroundImage: `url('${getCloudinaryUrl("/themes/vanaways/img/contact-strip-3.png")}')` }}></div>
                                         <div className="nav-strip-grid-item-content">
                                             <h2>Need Finance?</h2>
                                             <p>Buying a pickup for the weekend or running a fleet of vans for your business? We have a number of finance packages to help you fund it.</p>
@@ -184,7 +185,7 @@ export default async function CatchAllVansPage({ params }: PageProps) {
                             <section className="nav-strip nav-strip--contact ctr">
                                 <div className="nav-strip-grid">
                                     <div className="nav-strip-grid-item nav-strip-grid-item--dark nav-strip-grid-item--short nav-strip-grid-item--egg">
-                                        <div className="nav-strip-grid-item-bg nav-strip-grid-item-bg--no-mobile" style={{ backgroundImage: "url('/themes/vanaways/img/contact-strip-4.png')" }}></div>
+                                        <div className="nav-strip-grid-item-bg nav-strip-grid-item-bg--no-mobile" style={{ backgroundImage: `url('${getCloudinaryUrl("/themes/vanaways/img/contact-strip-4.png")}')` }}></div>
                                         <div className="nav-strip-grid-item-content">
                                             <h2>Get Your Part Exchange Price Now</h2>
                                             <p>Our promise is simple. We accept any van as part exchange, any condition, any age.</p>

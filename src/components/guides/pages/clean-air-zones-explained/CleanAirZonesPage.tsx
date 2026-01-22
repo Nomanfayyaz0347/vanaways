@@ -3,6 +3,7 @@ import { GuideHeader } from "../../GuideHeader";
 import { ContactSectionBlock } from "../../blocks/ContactSectionBlock";
 import Image from "next/image";
 import { ColumnsPuffBlock } from "../../blocks/ColumnsPuffBlock";
+import { getCloudinaryUrl } from '@/lib/cloudinary';
 
 interface Props {
     guide: Guide;
@@ -11,11 +12,11 @@ interface Props {
 export const CleanAirZonesPage = ({ guide }: Props) => {
     // Manually define the carousel items since we are reconstructing the page
     const carouselItems = [
-        { image: '/uploads/Slide-2-image().jpg', imageWidth: 1440, imageHeight: 1098 },
-        { image: '/uploads/Slide-3-image().jpg', imageWidth: 1440, imageHeight: 1098 },
-        { image: '/uploads/Slide-1-image().jpg', imageWidth: 1440, imageHeight: 1098 },
-        { image: '/uploads/Slide-4-image().jpg', imageWidth: 1440, imageHeight: 1098 },
-        { image: '/uploads/Slide-5-image().jpg', imageWidth: 1440, imageHeight: 1098 }
+        { image: getCloudinaryUrl('/uploads/Slide-2-image().jpg'), imageWidth: 1440, imageHeight: 1098 },
+        { image: getCloudinaryUrl('/uploads/Slide-3-image().jpg'), imageWidth: 1440, imageHeight: 1098 },
+        { image: getCloudinaryUrl('/uploads/Slide-1-image().jpg'), imageWidth: 1440, imageHeight: 1098 },
+        { image: getCloudinaryUrl('/uploads/Slide-4-image().jpg'), imageWidth: 1440, imageHeight: 1098 },
+        { image: getCloudinaryUrl('/uploads/Slide-5-image().jpg'), imageWidth: 1440, imageHeight: 1098 }
     ];
 
     return (
@@ -94,7 +95,7 @@ export const CleanAirZonesPage = ({ guide }: Props) => {
                                 <div className="image image-grid image-grid--one-column">
                                     <div className="image-wrapper">
                                         <Image
-                                            src="/uploads/Clean20Air20Zone20Pricing-image.png"
+                                            src={getCloudinaryUrl("/uploads/Clean20Air20Zone20Pricing-image.png")}
                                             alt="Clean Air Zone Pricing"
                                             width={1000}
                                             height={763}
@@ -154,7 +155,7 @@ export const CleanAirZonesPage = ({ guide }: Props) => {
                                 <div className="image image-grid image-grid--four-column">
                                     <div className="image-wrapper">
                                         <Image
-                                            src="/uploads/CAZ - Exempt Vans-High-Quality-image().jpg"
+                                            src={getCloudinaryUrl("/uploads/CAZ - Exempt Vans-High-Quality-image().jpg")}
                                             alt="Exempt Van"
                                             width={600}
                                             height={400}
@@ -164,7 +165,7 @@ export const CleanAirZonesPage = ({ guide }: Props) => {
                                     </div>
                                     <div className="image-wrapper">
                                         <Image
-                                            src="/uploads/CAZ - Exempt Vans copy copy-High-Quality-image().jpg"
+                                            src={getCloudinaryUrl("/uploads/CAZ - Exempt Vans copy copy-High-Quality-image().jpg")}
                                             alt="Exempt Van"
                                             width={600}
                                             height={400}
@@ -174,7 +175,7 @@ export const CleanAirZonesPage = ({ guide }: Props) => {
                                     </div>
                                     <div className="image-wrapper">
                                         <Image
-                                            src="/uploads/CAZ - Exempt Vans copy-High-Quality-image().jpg"
+                                            src={getCloudinaryUrl("/uploads/CAZ - Exempt Vans copy-High-Quality-image().jpg")}
                                             alt="Exempt Van"
                                             width={600}
                                             height={400}
@@ -184,7 +185,7 @@ export const CleanAirZonesPage = ({ guide }: Props) => {
                                     </div>
                                     <div className="image-wrapper">
                                         <Image
-                                            src="/uploads/CAZ - Exempt Vans copy copy copy-High-Quality-image().jpg"
+                                            src={getCloudinaryUrl("/uploads/CAZ - Exempt Vans copy copy copy-High-Quality-image().jpg")}
                                             alt="Exempt Van"
                                             width={600}
                                             height={400}
@@ -227,7 +228,7 @@ export const CleanAirZonesPage = ({ guide }: Props) => {
                                 <div className="image image-grid image-grid--three-column">
                                     <div className="image-wrapper">
                                         <Image
-                                            src="/uploads/Slide-2-image().jpg"
+                                            src={getCloudinaryUrl("/uploads/Slide-2-image().jpg")}
                                             alt="Clean Air Zone Info"
                                             width={600}
                                             height={450}
@@ -237,7 +238,7 @@ export const CleanAirZonesPage = ({ guide }: Props) => {
                                     </div>
                                     <div className="image-wrapper">
                                         <Image
-                                            src="/uploads/Slide-3-image().jpg"
+                                            src={getCloudinaryUrl("/uploads/Slide-3-image().jpg")}
                                             alt="Clean Air Zone Info"
                                             width={600}
                                             height={450}
@@ -247,7 +248,7 @@ export const CleanAirZonesPage = ({ guide }: Props) => {
                                     </div>
                                     <div className="image-wrapper">
                                         <Image
-                                            src="/uploads/Slide-1-image().jpg"
+                                            src={getCloudinaryUrl("/uploads/Slide-1-image().jpg")}
                                             alt="Clean Air Zone Info"
                                             width={600}
                                             height={450}
@@ -257,7 +258,7 @@ export const CleanAirZonesPage = ({ guide }: Props) => {
                                     </div>
                                     <div className="image-wrapper">
                                         <Image
-                                            src="/uploads/Slide-4-image().jpg"
+                                            src={getCloudinaryUrl("/uploads/Slide-4-image().jpg")}
                                             alt="Clean Air Zone Info"
                                             width={600}
                                             height={450}
@@ -267,7 +268,7 @@ export const CleanAirZonesPage = ({ guide }: Props) => {
                                     </div>
                                     <div className="image-wrapper">
                                         <Image
-                                            src="/uploads/Slide-5-image().jpg"
+                                            src={getCloudinaryUrl("/uploads/Slide-5-image().jpg")}
                                             alt="Clean Air Zone Info"
                                             width={600}
                                             height={450}

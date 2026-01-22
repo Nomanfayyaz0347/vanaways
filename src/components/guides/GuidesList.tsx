@@ -1,6 +1,7 @@
 import React from 'react';
 import Link from 'next/link';
 import { guides } from './guidesData';
+import { getCloudinaryUrl } from '@/lib/cloudinary';
 
 export const GuidesList = () => {
     return (
@@ -16,7 +17,7 @@ export const GuidesList = () => {
                             <div className="guide-article-img">
                                 <picture>
                                     <img
-                                        src={guide.image}
+                                        src={getCloudinaryUrl(guide.image)}
                                         alt={guide.title}
                                         loading="lazy"
                                         width="800"
@@ -27,7 +28,7 @@ export const GuidesList = () => {
                             <div className="guide-article-content">
                                 <picture>
                                     <img
-                                        src="/themes/vanaways/img/logos/v-icon.svg"
+                                        src={getCloudinaryUrl("/themes/vanaways/img/logos/v-icon.svg")}
                                         alt="Vanaways"
                                         loading="lazy"
                                         width="41"

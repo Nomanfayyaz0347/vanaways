@@ -1,31 +1,32 @@
 import React from 'react'
+import { getCloudinaryUrl } from '@/lib/cloudinary'
 
 const uspData = [
     {
         title: "Van Sales, Hassle Free",
         description: "With every make, model and finance type available, we have a deal that works for you",
-        icon: "/themes/vanaways/img/icons/usps/glass.svg#glass",
+        icon: getCloudinaryUrl("/themes/vanaways/img/icons/usps/glass.svg#glass"),
         width: "103px",
         height: "101px"
     },
     {
         title: "Free UK Delivery",
         description: "All of our deals on new vans include free mainland UK delivery direct to your door.",
-        icon: "/themes/vanaways/img/icons/usps/delivery.svg#delivery",
+        icon: getCloudinaryUrl("/themes/vanaways/img/icons/usps/delivery.svg#delivery"),
         width: "137px",
         height: "89px"
     },
     {
         title: "Part Exchange",
         description: "Get the most for your current van with part exchange. We collect your old van from you.",
-        icon: "/themes/vanaways/img/icons/usps/keys.svg#keys",
+        icon: getCloudinaryUrl("/themes/vanaways/img/icons/usps/keys.svg#keys"),
         width: "108px",
         height: "101px"
     },
     {
         title: "5 Star Service",
         description: "Don't just take our word for it. Our customer rate us 4.9/5.0",
-        icon: "/themes/vanaways/img/icons/usps/service.svg#service",
+        icon: getCloudinaryUrl("/themes/vanaways/img/icons/usps/service.svg#service"),
         width: "103px",
         height: "115px"
     }

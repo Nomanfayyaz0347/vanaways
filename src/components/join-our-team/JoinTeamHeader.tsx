@@ -1,3 +1,5 @@
+import { getCloudinaryUrl } from '@/lib/cloudinary';
+
 export const JoinTeamHeader = () => {
     return (
         <section className="full-header-ctr--alt full-header-overlay full-header-ctr--dark full-header-overlay--extra ctr-double">
@@ -11,8 +13,8 @@ export const JoinTeamHeader = () => {
                     <div className="full-header-intro-quote-img">
                         <picture>
                             <img
-                                srcSet="/uploads/Jed-image(112x112-crop).png 1x, /uploads/Jed-image(112x112-crop).png 2x"
-                                src="/uploads/Jed-image(112x112-crop).png"
+                                srcSet={`${getCloudinaryUrl("/uploads/Jed-image(112x112-crop).png")} 1x, ${getCloudinaryUrl("/uploads/Jed-image(112x112-crop).png")} 2x`}
+                                src={getCloudinaryUrl("/uploads/Jed-image(112x112-crop).png")}
                                 alt="Join Our Team in Bristol"
                                 loading="lazy"
                                 width="56"
@@ -29,8 +31,8 @@ export const JoinTeamHeader = () => {
             <div className="full-header-background full-header-background--alt full-header-background--absolute" id="full-header-background">
                 <picture>
                     <img
-                        srcSet="/uploads/join-our-team-image().png 1x, /uploads/join-our-team-image().png 2x"
-                        src="/uploads/join-our-team-image().png"
+                        srcSet={`${getCloudinaryUrl("/uploads/join-our-team-image().png")} 1x, ${getCloudinaryUrl("/uploads/join-our-team-image().png")} 2x`}
+                        src={getCloudinaryUrl("/uploads/join-our-team-image().png")}
                         alt="Join Our Team in Bristol"
                         loading="lazy"
                         width="810"

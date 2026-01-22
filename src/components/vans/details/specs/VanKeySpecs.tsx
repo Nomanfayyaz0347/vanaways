@@ -1,5 +1,5 @@
-
 import React from 'react'
+import { getCloudinaryUrl } from '@/lib/cloudinary'
 
 interface VanKeySpecsProps {
     features: {
@@ -19,7 +19,7 @@ export const VanKeySpecs: React.FC<VanKeySpecsProps> = ({ features }) => {
                 <div className="feature-list">
                     <div className="feature">
                         <div className="feature-icon">
-                            <img src="/themes/vanaways/img/icons/features/transmission.svg" width="30" height="30" alt="Transmission" />
+                            <img src={getCloudinaryUrl("/themes/vanaways/img/icons/features/transmission.svg")} width="30" height="30" alt="Transmission" />
                         </div>
                         <div className="feature-text">
                             <span className="feature-text-value">{features.transmission}</span>
@@ -28,7 +28,7 @@ export const VanKeySpecs: React.FC<VanKeySpecsProps> = ({ features }) => {
                     </div>
                     <div className="feature">
                         <div className="feature-icon">
-                            <img src="/themes/vanaways/img/icons/features/diesel.svg" width="30" height="30" alt="Fuel Type" />
+                            <img src={getCloudinaryUrl("/themes/vanaways/img/icons/features/diesel.svg")} width="30" height="30" alt="Fuel Type" />
                         </div>
                         <div className="feature-text">
                             <span className="feature-text-value">{features.fuelType}</span>
@@ -37,7 +37,7 @@ export const VanKeySpecs: React.FC<VanKeySpecsProps> = ({ features }) => {
                     </div>
                     <div className="feature">
                         <div className="feature-icon">
-                            <img src="/themes/vanaways/img/icons/features/van.svg" width="30" height="30" alt="Bodytype" />
+                            <img src={getCloudinaryUrl("/themes/vanaways/img/icons/features/van.svg")} width="30" height="30" alt="Bodytype" />
                         </div>
                         <div className="feature-text">
                             <span className="feature-text-value">{features.bodyType}</span>
@@ -46,7 +46,7 @@ export const VanKeySpecs: React.FC<VanKeySpecsProps> = ({ features }) => {
                     </div>
                     <div className="feature">
                         <div className="feature-icon">
-                            <img src="/themes/vanaways/img/icons/features/load-height.svg" width="30" height="30" alt="Load Height" />
+                            <img src={getCloudinaryUrl("/themes/vanaways/img/icons/features/load-height.svg")} width="30" height="30" alt="Load Height" />
                         </div>
                         <div className="feature-text">
                             <span className="feature-text-value">{features.loadHeight}</span>
@@ -55,7 +55,7 @@ export const VanKeySpecs: React.FC<VanKeySpecsProps> = ({ features }) => {
                     </div>
                     <div className="feature">
                         <div className="feature-icon">
-                            <img src="/themes/vanaways/img/icons/features/load-length.svg" width="30" height="30" alt="Load Length" />
+                            <img src={getCloudinaryUrl("/themes/vanaways/img/icons/features/load-length.svg")} width="30" height="30" alt="Load Length" />
                         </div>
                         <div className="feature-text">
                             <span className="feature-text-value">{features.loadLength}</span>

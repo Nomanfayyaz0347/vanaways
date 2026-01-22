@@ -2,6 +2,7 @@
 
 import { useEffect, useRef } from 'react'
 import Link from 'next/link'
+import { getCloudinaryUrl } from '@/lib/cloudinary'
 
 const heroSlides = [
     {
@@ -9,7 +10,7 @@ const heroSlides = [
         title: "Ford Transit Custom",
         subtitle: "Limited",
         price: "£289.00",
-        image: "/uploads/Ford%20Transit%20Custom%20280%20L1%20Diesel%20FWD%20Limited.png",
+        image: getCloudinaryUrl("/uploads/Ford%20Transit%20Custom%20280%20L1%20Diesel%20FWD%20Limited.png"),
         alt: "Ford Transit Custom Limited"
     },
     {
@@ -17,7 +18,7 @@ const heroSlides = [
         title: "Renault Trafic",
         subtitle: "Advance",
         price: "£249.00",
-        image: "/uploads/Renault%20Trafic%20HERO%20V13.png",
+        image: getCloudinaryUrl("/uploads/Renault%20Trafic%20HERO%20V13.png"),
         alt: "Renault Trafic Advance"
     },
     {
@@ -25,7 +26,7 @@ const heroSlides = [
         title: "Citroën Berlingo",
         subtitle: "Enterprise Plus",
         price: "£169.00",
-        image: "/uploads/Citron%20Berlingo%20HERO%20V13.png",
+        image: getCloudinaryUrl("/uploads/Citron%20Berlingo%20HERO%20V13.png"),
         alt: "Citroën Berlingo Enterprise Plus"
     },
     {
@@ -33,7 +34,7 @@ const heroSlides = [
         title: "Land Rover Defender",
         subtitle: "Auto",
         price: "£362.00",
-        image: "/uploads/Land%20Rover%20Defender%2090%20Diesel%20Auto.png",
+        image: getCloudinaryUrl("/uploads/Land%20Rover%20Defender%2090%20Diesel%20Auto.png"),
         alt: "Land Rover Defender Auto"
     },
     {
@@ -41,7 +42,7 @@ const heroSlides = [
         title: "KIA PV5",
         subtitle: "Auto",
         price: "£153.00",
-        image: "/uploads/KIA%20PV5%20CARGO%20ELECTRIC%20Auto.png",
+        image: getCloudinaryUrl("/uploads/KIA%20PV5%20CARGO%20ELECTRIC%20Auto.png"),
         alt: "KIA PV5 Auto"
     }
 ]

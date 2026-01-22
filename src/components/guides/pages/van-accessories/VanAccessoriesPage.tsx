@@ -2,6 +2,7 @@ import { Guide } from "../../guidesData";
 import { GuideHeader } from "../../GuideHeader";
 import { ContactSectionBlock } from "../../blocks/ContactSectionBlock";
 import Image from "next/image";
+import { getCloudinaryUrl } from '@/lib/cloudinary';
 
 interface Props {
     guide: Guide;
@@ -33,7 +34,7 @@ export const VanAccessoriesPage = ({ guide }: Props) => {
                                 <div className="column image-right">
                                     <div className="image">
                                         <picture style={{ maxHeight: '1000px' }}>
-                                            <img src="/uploads/Vehicle-Accessories-Collages-High-Quality-1-image().jpg" loading="lazy" width="960" height="732" alt="Signwriting" />
+                                            <img src={getCloudinaryUrl("/uploads/Vehicle-Accessories-Collages-High-Quality-1-image().jpg")} loading="lazy" width="960" height="732" alt="Signwriting" />
                                         </picture>
                                     </div>
                                     <div className="text">
@@ -65,7 +66,7 @@ export const VanAccessoriesPage = ({ guide }: Props) => {
                                 <div className="column image-right">
                                     <div className="image">
                                         <picture style={{ maxHeight: 'unset' }}>
-                                            <img srcSet="/uploads/Locks-Collage-High-Quality-image(960x732-crop).jpg 1x, /uploads/Locks-Collage-High-Quality-image(1920x1464-crop).jpg 2x" src="/uploads/Locks-Collage-High-Quality-image(960x732-crop).jpg" loading="lazy" width="960" height="732" alt="Linings" />
+                                            <img srcSet={`${getCloudinaryUrl("/uploads/Locks-Collage-High-Quality-image(960x732-crop).jpg")} 1x, ${getCloudinaryUrl("/uploads/Locks-Collage-High-Quality-image(1920x1464-crop).jpg")} 2x`} src={getCloudinaryUrl("/uploads/Locks-Collage-High-Quality-image(960x732-crop).jpg")} loading="lazy" width="960" height="732" alt="Linings" />
                                         </picture>
                                     </div>
                                     <div className="text">
@@ -102,7 +103,7 @@ export const VanAccessoriesPage = ({ guide }: Props) => {
                                 <div className="column image-right">
                                     <div className="image">
                                         <picture style={{ maxHeight: 'unset' }}>
-                                            <img srcSet="/uploads/Locks-Collage-High-Quality-1-image(960x732-crop).jpg 1x, /uploads/Locks-Collage-High-Quality-1-image(1920x1464-crop).jpg 2x" src="/uploads/Locks-Collage-High-Quality-1-image(960x732-crop).jpg" loading="lazy" width="960" height="732" alt="Roof Racks Details" />
+                                            <img srcSet={`${getCloudinaryUrl("/uploads/Locks-Collage-High-Quality-1-image(960x732-crop).jpg")} 1x, ${getCloudinaryUrl("/uploads/Locks-Collage-High-Quality-1-image(1920x1464-crop).jpg")} 2x`} src={getCloudinaryUrl("/uploads/Locks-Collage-High-Quality-1-image(960x732-crop).jpg")} loading="lazy" width="960" height="732" alt="Roof Racks Details" />
                                         </picture>
                                     </div>
                                     <div className="text">
@@ -122,7 +123,7 @@ export const VanAccessoriesPage = ({ guide }: Props) => {
                                 <div className="column image-right">
                                     <div className="image">
                                         <picture style={{ maxHeight: 'unset' }}>
-                                            <img srcSet="/uploads/Locks-Collage-image(960x732-crop).png 1x, /uploads/Locks-Collage-image(1920x1464-crop).png 2x" src="/uploads/Locks-Collage-image(960x732-crop).png" loading="lazy" width="960" height="732" alt="Locks" />
+                                            <img srcSet={`${getCloudinaryUrl("/uploads/Locks-Collage-image(960x732-crop).png")} 1x, ${getCloudinaryUrl("/uploads/Locks-Collage-image(1920x1464-crop).png")} 2x`} src={getCloudinaryUrl("/uploads/Locks-Collage-image(960x732-crop).png")} loading="lazy" width="960" height="732" alt="Locks" />
                                         </picture>
                                     </div>
                                     <div className="text">
@@ -141,7 +142,7 @@ export const VanAccessoriesPage = ({ guide }: Props) => {
                                 <div className="column image-right">
                                     <div className="image">
                                         <picture style={{ maxHeight: 'unset' }}>
-                                            <img srcSet="/uploads/Vehicle-Accessories-Collages-High-Quality-image(960x732-crop).jpg 1x, /uploads/Vehicle-Accessories-Collages-High-Quality-image(1920x1464-crop).jpg 2x" src="/uploads/Vehicle-Accessories-Collages-High-Quality-image(960x732-crop).jpg" loading="lazy" width="960" height="732" alt="Towbars" />
+                                            <img srcSet={`${getCloudinaryUrl("/uploads/Vehicle-Accessories-Collages-High-Quality-image(960x732-crop).jpg")} 1x, ${getCloudinaryUrl("/uploads/Vehicle-Accessories-Collages-High-Quality-image(1920x1464-crop).jpg")} 2x`} src={getCloudinaryUrl("/uploads/Vehicle-Accessories-Collages-High-Quality-image(960x732-crop).jpg")} loading="lazy" width="960" height="732" alt="Towbars" />
                                         </picture>
                                     </div>
                                     <div className="text">

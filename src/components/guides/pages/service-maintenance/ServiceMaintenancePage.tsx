@@ -2,6 +2,7 @@ import { Guide } from "../../guidesData";
 import { GuideHeader } from "../../GuideHeader";
 import { ContactSectionBlock } from "../../blocks/ContactSectionBlock";
 import Image from "next/image";
+import { getCloudinaryUrl } from '@/lib/cloudinary';
 
 interface Props {
     guide: Guide;
@@ -42,7 +43,7 @@ export const ServiceMaintenancePage = ({ guide }: Props) => {
                                             <div className="image-aspect-ratio-placeholder" style={{ paddingBottom: '76.25%' }}>
                                                 {/* Updated Image Path based on search results */}
                                                 <Image
-                                                    src="/uploads/Van-Sales-UK-Dont-Wait-Until-Its-Too-Late-The-Benefits-of-a-Maintenance-Package-image(1523x762-crop).jpg"
+                                                    src={getCloudinaryUrl("/uploads/Van-Sales-UK-Dont-Wait-Until-Its-Too-Late-The-Benefits-of-a-Maintenance-Package-image(1523x762-crop).jpg")}
                                                     alt="Benefits of a Service & Maintenance Plan"
                                                     fill
                                                     sizes="(max-width: 768px) 100vw, 50vw"

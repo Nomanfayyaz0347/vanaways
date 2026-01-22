@@ -1,5 +1,6 @@
 import Image from 'next/image';
 import React from 'react';
+import { getCloudinaryUrl } from '@/lib/cloudinary';
 
 export const ParcelVansContent = () => {
     return (
@@ -31,7 +32,7 @@ export const ParcelVansContent = () => {
                                 </div>
 
                                 <Image
-                                    src="/uploads/Slide-1-image(1440x1098-crop).png"
+                                    src={getCloudinaryUrl("/uploads/Slide-1-image(1440x1098-crop).png")}
                                     alt="Amazon Parcel Vans"
                                     width={1440}
                                     height={1098}
@@ -45,7 +46,7 @@ export const ParcelVansContent = () => {
                                 </div>
 
                                 <Image
-                                    src="/uploads/Slide-5-image(1440x1098-crop).png"
+                                    src={getCloudinaryUrl("/uploads/Slide-5-image(1440x1098-crop).png")}
                                     alt="DX Parcel Vans"
                                     width={1440}
                                     height={1098}
@@ -59,7 +60,7 @@ export const ParcelVansContent = () => {
                                 </div>
 
                                 <Image
-                                    src="/uploads/Slide-2-image(1440x1098-crop).png"
+                                    src={getCloudinaryUrl("/uploads/Slide-2-image(1440x1098-crop).png")}
                                     alt="DHL Parcel Vans"
                                     width={1440}
                                     height={1098}
@@ -73,7 +74,7 @@ export const ParcelVansContent = () => {
                                 </div>
 
                                 <Image
-                                    src="/uploads/Slide-6-image(1440x1098-crop).png"
+                                    src={getCloudinaryUrl("/uploads/Slide-6-image(1440x1098-crop).png")}
                                     alt="Parcel Force Parcel Vans"
                                     width={1440}
                                     height={1098}
@@ -91,7 +92,7 @@ export const ParcelVansContent = () => {
                                 </div>
 
                                 <Image
-                                    src="/uploads/Slide-3-image(1440x1098-crop).png"
+                                    src={getCloudinaryUrl("/uploads/Slide-3-image(1440x1098-crop).png")}
                                     alt="DPD Parcel Vans"
                                     width={1440}
                                     height={1098}
@@ -105,7 +106,7 @@ export const ParcelVansContent = () => {
                                 </div>
 
                                 <Image
-                                    src="/uploads/Slide-7-image(1440x1098-crop).png"
+                                    src={getCloudinaryUrl("/uploads/Slide-7-image(1440x1098-crop).png")}
                                     alt="Evri Parcel Vans"
                                     width={1440}
                                     height={1098}
@@ -119,7 +120,7 @@ export const ParcelVansContent = () => {
                                 </div>
 
                                 <Image
-                                    src="/uploads/Slide-4-image(1440x1098-crop).png"
+                                    src={getCloudinaryUrl("/uploads/Slide-4-image(1440x1098-crop).png")}
                                     alt="Yodel Parcel Vans"
                                     width={1440}
                                     height={1098}
@@ -133,7 +134,7 @@ export const ParcelVansContent = () => {
                                 </div>
 
                                 <Image
-                                    src="/uploads/Slide-8-image(1440x1098-crop).png"
+                                    src={getCloudinaryUrl("/uploads/Slide-8-image(1440x1098-crop).png")}
                                     alt="FedEx Parcel Vans"
                                     width={1440}
                                     height={1098}

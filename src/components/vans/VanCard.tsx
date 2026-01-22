@@ -2,6 +2,7 @@
 
 import Link from 'next/link'
 import Image from 'next/image'
+import { getCloudinaryUrl } from '@/lib/cloudinary'
 
 interface Van {
     id: number
@@ -47,11 +48,11 @@ export function VanCard({ van }: VanCardProps) {
                         <Link href={vanUrl} title={`View ${van.name} deal`}>
                             <img
                                 loading="lazy"
-                                src={van.images[0] || '/themes/vanaways/img/placeholder.png'}
+                                src={getCloudinaryUrl(van.images[0] || '/themes/vanaways/img/placeholder.png')}
                                 alt={van.name}
                                 onError={(e) => {
                                     const target = e.target as HTMLImageElement
-                                    target.src = '/themes/vanaways/img/placeholder.png'
+                                    target.src = getCloudinaryUrl('/themes/vanaways/img/placeholder.png')
                                 }}
                             />
                         </Link>
@@ -98,7 +99,7 @@ export function VanCard({ van }: VanCardProps) {
                             <div className="feature">
                                 <div className="feature-icon">
                                     <img
-                                        src="/themes/vanaways/img/icons/features/transmission.svg"
+                                        src={getCloudinaryUrl("/themes/vanaways/img/icons/features/transmission.svg")}
                                         width="30"
                                         height="30"
                                         alt="Transmission"
@@ -113,7 +114,7 @@ export function VanCard({ van }: VanCardProps) {
                             <div className="feature">
                                 <div className="feature-icon">
                                     <img
-                                        src="/themes/vanaways/img/icons/features/diesel.svg"
+                                        src={getCloudinaryUrl("/themes/vanaways/img/icons/features/diesel.svg")}
                                         width="30"
                                         height="30"
                                         alt="Fuel Type"
@@ -128,7 +129,7 @@ export function VanCard({ van }: VanCardProps) {
                             <div className="feature">
                                 <div className="feature-icon">
                                     <img
-                                        src="/themes/vanaways/img/icons/features/van.svg"
+                                        src={getCloudinaryUrl("/themes/vanaways/img/icons/features/van.svg")}
                                         width="30"
                                         height="30"
                                         alt="Bodytype"
@@ -143,7 +144,7 @@ export function VanCard({ van }: VanCardProps) {
                             <div className="feature">
                                 <div className="feature-icon">
                                     <img
-                                        src="/themes/vanaways/img/icons/features/load-height.svg"
+                                        src={getCloudinaryUrl("/themes/vanaways/img/icons/features/load-height.svg")}
                                         width="30"
                                         height="30"
                                         alt="Load Height"
@@ -158,7 +159,7 @@ export function VanCard({ van }: VanCardProps) {
                             <div className="feature">
                                 <div className="feature-icon">
                                     <img
-                                        src="/themes/vanaways/img/icons/features/load-length.svg"
+                                        src={getCloudinaryUrl("/themes/vanaways/img/icons/features/load-length.svg")}
                                         width="30"
                                         height="30"
                                         alt="Load Length"

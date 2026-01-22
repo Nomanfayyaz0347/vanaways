@@ -1,5 +1,6 @@
 import React from 'react'
 import Link from 'next/link'
+import { getCloudinaryUrl } from '@/lib/cloudinary'
 
 const headerData = {
     title: "About Vanaways",
@@ -17,7 +18,7 @@ const headerData = {
         percentage: "96%"
     },
     image: {
-        src: "/uploads/vanaways-people-image().png",
+        src: getCloudinaryUrl("/uploads/vanaways-people-image().png"),
         alt: "About Vanaways"
     }
 };

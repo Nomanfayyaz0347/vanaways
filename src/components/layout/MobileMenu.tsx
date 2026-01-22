@@ -4,6 +4,7 @@ import React, { useState } from 'react'
 import Link from 'next/link'
 import { motion, AnimatePresence, Variants } from 'framer-motion'
 import { ChevronDown, X, ChevronRight } from 'lucide-react'
+import { getCloudinaryUrl } from '@/lib/cloudinary'
 
 interface MobileMenuProps {
     isOpen: boolean
@@ -77,7 +78,7 @@ export function MobileMenu({ isOpen, onClose }: MobileMenuProps) {
                     >
                         <div className="mm-header">
                             <Link href="/" onClick={handleLinkClick}>
-                                <img src="/themes/vanaways/img/logos/vanaways-red-reverse.png" alt="Vanaways" className="mm-logo" />
+                                <img src={getCloudinaryUrl("/themes/vanaways/img/logos/vanaways-red-reverse.png")} alt="Vanaways" className="mm-logo" />
                             </Link>
                             <button
                                 onClick={onClose}
@@ -165,18 +166,18 @@ export function MobileMenu({ isOpen, onClose }: MobileMenuProps) {
 
                                                     {expandedSubMenu === 'manufacturers' && (
                                                         <ul className="mm-grid-2">
-                                                            <li><Link href="/vans/citroen" onClick={handleLinkClick} className="mm-link-icon"><img src="/themes/vanaways/img/manufacturer/citroën.svg" alt="Citroën" className="mm-icon" />Citroën</Link></li>
-                                                            <li><Link href="/vans/fiat" onClick={handleLinkClick} className="mm-link-icon"><img src="/themes/vanaways/img/manufacturer/fiat.svg" alt="Fiat" className="mm-icon" />Fiat</Link></li>
-                                                            <li><Link href="/vans/ford" onClick={handleLinkClick} className="mm-link-icon"><img src="/themes/vanaways/img/manufacturer/ford.svg" alt="Ford" className="mm-icon" />Ford</Link></li>
-                                                            <li><Link href="/vans/iveco" onClick={handleLinkClick} className="mm-link-icon"><img src="/themes/vanaways/img/manufacturer/iveco.svg" alt="Iveco" className="mm-icon" />Iveco</Link></li>
-                                                            <li><Link href="/vans/maxus" onClick={handleLinkClick} className="mm-link-icon"><img src="/themes/vanaways/img/manufacturer/maxus.svg" alt="Maxus" className="mm-icon" />Maxus</Link></li>
-                                                            <li><Link href="/vans/mercedes-benz" onClick={handleLinkClick} className="mm-link-icon"><img src="/themes/vanaways/img/manufacturer/mercedes-benz.svg" alt="Mercedes-Benz" className="mm-icon" />Mercedes-Benz</Link></li>
-                                                            <li><Link href="/vans/nissan" onClick={handleLinkClick} className="mm-link-icon"><img src="/themes/vanaways/img/manufacturer/nissan.svg" alt="Nissan" className="mm-icon" />Nissan</Link></li>
-                                                            <li><Link href="/vans/peugeot" onClick={handleLinkClick} className="mm-link-icon"><img src="/themes/vanaways/img/manufacturer/peugeot.svg" alt="Peugeot" className="mm-icon" />Peugeot</Link></li>
-                                                            <li><Link href="/vans/renault" onClick={handleLinkClick} className="mm-link-icon"><img src="/themes/vanaways/img/manufacturer/renault.svg" alt="Renault" className="mm-icon" />Renault</Link></li>
-                                                            <li><Link href="/vans/toyota" onClick={handleLinkClick} className="mm-link-icon"><img src="/themes/vanaways/img/manufacturer/toyota.svg" alt="Toyota" className="mm-icon" />Toyota</Link></li>
-                                                            <li><Link href="/vans/vauxhall" onClick={handleLinkClick} className="mm-link-icon"><img src="/themes/vanaways/img/manufacturer/vauxhall.svg" alt="Vauxhall" className="mm-icon" />Vauxhall</Link></li>
-                                                            <li><Link href="/vans/volkswagen" onClick={handleLinkClick} className="mm-link-icon"><img src="/themes/vanaways/img/manufacturer/volkswagen.svg" alt="Volkswagen" className="mm-icon" />Volkswagen</Link></li>
+                                                            <li><Link href="/vans/citroen" onClick={handleLinkClick} className="mm-link-icon"><img src={getCloudinaryUrl("/themes/vanaways/img/manufacturer/citroën.svg")} alt="Citroën" className="mm-icon" />Citroën</Link></li>
+                                                            <li><Link href="/vans/fiat" onClick={handleLinkClick} className="mm-link-icon"><img src={getCloudinaryUrl("/themes/vanaways/img/manufacturer/fiat.svg")} alt="Fiat" className="mm-icon" />Fiat</Link></li>
+                                                            <li><Link href="/vans/ford" onClick={handleLinkClick} className="mm-link-icon"><img src={getCloudinaryUrl("/themes/vanaways/img/manufacturer/ford.svg")} alt="Ford" className="mm-icon" />Ford</Link></li>
+                                                            <li><Link href="/vans/iveco" onClick={handleLinkClick} className="mm-link-icon"><img src={getCloudinaryUrl("/themes/vanaways/img/manufacturer/iveco.svg")} alt="Iveco" className="mm-icon" />Iveco</Link></li>
+                                                            <li><Link href="/vans/maxus" onClick={handleLinkClick} className="mm-link-icon"><img src={getCloudinaryUrl("/themes/vanaways/img/manufacturer/maxus.svg")} alt="Maxus" className="mm-icon" />Maxus</Link></li>
+                                                            <li><Link href="/vans/mercedes-benz" onClick={handleLinkClick} className="mm-link-icon"><img src={getCloudinaryUrl("/themes/vanaways/img/manufacturer/mercedes-benz.svg")} alt="Mercedes-Benz" className="mm-icon" />Mercedes-Benz</Link></li>
+                                                            <li><Link href="/vans/nissan" onClick={handleLinkClick} className="mm-link-icon"><img src={getCloudinaryUrl("/themes/vanaways/img/manufacturer/nissan.svg")} alt="Nissan" className="mm-icon" />Nissan</Link></li>
+                                                            <li><Link href="/vans/peugeot" onClick={handleLinkClick} className="mm-link-icon"><img src={getCloudinaryUrl("/themes/vanaways/img/manufacturer/peugeot.svg")} alt="Peugeot" className="mm-icon" />Peugeot</Link></li>
+                                                            <li><Link href="/vans/renault" onClick={handleLinkClick} className="mm-link-icon"><img src={getCloudinaryUrl("/themes/vanaways/img/manufacturer/renault.svg")} alt="Renault" className="mm-icon" />Renault</Link></li>
+                                                            <li><Link href="/vans/toyota" onClick={handleLinkClick} className="mm-link-icon"><img src={getCloudinaryUrl("/themes/vanaways/img/manufacturer/toyota.svg")} alt="Toyota" className="mm-icon" />Toyota</Link></li>
+                                                            <li><Link href="/vans/vauxhall" onClick={handleLinkClick} className="mm-link-icon"><img src={getCloudinaryUrl("/themes/vanaways/img/manufacturer/vauxhall.svg")} alt="Vauxhall" className="mm-icon" />Vauxhall</Link></li>
+                                                            <li><Link href="/vans/volkswagen" onClick={handleLinkClick} className="mm-link-icon"><img src={getCloudinaryUrl("/themes/vanaways/img/manufacturer/volkswagen.svg")} alt="Volkswagen" className="mm-icon" />Volkswagen</Link></li>
                                                             <li className="mm-col-span-2"><Link href="/vans/manufacturers" className="mm-link-accent" onClick={handleLinkClick}>View All Manufacturers</Link></li>
                                                         </ul>
                                                     )}

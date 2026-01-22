@@ -5,6 +5,7 @@ import Slider from "react-slick";
 import "slick-carousel/slick/slick.css";
 import "slick-carousel/slick/slick-theme.css";
 import { awardsData } from '@/components/about/reviews/reviewsData';
+import { getCloudinaryUrl } from '@/lib/cloudinary';
 import "./reviews-section.css";
 
 const NextArrow = (props: any) => {
@@ -55,7 +56,7 @@ export const AwardsLogos = () => {
             <div className="reviews-awards-inner awards-desktop">
                 <div>
                     {awardsData.map((src, index) => (
-                        <img key={index} src={src} alt="Award Logo" />
+                        <img key={index} src={getCloudinaryUrl(src)} alt="Award Logo" />
                     ))}
                 </div>
             </div>
@@ -65,7 +66,7 @@ export const AwardsLogos = () => {
                 <Slider {...settings}>
                     {awardsData.map((src, index) => (
                         <div key={index} className="awards-slide-item">
-                            <img src={src} alt="Award Logo" />
+                            <img src={getCloudinaryUrl(src)} alt="Award Logo" />
                         </div>
                     ))}
                 </Slider>

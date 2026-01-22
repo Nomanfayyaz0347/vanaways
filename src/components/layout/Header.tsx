@@ -1,6 +1,7 @@
 'use client'
 
 import Link from 'next/link'
+import { getCloudinaryUrl } from '@/lib/cloudinary'
 import { TopBar } from './TopBar'
 import { Navbar } from './Navbar'
 import { MobileMenu } from './MobileMenu'
@@ -21,7 +22,7 @@ export function Header() {
         <div className="nav wrapper ctr">
           <div className={`nav-container inner ${mobileMenuOpen ? 'active is-active' : ''}`} ref={navRef} suppressHydrationWarning={true}>
             <Link className="logo" href="/">
-              <img src={isHome ? "/themes/vanaways/img/logos/vanaways-red-reverse.png" : "/themes/vanaways/img/logos/logo.png"} alt="Vanaways" />
+              <img src={isHome ? getCloudinaryUrl("/themes/vanaways/img/logos/vanaways-red-reverse.png") : getCloudinaryUrl("/themes/vanaways/img/logos/logo.png")} alt="Vanaways" />
             </Link>
 
             {/* Pass false to mobileMenuOpen to disable legacy mobile menu styles while keeping the setter for route change logic */}

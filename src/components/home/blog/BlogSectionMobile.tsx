@@ -6,6 +6,7 @@ import Slider from "react-slick";
 import "slick-carousel/slick/slick.css";
 import "slick-carousel/slick/slick-theme.css";
 import { blogData } from './blogData'
+import { getCloudinaryUrl } from '@/lib/cloudinary'
 
 // Custom Arrows
 const NextArrow = (props: any) => {
@@ -65,12 +66,12 @@ export const BlogSectionMobile = () => {
                                 <Link href={article.href}>
                                     <div className="blog-article-img">
                                         {/* Using loading="eager" for the first slide to help LCP, lazy for others */}
-                                        <img src={article.image} alt={article.alt} loading="lazy" />
+                                        <img src={getCloudinaryUrl(article.image)} alt={article.alt} loading="lazy" />
                                     </div>
                                     <div className="blog-article-content">
                                         <h3>{article.title}</h3>
                                         <div className="blog-info">
-                                            <img src="/themes/vanaways/img/logos/v-icon.svg" alt="Vanaways" width="41" height="41" />
+                                            <img src={getCloudinaryUrl("/themes/vanaways/img/logos/v-icon.svg")} alt="Vanaways" width="41" height="41" />
                                             <div className="blog-info-inner">
                                                 <div className="blog-author">{article.author}</div>
                                                 <div className="blog-date"><span>{article.date}</span></div>

@@ -1,8 +1,9 @@
 import React from 'react'
+import { getCloudinaryUrl } from '@/lib/cloudinary'
 
 export const NewsHeader = () => {
     return (
-        <section className="news full-header" style={{ backgroundImage: "url('/themes/vanaways/img/lines-overlay-7.svg')" }}>
+        <section className="news full-header" style={{ backgroundImage: `url('${getCloudinaryUrl("/themes/vanaways/img/lines-overlay-7.svg")}')` }}>
             <div className="ctr-double">
                 <div className="full-header-intro">
                     <div className="header-content">

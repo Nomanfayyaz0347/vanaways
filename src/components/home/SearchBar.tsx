@@ -2,6 +2,7 @@
 
 import React from 'react'
 import { useRouter } from 'next/navigation'
+import { getCloudinaryUrl } from '@/lib/cloudinary'
 
 const makes = [
     { value: "1", label: "ABARTH" },
@@ -216,8 +217,8 @@ export function SearchBar() {
 
                                 <div className="form-group" style={{ flex: 0 }}>
                                     <button suppressHydrationWarning className="button button-square button-hover search-button" id="search-button">
-                                        <svg className="icon">
-                                            <use xlinkHref="/themes/vanaways/img/icons/search.svg#search"></use>
+                                        <svg className="icon" xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 18 18">
+                                            <path d="M638.624,352.8,635,349.179A7.731,7.731,0,1,0,633.179,351l3.626,3.627a1.286,1.286,0,0,0,1.819-1.819Zm-15.052-8.091a5.143,5.143,0,1,1,5.143,5.143A5.149,5.149,0,0,1,623.571,344.714Z" transform="translate(-621 -337)" fill="currentColor" />
                                         </svg>
                                         &nbsp;Search
                                     </button>
