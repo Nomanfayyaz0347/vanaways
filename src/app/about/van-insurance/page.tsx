@@ -4,8 +4,8 @@ import { Metadata } from "next";
 import { InsuranceHeader } from "@/components/about/van-insurance/InsuranceHeader";
 import { InsuranceContent } from "@/components/about/van-insurance/InsuranceContent";
 import { ContactAboutSection } from "@/components/home/ContactAboutSection";
-import { ReviewsSlider } from "@/components/home/ReviewsSlider";
-import { PartnerLogos } from "@/components/footer/PartnerLogos";
+import { ReviewsSlider } from "@/components/home/reviews/ReviewsSlider";
+import { PartnerLogos } from "@/components/footer/partners/PartnerLogos";
 
 export const metadata: Metadata = {
     title: "Van Insurance | Get a Quote | Vanaways",

@@ -1,3 +1,6 @@
+'use client'
+
+import React, { useState } from 'react'
 import Link from 'next/link'
 
 export interface FooterLink {
@@ -44,11 +47,26 @@ export const footerSections: FooterSection[] = [
 ];
 
 export const FooterLinks = () => {
+    const [openIndex, setOpenIndex] = useState<number | null>(null);
+
+    const toggleSection = (index: number) => {
+        setOpenIndex(openIndex === index ? null : index);
+    };
+
     return (
         <>
             {footerSections.map((section, index) => (
-                <div key={index} className="footer-links-grid-item mobile-accordion mobile-accordion--footer no-scroll">
-                    <h3 className="footer-links-grid-item-header mobile-accordion-header">{section.title} <span className="plus"></span></h3>
+                <div
+                    key={index}
+                    className={`footer-links-grid-item mobile-accordion mobile-accordion--footer no-scroll ${openIndex === index ? 'active' : ''}`}
+                >
+                    <h3
+                        className="footer-links-grid-item-header mobile-accordion-header"
+                        onClick={() => toggleSection(index)}
+                        style={{ cursor: 'pointer' }}
+                    >
+                        {section.title} <span className="plus"></span>
+                    </h3>
                     <ul className="layout mobile-accordion-wrapper">
                         {section.links.map((link, linkIndex) => (
                             <li key={linkIndex}><Link href={link.href}>{link.label}</Link></li>

@@ -1,6 +1,6 @@
 import { Breadcrumbs } from "@/components/shared/Breadcrumbs";
 import { ContactAboutSection } from "@/components/home/ContactAboutSection";
-import { ReviewsSlider } from "@/components/home/ReviewsSlider";
+import { ReviewsSlider } from "@/components/home/reviews/ReviewsSlider";
 import { GuideContent } from "@/components/guides/GuideContent";
 import { guides } from "@/components/guides/guidesData";
 import { Metadata } from "next";

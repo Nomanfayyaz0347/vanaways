@@ -1,5 +1,5 @@
 import { ContactAboutSection } from "@/components/home/ContactAboutSection";
-import { ReviewsSlider } from "@/components/home/ReviewsSlider";
+import { ReviewsSlider } from "@/components/home/reviews/ReviewsSlider";
 import { NewsHeader } from "@/components/news/NewsHeader";
 import { NewsList } from "@/components/news/NewsList";
 import { Metadata } from "next";

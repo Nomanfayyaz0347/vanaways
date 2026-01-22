@@ -4,7 +4,7 @@ import { AboutDetails } from "@/components/about/vanaways/AboutDetails";
 import { AboutUSP } from "@/components/about/vanaways/AboutUSP";
 import { NavStripSection } from "@/components/home/NavStripSection";
 import { ContactAboutSection } from "@/components/home/ContactAboutSection";
-import { ReviewsSlider } from "@/components/home/ReviewsSlider";
+import { ReviewsSlider } from "@/components/home/reviews/ReviewsSlider";
 import { Metadata } from "next";
 
 export const metadata: Metadata = {

@@ -1,0 +1,104 @@
+/* Reviews Slider Styles */
+
+.reviews-slider-container {
+    padding: 0 15px;
+    /* Add some padding on mobile so arrows/content don't touch edges */
+}
+
+/* .reviews-slider .slick-track is managed by JS, avoid enforcing Flex/Gap styles which break calculation */
+.reviews-slider .slick-slide {
+    height: auto;
+    float: left !important;
+    /* Standard Slick float */
+    padding: 0 10px;
+    /* Use padding for spacing instead of gap */
+}
+
+/* Ensure slides don't collapse */
+.glider-slide {
+    height: 100%;
+}
+
+/* Custom Arrows for Reviews */
+.reviews-slider-arrow {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 40px;
+    height: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    z-index: 10;
+    font-size: 24px;
+    color: #333;
+    background: rgba(255, 255, 255, 0.8);
+    border-radius: 50%;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    border: none;
+}
+
+.reviews-slider-prev {
+    left: -10px;
+}
+
+.reviews-slider-next {
+    right: -10px;
+}
+
+@media (min-width: 1200px) {
+    .reviews-slider-prev {
+        left: -50px;
+    }
+
+    .reviews-slider-next {
+        right: -50px;
+    }
+}
+
+/* Awards Section Styles */
+
+/* Desktop Layout - Handled by app.css via .reviews-awards-inner */
+/* We only need to control visibility */
+.awards-desktop {
+    display: block;
+}
+
+/* Mobile Slider Layout (Hidden by default) */
+.awards-slider {
+    display: none;
+    margin-top: 30px;
+    padding: 0 30px;
+    /* Ensure it doesn't inherent flex properties if any leak through */
+    width: 100%;
+}
+
+.awards-slide-item {
+    display: flex !important;
+    justify-content: center;
+    align-items: center;
+    height: 80px;
+}
+
+.awards-slide-item img {
+    max-height: 80px;
+    width: auto;
+    max-width: 140px;
+    object-fit: contain;
+}
+
+/* Responsive Toggles */
+@media (max-width: 768px) {
+
+    /* Hide the entire inner container on mobile */
+    .reviews-awards-inner.awards-desktop {
+        display: none !important;
+    }
+
+    .awards-slider {
+        display: block;
+        margin: 0;
+        padding: 0;
+    }
+}

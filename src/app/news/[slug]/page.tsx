@@ -6,7 +6,7 @@ import { NewsArticleHero } from '@/components/news/details/NewsArticleHero';
 import { NewsArticleBody } from '@/components/news/details/NewsArticleBody';
 import { RelatedArticles } from '@/components/news/details/RelatedArticles';
 import { NewsTags } from '@/components/news/details/NewsTags';
-import { ReviewsSlider } from '@/components/home/ReviewsSlider';
+import { ReviewsSlider } from '@/components/home/reviews/ReviewsSlider';
 import { Newsletter } from '@/components/footer/Newsletter';
 import { ContactAboutSection } from '@/components/home/ContactAboutSection';
 import { Metadata } from 'next';

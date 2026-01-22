@@ -1,7 +1,7 @@
 import { Breadcrumbs } from "@/components/shared/Breadcrumbs";
 import { GuidesList } from "@/components/guides/GuidesList";
 import { ContactAboutSection } from "@/components/home/ContactAboutSection";
-import { ReviewsSlider } from "@/components/home/ReviewsSlider";
+import { ReviewsSlider } from "@/components/home/reviews/ReviewsSlider";
 import { Metadata } from "next";
 
 export const metadata: Metadata = {

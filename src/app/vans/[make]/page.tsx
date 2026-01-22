@@ -6,7 +6,7 @@ import { MANUFACTURER_CONTENT } from '@/lib/data/manufacturerContent'
 import { ManufacturerVanCard } from '@/components/vans/ManufacturerVanCard'
 import { notFound } from 'next/navigation'
 import { USPSection } from '@/components/home/USPSection'
-import { ReviewsSlider } from '@/components/home/ReviewsSlider'
+import { ReviewsSlider } from '@/components/home/reviews/ReviewsSlider'
 import { ContactAboutSection } from '@/components/home/ContactAboutSection'
 import { Breadcrumbs } from '@/components/shared/Breadcrumbs'
 

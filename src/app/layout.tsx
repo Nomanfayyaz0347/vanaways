@@ -5,6 +5,8 @@ import { SpeedInsights } from '@vercel/speed-insights/next'
 import { Toaster } from 'sonner'
 import Script from 'next/script'
 import "./mega-menu.css";
+import "@/components/home/blog/blog-section.css";
+import "@/components/home/manufacturer/manufacturer-section.css";
 
 
 import { Header } from "@/components/layout/Header";

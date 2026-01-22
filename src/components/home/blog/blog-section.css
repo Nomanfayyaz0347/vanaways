@@ -1,0 +1,80 @@
+/* Toggle Styles for Desktop/Mobile Blog Sections */
+
+/* Default: Show Desktop, Hide Mobile */
+.blog-section-desktop {
+    display: block;
+}
+
+.blog-section-mobile {
+    display: none;
+}
+
+.blog-list-strip .blog-article-content h3 {
+    color: #4c4c4f;
+    font-weight: 500;
+    margin-top: 20px;
+}
+
+/* Mobile View: Hide Desktop, Show Mobile */
+@media (max-width: 768px) {
+    .blog-section-desktop {
+        display: none;
+    }
+
+    .blog-section-mobile {
+        display: block;
+    }
+
+    .manufacturer-strip-popular .manufacturer-single {
+        height: 195px;
+    }
+}
+
+/* Mobile Blog Component Styles */
+
+/* Ensure wrapper is block for slider */
+.blog-strip-list-mobile {
+    display: block;
+}
+
+/* Slick Customization */
+.blog-strip-list-mobile .slick-track {
+    display: flex !important;
+}
+
+.blog-strip-list-mobile .slick-slide {
+    height: auto;
+    float: none !important;
+}
+
+.blog-strip-list-mobile .blog-article {
+    margin-bottom: 0;
+    padding: 0 10px;
+}
+
+/* Arrows */
+.blog-slider-arrow {
+    position: absolute;
+    top: -50px;
+    right: 0;
+    width: 30px;
+    height: 30px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    z-index: 10;
+    background: #f3f4f6;
+    border-radius: 50%;
+    color: #333;
+    font-size: 18px;
+    border: none;
+}
+
+.blog-slider-prev {
+    right: 40px;
+}
+
+.blog-slider-next {
+    right: 0;
+}

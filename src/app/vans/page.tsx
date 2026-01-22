@@ -8,9 +8,10 @@ import { VanSearchFilters } from '@/components/vans/VanSearchFilters'
 import { VanPagination } from '@/components/vans/VanPagination'
 import { MobileFilterButton } from '@/components/vans/MobileFilterButton'
 import { USPSection } from '@/components/home/USPSection'
-import { ReviewsSlider } from '@/components/home/ReviewsSlider'
+import { ReviewsSlider } from '@/components/home/reviews/ReviewsSlider'
 import { ContactAboutSection } from '@/components/home/ContactAboutSection'
 import { Breadcrumbs } from '@/components/shared/Breadcrumbs'
+import { VansSearchLayout } from '@/components/vans/VansSearchLayout'
 
 export const metadata: Metadata = {
     title: 'New & Used Vans for Sale | Best Van Deals UK | Vanaways',
@@ -74,44 +75,29 @@ export default async function VansPage({
         <div id="page">
             <Breadcrumbs />
             <div className="body">
-                <div className="search ctr">
-                    {/* Mobile Filter Button */}
-                    <MobileFilterButton />
+                <VansSearchLayout sidebar={<VanFilters manufacturers={manufacturers} />}>
+                    {/* Header */}
+                    <VanSearchHeader
+                        title="New Van Deals"
+                        description="Browse our extensive range of new vans from top manufacturers. We offer competitive prices, flexible finance options, and free UK delivery on all new vans."
+                        backgroundImage="/uploads/Manufacturers logos (5)-image().png"
+                    />
 
-                    <div className="search-content" data-module="Van.Size">
-                        {/* Sidebar Filters */}
-                        <section className="search-aside">
-                            <VanFilters manufacturers={manufacturers} />
-                        </section>
+                    {/* Search Filters & Sort */}
+                    <VanSearchFilters />
 
-                        {/* Main Content */}
-                        <div className="search-results">
-                            {/* Header */}
-                            <VanSearchHeader
-                                title="New Van Deals"
-                                description="Browse our extensive range of new vans from top manufacturers. We offer competitive prices, flexible finance options, and free UK delivery on all new vans."
-                                backgroundImage="/uploads/Manufacturers logos (5)-image().png"
-                            />
+                    {/* Van Grid */}
+                    <VanGrid vans={paginatedVans} />
 
-                            {/* Search Filters & Sort */}
-                            <VanSearchFilters />
-
-
-
-                            {/* Van Grid */}
-                            <VanGrid vans={paginatedVans} />
-
-                            {/* Pagination Bottom */}
-                            <VanPagination
-                                currentPage={currentPage}
-                                totalPages={totalPages}
-                                totalResults={totalResults}
-                                perPage={perPage}
-                                baseUrl="/vans"
-                            />
-                        </div>
-                    </div>
-                </div>
+                    {/* Pagination Bottom */}
+                    <VanPagination
+                        currentPage={currentPage}
+                        totalPages={totalPages}
+                        totalResults={totalResults}
+                        perPage={perPage}
+                        baseUrl="/vans"
+                    />
+                </VansSearchLayout>
 
                 {/* USP Section */}
                 <USPSection />

@@ -1,7 +1,7 @@
 
 import { ContactContent } from "@/components/contact/ContactContent";
 import { USPSection } from "@/components/home/USPSection";
-import { ReviewsSlider } from "@/components/home/ReviewsSlider";
+import { ReviewsSlider } from "@/components/home/reviews/ReviewsSlider";
 import { Metadata } from "next";
 
 export const metadata: Metadata = {

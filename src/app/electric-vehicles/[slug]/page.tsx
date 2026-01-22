@@ -2,7 +2,7 @@ import { electricVehiclePages } from '@/data/electricVehiclesData';
 import { notFound } from 'next/navigation';
 import { Breadcrumbs } from "@/components/shared/Breadcrumbs";
 import { ContactAboutSection } from "@/components/home/ContactAboutSection";
-import { ReviewsSlider } from "@/components/home/ReviewsSlider";
+import { ReviewsSlider } from "@/components/home/reviews/ReviewsSlider";
 import { Metadata } from 'next';
 
 

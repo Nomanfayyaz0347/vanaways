@@ -8,7 +8,7 @@ import { VanSearchFilters } from '@/components/vans/VanSearchFilters'
 import { VanPagination } from '@/components/vans/VanPagination'
 import { MobileFilterButton } from '@/components/vans/MobileFilterButton'
 import { USPSection } from '@/components/home/USPSection'
-import { ReviewsSlider } from '@/components/home/ReviewsSlider'
+import { ReviewsSlider } from '@/components/home/reviews/ReviewsSlider'
 import { ContactAboutSection } from '@/components/home/ContactAboutSection'
 import { Breadcrumbs } from '@/components/shared/Breadcrumbs'
 

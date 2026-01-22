@@ -5,7 +5,7 @@ import { SocialLinks } from './SocialLinks'
 import { ContactDetails } from './ContactDetails'
 import { GoogleReviews } from './GoogleReviews'
 import { FooterLinks } from './FooterLinks'
-import { PartnerLogos } from './PartnerLogos'
+import { PartnerLogos } from './partners/PartnerLogos'
 import { FooterInfo } from './FooterInfo'
 
 export const FooterContent = () => {

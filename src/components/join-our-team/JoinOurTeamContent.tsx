@@ -1,6 +1,6 @@
 'use client';
 
-import { ReviewsSlider } from "@/components/home/ReviewsSlider";
+import { ReviewsSlider } from "@/components/home/reviews/ReviewsSlider";
 import { Breadcrumbs } from "@/components/shared/Breadcrumbs";
 import { JoinTeamHeader } from "@/components/join-our-team/JoinTeamHeader";
 import { OpenPositions } from "@/components/join-our-team/OpenPositions";
