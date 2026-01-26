@@ -1,4 +1,5 @@
 import { getCloudinaryUrl } from '@/lib/cloudinary';
+import { Guide } from './guidesData';
 
 export const GuideHeader = ({ guide }: { guide: Guide }) => {
     const title = guide.headerTitle || guide.title;
