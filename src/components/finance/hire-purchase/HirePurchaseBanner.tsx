@@ -1,4 +1,5 @@
 import React from 'react';
+import { getCloudinaryUrl } from '@/lib/cloudinary';
 
 export const HirePurchaseBanner = () => {
     return (
@@ -6,7 +7,7 @@ export const HirePurchaseBanner = () => {
             <div
                 className="full-header-background"
                 id="full-header-background"
-                style={{ backgroundImage: "url('/uploads/A-Complete-Guide-On-What-To-Look-For-In-Van-Insurance-image(1523x762-crop).jpg')" }}
+                style={{ backgroundImage: `url('${getCloudinaryUrl("/uploads/hire-purchase-banner.jpg")}')` }}
             >
             </div>
             <div className="full-header-intro ctr-double">

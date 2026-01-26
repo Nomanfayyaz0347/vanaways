@@ -1,4 +1,5 @@
 import React from 'react';
+import { getCloudinaryUrl } from '@/lib/cloudinary';
 
 export const GovGrantsBanner = () => {
     return (
@@ -7,7 +8,7 @@ export const GovGrantsBanner = () => {
                 className="full-header-background"
                 id="full-header-background"
                 // Using the found PNG as it seems better than the requested likely-missing jpeg
-                style={{ backgroundImage: "url('/uploads/AdobeStock_330109974-image(1523x762-crop).png')" }}
+                style={{ backgroundImage: `url('${getCloudinaryUrl("/uploads/ev-gov-grants-banner.jpg")}')` }}
             >
             </div>
             <div className="full-header-intro ctr-double">

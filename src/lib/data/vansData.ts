@@ -1,6 +1,3 @@
-import { getCloudinaryUrl } from '@/lib/cloudinary';
-// Van Data extracted from HTML
-// This file contains all van listings with complete details
 
 export interface VanData {
     id: number
@@ -42,7 +39,7 @@ export const VANS_DATA: VanData[] = [
         model: 'TRAFIC E-TECH LWB ELECTRIC',
         variant: 'LL30 90kW 52kWh Advance Van Auto',
         monthlyPrice: 329,
-        image: getCloudinaryUrl('/uploads/Renault Trafic Electric Van.jpg'),
+        image: '/uploads/Renault Trafic Electric Van.jpg',
         highlight: 'Electric Van',
         badges: {
             primary: 'Special Offer',
@@ -68,7 +65,7 @@ export const VANS_DATA: VanData[] = [
         model: 'Vito L2 Diesel RWD',
         variant: '114CDI Pro Van',
         monthlyPrice: 269,
-        image: getCloudinaryUrl('/uploads/MERCEDES-BENZ VITO L2.jpg'),
+        image: '/uploads/MERCEDES-BENZ VITO L2.jpg',
         highlight: 'LWB Van',
         badges: {
             primary: 'Special Offer',
@@ -94,7 +91,7 @@ export const VANS_DATA: VanData[] = [
         model: 'Vito L2 Diesel RWD',
         variant: '114CDI Pro Van 9G-Tronic',
         monthlyPrice: 289,
-        image: getCloudinaryUrl('/uploads/MERCEDES-BENZ VITO L2 DIESEL .jpg'),
+        image: '/uploads/MERCEDES-BENZ VITO L2 DIESEL .jpg',
         highlight: 'Automatic Gearbox',
         badges: {
             primary: 'Special Offer',
@@ -120,7 +117,7 @@ export const VANS_DATA: VanData[] = [
         model: 'TRAFIC E-TECH SWB ELECTRIC',
         variant: 'SL30 90kW 52kWh Advance Van Auto',
         monthlyPrice: 319,
-        image: getCloudinaryUrl('/uploads/Renault Trafic Electric Van SWB.jpg'),
+        image: '/uploads/Renault Trafic Electric Van SWB.jpg',
         highlight: 'Electric Van',
         badges: {
             primary: 'Special Offer',
@@ -146,7 +143,7 @@ export const VANS_DATA: VanData[] = [
         model: 'eDeliver 7 L1 Electric',
         variant: '150kW H1 Van 77kWh Auto',
         monthlyPrice: 209,
-        image: getCloudinaryUrl('/uploads/New Maxus Deliver 7.jpg'),
+        image: '/uploads/New Maxus Deliver 7.jpg',
         highlight: 'Electric Van',
         badges: {
             primary: 'Special Offer',
@@ -172,7 +169,7 @@ export const VANS_DATA: VanData[] = [
         model: 'Vito L3 Diesel RWD',
         variant: '114CDI Pro Van',
         monthlyPrice: 279,
-        image: getCloudinaryUrl('/uploads/MERCEDES-BENZ VITO L3.jpg'),
+        image: '/uploads/MERCEDES-BENZ VITO L3.jpg',
         highlight: 'LWB Van',
         badges: {
             primary: 'Special Offer',
@@ -198,7 +195,7 @@ export const VANS_DATA: VanData[] = [
         model: 'Transit Custom 280 L1 Diesel FWD',
         variant: '2.0 EcoBlue 110ps H1 Van Leader',
         monthlyPrice: 249,
-        image: getCloudinaryUrl('/uploads/IMG_64558-large.jpg'),
+        image: '/uploads/IMG_64558-large.jpg',
         highlight: 'Choice of Colours',
         badges: {
             primary: 'Special Offer',
@@ -224,7 +221,7 @@ export const VANS_DATA: VanData[] = [
         model: 'Transit Custom 280 L1 Diesel FWD',
         variant: '2.0 EcoBlue 136ps H1 Van Limited',
         monthlyPrice: 289,
-        image: getCloudinaryUrl('/uploads/IMG_64558-large.jpg'),
+        image: '/uploads/IMG_64558-large.jpg',
         highlight: 'Choice of Colours',
         badges: {
             primary: 'Special Offer',
@@ -250,7 +247,7 @@ export const VANS_DATA: VanData[] = [
         model: 'Transit Custom 280 L1 Diesel FWD',
         variant: '2.0 EcoBlue 136ps H1 Van Limited Auto',
         monthlyPrice: 299,
-        image: getCloudinaryUrl('/uploads/IMG_64558-large.jpg'),
+        image: '/uploads/IMG_64558-large.jpg',
         highlight: 'Choice of Colours',
         badges: {
             primary: 'Special Offer',
@@ -276,7 +273,7 @@ export const VANS_DATA: VanData[] = [
         model: 'Transit Custom 280 L2 Diesel FWD',
         variant: '2.0 EcoBlue 136ps H1 Van Limited',
         monthlyPrice: 299,
-        image: getCloudinaryUrl('/uploads/New Ford Custom L2.jpg'),
+        image: '/uploads/New Ford Custom L2.jpg',
         highlight: 'Choice of Colours',
         badges: {
             primary: 'Special Offer',
@@ -302,7 +299,7 @@ export const VANS_DATA: VanData[] = [
         model: 'Transporter T26 SWB Diesel',
         variant: 'Commerce Plus Panel Van',
         monthlyPrice: 279,
-        image: getCloudinaryUrl('/uploads/New Volkswagen Transporter 2025 v13.jpg'),
+        image: '/uploads/New Volkswagen Transporter 2025 v13.jpg',
         highlight: 'Choice of Colours',
         badges: {
             primary: 'Special Offer',
@@ -328,7 +325,7 @@ export const VANS_DATA: VanData[] = [
         model: 'Transit Custom 280 L2 Diesel FWD',
         variant: '2.0 EcoBlue 136ps H1 Van Limited Auto',
         monthlyPrice: 309,
-        image: getCloudinaryUrl('/uploads/New Ford Custom L2.jpg'),
+        image: '/uploads/New Ford Custom L2.jpg',
         highlight: 'Choice of Colours',
         badges: {
             primary: 'Special Offer',
@@ -354,7 +351,7 @@ export const VANS_DATA: VanData[] = [
         model: 'Transporter T30 LWB Diesel',
         variant: 'Commerce Plus Panel Van',
         monthlyPrice: 289,
-        image: getCloudinaryUrl('/uploads/New Volkswagen Transporter 2025 v133.jpg'),
+        image: '/uploads/New Volkswagen Transporter 2025 v133.jpg',
         highlight: 'Choice of Colours',
         badges: {
             primary: 'Special Offer',
@@ -380,7 +377,7 @@ export const VANS_DATA: VanData[] = [
         model: 'Transit Custom 300 L1 Diesel FWD',
         variant: 'Red Line Edition',
         monthlyPrice: 350,
-        image: getCloudinaryUrl('/uploads/New Ford Custom Red Line Edition Manual.png'),
+        image: '/uploads/New Ford Custom Red Line Edition Manual.png',
         highlight: 'Choice of Colours',
         badges: {
             primary: 'Special Offer',
@@ -406,7 +403,7 @@ export const VANS_DATA: VanData[] = [
         model: 'Transporter T30 LWB Diesel',
         variant: 'Commerce Panel Van',
         monthlyPrice: 279,
-        image: getCloudinaryUrl('/uploads/New Volkswagen Transporter 2025 v133.jpg'),
+        image: '/uploads/New Volkswagen Transporter 2025 v133.jpg',
         highlight: 'Choice of Colours',
         badges: {
             primary: 'Special Offer',
@@ -432,7 +429,7 @@ export const VANS_DATA: VanData[] = [
         model: 'Transit Custom 300 L1 Diesel FWD',
         variant: 'Red Line Edition Auto',
         monthlyPrice: 350,
-        image: getCloudinaryUrl('/uploads/New Ford Custom Red Line Edition.png'),
+        image: '/uploads/New Ford Custom Red Line Edition.png',
         highlight: 'Choice of Colours',
         badges: {
             primary: 'Special Offer',
@@ -458,7 +455,7 @@ export const VANS_DATA: VanData[] = [
         model: 'Vivaro Diesel',
         variant: 'Prime H1 Van',
         monthlyPrice: 219,
-        image: getCloudinaryUrl('/uploads/New Vauxhall Vivaro Van.jpg'),
+        image: '/uploads/New Vauxhall Vivaro Van.jpg',
         highlight: '3 Years Warranty & Breakdown Cover',
         badges: {
             primary: 'Special Offer',
@@ -484,7 +481,7 @@ export const VANS_DATA: VanData[] = [
         model: 'TRAFIC LWB DIESEL',
         variant: '130 Advance',
         monthlyPrice: 249,
-        image: getCloudinaryUrl('/uploads/RENAULT TRAFIC LWB DIESEL LL30 Blue dCi 130 Advance.jpg'),
+        image: '/uploads/RENAULT TRAFIC LWB DIESEL LL30 Blue dCi 130 Advance.jpg',
         highlight: 'LWB Van',
         badges: {
             primary: 'Special Offer',
@@ -510,7 +507,7 @@ export const VANS_DATA: VanData[] = [
         model: 'Vivaro Diesel',
         variant: 'Pro H1 Van',
         monthlyPrice: 229,
-        image: getCloudinaryUrl('/uploads/New Vauxhall Vivaro Van.jpg'),
+        image: '/uploads/New Vauxhall Vivaro Van.jpg',
         highlight: '3 Years Warranty & Breakdown Cover',
         badges: {
             primary: 'Special Offer',
@@ -536,7 +533,7 @@ export const VANS_DATA: VanData[] = [
         model: 'TRAFIC LWB DIESEL',
         variant: 'H1 Extra Van',
         monthlyPrice: 259,
-        image: getCloudinaryUrl('/uploads/RENAULT TRAFIC LWB DIESEL LL30 Blue dCi 130 Advance.jpg'),
+        image: '/uploads/RENAULT TRAFIC LWB DIESEL LL30 Blue dCi 130 Advance.jpg',
         highlight: 'High Spec Van',
         badges: {
             primary: 'Special Offer',
@@ -562,7 +559,7 @@ export const VANS_DATA: VanData[] = [
         model: 'Vivaro Electric',
         variant: '100kW 75kWh Prime H1 Van Auto',
         monthlyPrice: 309,
-        image: getCloudinaryUrl('/uploads/New Vauxhall Vivaro Electric Van.jpg'),
+        image: '/uploads/New Vauxhall Vivaro Electric Van.jpg',
         highlight: 'Electric Van',
         badges: {
             primary: 'Special Offer',
@@ -588,7 +585,7 @@ export const VANS_DATA: VanData[] = [
         model: 'TRAFIC LWB DIESEL',
         variant: 'H1 Extra Sport Van',
         monthlyPrice: 259,
-        image: getCloudinaryUrl('/uploads/New Renault Trafic Sport Van.jpg'),
+        image: '/uploads/New Renault Trafic Sport Van.jpg',
         highlight: '3 Years Warranty & Breakdown Cover',
         badges: {
             primary: 'Special Offer',
@@ -614,7 +611,7 @@ export const VANS_DATA: VanData[] = [
         model: 'Vivaro XL Diesel',
         variant: 'Pro H1 Van',
         monthlyPrice: 229,
-        image: getCloudinaryUrl('/uploads/New Vauxhall Vivaro  L2 Van.jpg'),
+        image: '/uploads/New Vauxhall Vivaro  L2 Van.jpg',
         highlight: '3 Years Warranty & Breakdown Cover',
         badges: {
             primary: 'Special Offer',
@@ -640,7 +637,7 @@ export const VANS_DATA: VanData[] = [
         model: 'TRAFIC SWB DIESEL',
         variant: 'H1 Advance Van',
         monthlyPrice: 229,
-        image: getCloudinaryUrl('/uploads/RENAULT TRAFIC SWB DIESEL SL30 Blue dCi 130 Advance.jpg'),
+        image: '/uploads/RENAULT TRAFIC SWB DIESEL SL30 Blue dCi 130 Advance.jpg',
         highlight: '3 Years Warranty & Breakdown Cover',
         badges: {
             primary: 'Special Offer',
@@ -666,7 +663,7 @@ export const VANS_DATA: VanData[] = [
         model: 'Proace Medium Electric',
         variant: '100kW Icon 75kWh Van Auto',
         monthlyPrice: 301,
-        image: getCloudinaryUrl('/uploads/New Toyota Proace Electric Van.jpg'),
+        image: '/uploads/New Toyota Proace Electric Van.jpg',
         highlight: 'Electric Van',
         badges: {
             primary: 'Special Offer',
@@ -692,7 +689,7 @@ export const VANS_DATA: VanData[] = [
         model: 'TRAFIC SWB DIESEL',
         variant: 'H1 Extra Van',
         monthlyPrice: 239,
-        image: getCloudinaryUrl('/uploads/RENAULT TRAFIC SWB DIESEL SL30 Blue dCi 130 Advance.jpg'),
+        image: '/uploads/RENAULT TRAFIC SWB DIESEL SL30 Blue dCi 130 Advance.jpg',
         highlight: '3 Years Warranty & Breakdown Cover',
         badges: {
             primary: 'Special Offer',
@@ -718,7 +715,7 @@ export const VANS_DATA: VanData[] = [
         model: 'TRAFIC SWB DIESEL',
         variant: 'H1 Extra Sport Van',
         monthlyPrice: 249,
-        image: getCloudinaryUrl('/uploads/RENAULT TRAFIC SWB DIESEL SL30 Blue dCi 150 Extra Sport.jpg'),
+        image: '/uploads/RENAULT TRAFIC SWB DIESEL SL30 Blue dCi 150 Extra Sport.jpg',
         highlight: '3 Years Warranty & Breakdown Cover',
         badges: {
             primary: 'Special Offer',
@@ -744,7 +741,7 @@ export const VANS_DATA: VanData[] = [
         model: 'e-Scudo L1',
         variant: '100kW 75kWh Primo Van Auto',
         monthlyPrice: 309,
-        image: getCloudinaryUrl('/uploads/New Fiat Scudo L1 Electric Van.jpg'),
+        image: '/uploads/New Fiat Scudo L1 Electric Van.jpg',
         highlight: 'Electric Van',
         badges: {
             primary: 'Special Offer',
@@ -770,7 +767,7 @@ export const VANS_DATA: VanData[] = [
         model: 'Scudo L1 Diesel',
         variant: '1.5 Multijet 120 Van',
         monthlyPrice: 219,
-        image: getCloudinaryUrl('/uploads/New Fiat Scudo Van 2025 v13.jpg'),
+        image: '/uploads/New Fiat Scudo Van 2025 v13.jpg',
         highlight: '3 Years Warranty & Breakdown Cover',
         badges: {
             primary: 'Special Offer',
@@ -796,7 +793,7 @@ export const VANS_DATA: VanData[] = [
         model: 'Scudo L1 Diesel',
         variant: 'Hi Primo Van',
         monthlyPrice: 219,
-        image: getCloudinaryUrl('/uploads/New Fiat Scudo Van 2025 v13.jpg'),
+        image: '/uploads/New Fiat Scudo Van 2025 v13.jpg',
         highlight: 'SWB Van',
         badges: {
             primary: 'Special Offer',
@@ -819,7 +816,7 @@ export const VANS_DATA: VanData[] = [
         model: 'Interstar',
         variant: 'Panel Van',
         monthlyPrice: 222,
-        image: getCloudinaryUrl('/uploads/New Nissan Interstar Panel Van-image(1472x1000-crop).jpg'),
+        image: '/uploads/New Nissan Interstar Panel Van-image(1472x1000-crop).jpg',
         highlight: 'Versatile Large Van',
         badges: { primary: 'Best Seller', secondary: 'In Stock' },
         features: { transmission: 'Manual', fuelType: 'Diesel', bodyType: 'Large Van', loadHeight: '1800mm', loadLength: '3000mm' },
@@ -834,7 +831,7 @@ export const VANS_DATA: VanData[] = [
         model: 'Primastar',
         variant: 'Panel Van',
         monthlyPrice: 229,
-        image: getCloudinaryUrl('/uploads/NISSAN PRIMASTAR 30 L1-image(1472x1000-crop).jpg'),
+        image: '/uploads/NISSAN PRIMASTAR 30 L1-image(1472x1000-crop).jpg',
         highlight: 'Medium Van',
         badges: { primary: 'Special Offer', secondary: 'Fast Delivery' },
         features: { transmission: 'Manual', fuelType: 'Diesel', bodyType: 'Medium Van', loadHeight: '1400mm', loadLength: '2500mm' },
@@ -849,7 +846,7 @@ export const VANS_DATA: VanData[] = [
         model: 'Townstar',
         variant: 'Panel Van',
         monthlyPrice: 169,
-        image: getCloudinaryUrl('/uploads/New Nissan Townstar-image(1472x1000-crop).jpg'),
+        image: '/uploads/New Nissan Townstar-image(1472x1000-crop).jpg',
         highlight: 'Compact Van',
         badges: { primary: 'City Friendly', secondary: 'Efficient' },
         features: { transmission: 'Manual', fuelType: 'Petrol', bodyType: 'Small Van', loadHeight: '1200mm', loadLength: '1800mm' },
@@ -864,7 +861,7 @@ export const VANS_DATA: VanData[] = [
         model: 'Berlingo',
         variant: 'Panel Van',
         monthlyPrice: 199,
-        image: getCloudinaryUrl('/uploads/New%20Shape%20Citroen%20Berlingo%20Van%20M.jpg'),
+        image: '/uploads/New%20Shape%20Citroen%20Berlingo%20Van%20M.jpg',
         highlight: 'Small Van',
         badges: { primary: 'Value', secondary: 'Stock' },
         features: { transmission: 'Manual', fuelType: 'Diesel', bodyType: 'Small Van', loadHeight: '1200mm', loadLength: '1800mm' },
@@ -878,7 +875,7 @@ export const VANS_DATA: VanData[] = [
         model: 'Partner',
         variant: 'Panel Van',
         monthlyPrice: 209,
-        image: getCloudinaryUrl('/themes/vanaways/img/placeholder.png'),
+        image: '/themes/vanaways/img/placeholder.png',
         highlight: 'Partner Van',
         badges: { primary: 'Reliable', secondary: 'Stock' },
         features: { transmission: 'Manual', fuelType: 'Diesel', bodyType: 'Small Van', loadHeight: '1200mm', loadLength: '1800mm' },
@@ -892,7 +889,7 @@ export const VANS_DATA: VanData[] = [
         model: 'Daily',
         variant: 'Large Van',
         monthlyPrice: 329,
-        image: getCloudinaryUrl('/themes/vanaways/img/placeholder.png'),
+        image: '/themes/vanaways/img/placeholder.png',
         highlight: 'Heavy Duty',
         badges: { primary: 'Tough', secondary: 'Stock' },
         features: { transmission: 'Manual', fuelType: 'Diesel', bodyType: 'Large Van', loadHeight: '1900mm', loadLength: '3500mm' },
@@ -906,7 +903,7 @@ export const VANS_DATA: VanData[] = [
         model: 'Dispatch',
         variant: 'M Diesel Enterprise',
         monthlyPrice: 219,
-        image: getCloudinaryUrl('/uploads/New%20Citroen%20Dispatch%20Panel%20Van.jpg'),
+        image: '/uploads/New%20Citroen%20Dispatch%20Panel%20Van.jpg',
         highlight: 'Medium Van',
         badges: { primary: 'Special Offer', secondary: 'Fast Delivery' },
         features: { transmission: 'Manual', fuelType: 'Diesel', bodyType: 'Panel Van Medium', loadHeight: '1397mm', loadLength: '2512mm' },
@@ -920,7 +917,7 @@ export const VANS_DATA: VanData[] = [
         model: 'Relay',
         variant: '35 L3 Diesel Enterprise',
         monthlyPrice: 249,
-        image: getCloudinaryUrl('/uploads/New%20Citroen%20Relay%20Panel%20Van.jpg'),
+        image: '/uploads/New%20Citroen%20Relay%20Panel%20Van.jpg',
         highlight: 'Large Van',
         badges: { primary: 'Special Offer', secondary: 'Stock' },
         features: { transmission: 'Manual', fuelType: 'Diesel', bodyType: 'Panel Van Large', loadHeight: '1932mm', loadLength: '3705mm' },
@@ -937,7 +934,7 @@ export const VANS_DATA: VanData[] = [
         model: 'Defender',
         variant: '90 Hard Top',
         monthlyPrice: 362,
-        image: getCloudinaryUrl('/uploads/Land%20Rover%20Defender%2090%20Diesel%20Auto.png'),
+        image: '/uploads/Land%20Rover%20Defender%2090%20Diesel%20Auto.png',
         highlight: 'Luxurious Workhorse',
         badges: {
             primary: 'Premium',
@@ -963,7 +960,7 @@ export const VANS_DATA: VanData[] = [
         model: 'PV5',
         variant: 'Cargo Electric Auto',
         monthlyPrice: 153,
-        image: getCloudinaryUrl('/uploads/KIA%20PV5%20CARGO%20ELECTRIC%20Auto.png'),
+        image: '/uploads/KIA%20PV5%20CARGO%20ELECTRIC%20Auto.png',
         highlight: 'Future of Logistics',
         badges: {
             primary: 'New Arrival',

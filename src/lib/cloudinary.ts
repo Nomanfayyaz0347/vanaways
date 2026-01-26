@@ -15,14 +15,22 @@ export function getCloudinaryUrl(src: string): string {
     // If exact match exists in map, use it
     if (urlMap[src]) return urlMap[src];
 
+    // Try decoding the URL (e.g. %20 -> space)
+    const decodedSrc = decodeURIComponent(src);
+    if (urlMap[decodedSrc]) return urlMap[decodedSrc];
+
     // Try matching without leading slash if input doesn't have it
     // or adding it if it does
     const altSrc = src.startsWith('/') ? src.slice(1) : '/' + src;
     if (urlMap[altSrc]) return urlMap[altSrc];
 
+    // Try decoded alt src
+    const decodedAltSrc = decodeURIComponent(altSrc);
+    if (urlMap[decodedAltSrc]) return urlMap[decodedAltSrc];
+
     // Fallback: If no map entry, try the loose filename approach (for newly added but unmapped files)
     // ONLY if it's not a Cloudinary URL already
-    const filename = src.split(/[\\/]/).pop();
+    const filename = decodeURIComponent(src.split(/[\\/]/).pop() || '');
     if (filename) {
         // Try to find a partial match in the values of the map
         // This is expensive but safer for now? Or maybe just return src.

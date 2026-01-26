@@ -1,4 +1,4 @@
-import { Guide } from './guidesData';
+import { getCloudinaryUrl } from '@/lib/cloudinary';
 
 export const GuideHeader = ({ guide }: { guide: Guide }) => {
     const title = guide.headerTitle || guide.title;
@@ -8,7 +8,7 @@ export const GuideHeader = ({ guide }: { guide: Guide }) => {
             <div
                 className="full-header-background"
                 id="full-header-background"
-                style={{ backgroundImage: `url('${guide.headerImage || guide.image}')` }}
+                style={{ backgroundImage: `url('${getCloudinaryUrl(guide.headerImage || guide.image)}')` }}
             ></div>
             <div className="full-header-intro ctr-double">
                 <div className="full-header-intro-heading text-white">

@@ -17,7 +17,7 @@ const aboutSections = [
         content: [
             "We commit to deals with major manufacturers to get our huge discounts. New vans from us have big savings off list prices, and we pass these savings directly on to you. This means that we can beat the dealerships prices, as well as delivering new vans to you free of charge, saving you a lot of money and time!"
         ],
-        image: getCloudinaryUrl("/uploads/46192-image(810x630-crop).png"),
+        image: getCloudinaryUrl("/uploads/46192-image_810x630-crop_z0yabs.png"),
         imageAlt: "Van discounts",
         reverse: true
     }

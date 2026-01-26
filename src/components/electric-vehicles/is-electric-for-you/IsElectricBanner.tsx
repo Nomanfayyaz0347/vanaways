@@ -1,4 +1,5 @@
 import React from 'react';
+import { getCloudinaryUrl } from '@/lib/cloudinary';
 
 export const IsElectricBanner = () => {
     return (
@@ -7,7 +8,7 @@ export const IsElectricBanner = () => {
                 className="full-header-background"
                 id="full-header-background"
                 // Fallback image used as the specific requested one was not found in the uploads directory
-                style={{ backgroundImage: "url('/uploads/Is-Electric-The-Right-Choice-for-you-Hero-Image-image().png')" }}
+                style={{ backgroundImage: `url('${getCloudinaryUrl("/uploads/ev-is-electric-banner.jpg")}')` }}
             >
             </div>
             <div className="full-header-intro ctr-double">

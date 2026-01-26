@@ -3842,6 +3842,7 @@ table thead tr th:last-of-type {
     pointer-events: all;
     -webkit-transition: max-height 0.3s ease-in-out;
     transition: max-height 0.3s ease-in-out;
+
 }
 
 .mobile-accordion--desktop.active>.mobile-accordion-wrapper.accordion-scroll>.accordion-scroll-inner {
@@ -3856,6 +3857,12 @@ table thead tr th:last-of-type {
     max-height: 0 !important;
     overflow: hidden;
     padding: 0 !important;
+    position: relative;
+}
+
+.join-our-team.mobile-accordion--desktop {
+    background: #fff;
+    padding: 14px 26px !important;
 }
 
 .mobile-accordion--tablet .mobile-accordion-header {
@@ -4359,7 +4366,7 @@ img {
 
 .deal-box .deal-box-inner {
     height: 100%;
-    padding: 8px 8px 24px;
+    padding: 8px 8px 10px;
 }
 
 @media (hover) {
@@ -4394,14 +4401,19 @@ img {
 }
 
 .deal-box .deal-box-title .deal-box-content h3 a {
-    font-size: 2.9rem;
+    font-size: 2.5rem;
     font-weight: 400;
+}
+
+.deal-box .deal-box-title .deal-box-content p.text-grey {
+    font-size: 16px;
 }
 
 .deal-box .deal-box-title {
     -webkit-box-flex: 1;
     -ms-flex-positive: 1;
     flex-grow: 1;
+    margin: 10px 4px;
 }
 
 .deal-box .deal-box-img {
@@ -4439,13 +4451,13 @@ img {
 }
 
 .deal-box .deal-box-highlight {
-    border-radius: 8px;
-    font-size: 1.4rem;
+    border-radius: 0;
+    font-size: 13px;
     height: auto;
-    left: 10px;
+    left: 0px;
     line-height: 15px;
     position: absolute;
-    top: 10px;
+    top: 22px;
 }
 
 .deal-box .deal-box-highlight>* {
@@ -4460,13 +4472,13 @@ img {
     align-items: center;
     -webkit-box-orient: vertical;
     -webkit-box-direction: normal;
-    background: #fff;
-    border: 2px solid #114598;
-    border-radius: 8px;
+    background: #ffffffd6;
+    border: 1px solid #114598;
+    border-radius: 0px;
     color: #114598;
     -ms-flex-direction: column;
     flex-direction: column;
-    padding: 6px 12px;
+    padding: 2px 6px;
 }
 
 @media only screen and (max-width: 480px) {
@@ -4540,6 +4552,7 @@ img {
     font-size: 1.6rem;
     font-weight: 300;
     justify-content: space-between;
+    padding: 8px 20px;
 }
 
 @media only screen and (max-width: 500px) {
@@ -4572,9 +4585,8 @@ img {
 
 .deal-box-features .feature-list {
     border-bottom: 1px solid #eee;
-    display: grid;
-    gap: 16px 10px;
-    grid-template-columns: repeat(auto-fill, minmax(110px, 1fr));
+    display: flex;
+    justify-content: space-between;
     padding-bottom: 24px;
 }
 
@@ -4588,10 +4600,15 @@ img {
     display: -webkit-box;
     display: -ms-flexbox;
     display: flex;
-    -webkit-box-align: center;
+    -webkit-box-align: start;
     -ms-flex-align: center;
     align-items: center;
-    gap: 10px;
+    gap: 0px;
+    flex-direction: column;
+}
+
+.deal-box-features .feature-list .feature-icon img {
+    width: 20px;
 }
 
 @media only screen and (max-width: 480px) {
@@ -4667,6 +4684,7 @@ img {
     flex-direction: column;
     padding: 6px 12px;
     text-transform: uppercase;
+    margin-bottom: 14px;
 }
 
 @media only screen and (max-width: 480px) {
@@ -4685,7 +4703,7 @@ img {
 }
 
 .deal-box-tags>* span:last-of-type {
-    font-size: 0.9em;
+    font-size: 0.7em;
     line-height: 0.8;
 }
 
@@ -7173,7 +7191,7 @@ img {
     display: inline-block;
     margin-left: 8px;
     opacity: 0.8;
-    padding: 24px 16px;
+    padding: 0px 16px;
     pointer-events: all;
     position: unset;
     width: 15px;

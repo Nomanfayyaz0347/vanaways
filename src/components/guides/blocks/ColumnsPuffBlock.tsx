@@ -1,6 +1,7 @@
 'use client';
 import { useEffect, useRef } from 'react';
 import { ColumnsPuffBlock as ColumnsPuffBlockType } from '../guidesData';
+import { getCloudinaryUrl } from '@/lib/cloudinary';
 
 export const ColumnsPuffBlock = ({ block }: { block: ColumnsPuffBlockType }) => {
     const gliderRef = useRef<HTMLDivElement>(null);
@@ -69,7 +70,7 @@ export const ColumnsPuffBlock = ({ block }: { block: ColumnsPuffBlockType }) => 
                                 <div className="image">
                                     <picture>
                                         <img
-                                            src={item.image}
+                                            src={getCloudinaryUrl(item.image)}
                                             alt={item.title || 'Guide Image'}
                                             loading="lazy"
                                             width={item.imageWidth}
@@ -93,7 +94,7 @@ export const ColumnsPuffBlock = ({ block }: { block: ColumnsPuffBlockType }) => 
                             {block.items.map((item, i) => (
                                 <picture key={i}>
                                     <img
-                                        src={item.image}
+                                        src={getCloudinaryUrl(item.image)}
                                         alt={item.title || 'Guide Image'}
                                         loading="lazy"
                                         width={item.imageWidth || 960}
@@ -110,7 +111,7 @@ export const ColumnsPuffBlock = ({ block }: { block: ColumnsPuffBlockType }) => 
                             <div key={i} className="image-wrapper">
                                 <picture>
                                     <img
-                                        src={item.image}
+                                        src={getCloudinaryUrl(item.image)}
                                         alt={item.title || 'Guide Image'}
                                         loading="lazy"
                                         width={item.imageWidth}

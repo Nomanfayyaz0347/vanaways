@@ -27,7 +27,7 @@ export const OpenPositions = () => {
                 return (
                     <div
                         key={idx}
-                        className={`mobile-accordion mobile-accordion--desktop ctr-double no-close no-scroll ${isOpen ? 'active' : ''}`}
+                        className={`join-our-team mobile-accordion mobile-accordion--desktop ctr-double no-close no-scroll ${isOpen ? 'active' : ''}`}
                     >
                         <h3
                             className="mobile-accordion-header"
@@ -37,7 +37,7 @@ export const OpenPositions = () => {
                             {pos.title} <span className="plus"></span>
                         </h3>
                         <div
-                            className="mobile-accordion-wrapper"
+                            className="mobile-accordion-wrapper "
                             style={{
                                 display: 'grid',
                                 gridTemplateRows: isOpen ? '1fr' : '0fr',
@@ -45,7 +45,7 @@ export const OpenPositions = () => {
                             }}
                         >
                             <div style={{ overflow: 'hidden' }}>
-                                <div style={{ padding: '20px 30px' }}>
+                                <div style={{ padding: '20px 30px', color: '#333' }}>
                                     <p className="mb-4">{pos.description}</p>
 
                                     <div className="mb-4">

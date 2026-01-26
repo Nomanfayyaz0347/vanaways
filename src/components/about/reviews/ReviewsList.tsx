@@ -1,6 +1,6 @@
 'use client';
 
-// Define the reviews data (static for now, matching the HTML provided)
+import { getCloudinaryUrl } from '@/lib/cloudinary';
 import { reviewsData, awardsData } from './reviewsData';
 
 const GoogleLogo = () => (
@@ -27,7 +27,7 @@ export const ReviewsList = () => {
                         <article key={index} className="review">
                             <div className="review-top">
                                 <div className="review-top-inner">
-                                    <img src={review.image} alt={review.name} width="46" height="46" />
+                                    <img src={getCloudinaryUrl(review.image)} alt={review.name} width="46" height="46" />
                                     <div>
                                         <p className="review-name">{review.name}</p>
                                         <p className="review-timestamp">{review.date}</p>
@@ -57,7 +57,7 @@ export const ReviewsList = () => {
                 <div className="reviews-awards-inner">
                     <div>
                         {awardsData.map((src, index) => (
-                            <img key={index} src={src} alt="Award Logo" />
+                            <img key={index} src={getCloudinaryUrl(src)} alt="Award Logo" />
                         ))}
                     </div>
                 </div>

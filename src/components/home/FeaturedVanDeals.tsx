@@ -2,6 +2,7 @@
 
 import { useEffect, useRef } from 'react'
 import Link from 'next/link'
+import { getCloudinaryUrl } from '@/lib/cloudinary'
 
 declare global {
     interface Window {
@@ -31,7 +32,7 @@ const vanDeals: VanDeal[] = [
         name: 'Citroën Berlingo M Diesel',
         model: '1.5 100ps Van Enterprise Plus',
         price: '169',
-        image: '/uploads/New%20Shape%20Citroen%20Berlingo%20Van%20M.jpg',
+        image: 'https://res.cloudinary.com/dcmc0uaio/image/upload/v1769097253/New_Volkswagen_Transporter_2025_v13_hpkrhj.jpg',
         link: '/vans/citroen/berlingo',
         features: {
             transmission: 'Manual',
@@ -46,7 +47,7 @@ const vanDeals: VanDeal[] = [
         name: 'Citroën Dispatch M Diesel',
         model: '1.5 BlueHDi 120ps Van Enterprise',
         price: '219',
-        image: '/uploads/New%20Citroen%20Dispatch%20Panel%20Van.jpg',
+        image: getCloudinaryUrl('https://res.cloudinary.com/dcmc0uaio/image/upload/v1769097252/New_Vauxhall_Vivaro_Van_bx8erc.jpg'),
         link: '/vans/citroen/dispatch',
         features: {
             transmission: 'Manual',
@@ -61,7 +62,7 @@ const vanDeals: VanDeal[] = [
         name: 'Citroën Relay 35 L3 Diesel',
         model: '2.2 BlueHDi 140 Van Enterprise',
         price: '249',
-        image: '/uploads/New%20Citroen%20Relay%20Panel%20Van.jpg',
+        image: getCloudinaryUrl('https://res.cloudinary.com/dcmc0uaio/image/upload/v1769097245/New_Renault_Trafic_Sport_Van_viovmc.jpg'),
         link: '/vans/citroen/relay',
         features: {
             transmission: 'Manual',
@@ -76,7 +77,67 @@ const vanDeals: VanDeal[] = [
         name: 'Ford Transit Custom',
         model: '2.0 EcoBlue 130ps Limited',
         price: '289',
-        image: '/uploads/Ford%20Transit%20Custom%20280%20L1%20Diesel%20FWD%20Limited.png',
+        image: getCloudinaryUrl('https://res.cloudinary.com/dcmc0uaio/image/upload/v1769097246/New_Shape_Citroen_Berlingo_Van_M_uz9lna.jpg'),
+        link: '/vans/ford/transit-custom-280-l1-limited',
+        features: {
+            transmission: 'Manual',
+            fuelType: 'Diesel',
+            bodytype: 'Panel Van Medium',
+            loadHeight: '1404mm',
+            loadLength: '2554mm'
+        }
+    },
+    {
+        id: 5,
+        name: 'Citroën Berlingo M Diesel',
+        model: '1.5 100ps Van Enterprise Plus',
+        price: '169',
+        image: 'https://res.cloudinary.com/dcmc0uaio/image/upload/v1769097253/New_Volkswagen_Transporter_2025_v13_hpkrhj.jpg',
+        link: '/vans/citroen/berlingo',
+        features: {
+            transmission: 'Manual',
+            fuelType: 'Diesel',
+            bodytype: 'Panel Van Small',
+            loadHeight: '1200mm',
+            loadLength: '1817mm'
+        }
+    },
+    {
+        id: 6,
+        name: 'Citroën Dispatch M Diesel',
+        model: '1.5 BlueHDi 120ps Van Enterprise',
+        price: '219',
+        image: getCloudinaryUrl('https://res.cloudinary.com/dcmc0uaio/image/upload/v1769097252/New_Vauxhall_Vivaro_Van_bx8erc.jpg'),
+        link: '/vans/citroen/dispatch',
+        features: {
+            transmission: 'Manual',
+            fuelType: 'Diesel',
+            bodytype: 'Panel Van Medium',
+            loadHeight: '1397mm',
+            loadLength: '2512mm'
+        }
+    },
+    {
+        id: 7,
+        name: 'Citroën Relay 35 L3 Diesel',
+        model: '2.2 BlueHDi 140 Van Enterprise',
+        price: '249',
+        image: getCloudinaryUrl('https://res.cloudinary.com/dcmc0uaio/image/upload/v1769097245/New_Renault_Trafic_Sport_Van_viovmc.jpg'),
+        link: '/vans/citroen/relay',
+        features: {
+            transmission: 'Manual',
+            fuelType: 'Diesel',
+            bodytype: 'Panel Van Large',
+            loadHeight: '1932mm',
+            loadLength: '3705mm'
+        }
+    },
+    {
+        id: 8,
+        name: 'Ford Transit Custom',
+        model: '2.0 EcoBlue 130ps Limited',
+        price: '289',
+        image: getCloudinaryUrl('https://res.cloudinary.com/dcmc0uaio/image/upload/v1769097246/New_Shape_Citroen_Berlingo_Van_M_uz9lna.jpg'),
         link: '/vans/ford/transit-custom-280-l1-limited',
         features: {
             transmission: 'Manual',
@@ -165,73 +226,77 @@ export function FeaturedVanDeals() {
     const renderVanCard = (deal: VanDeal) => (
         <div key={deal.id} className="deal-box">
             <div className="deal-box-inner">
-                <div className="deal-box-img">
-                    <div className="inner">
-                        <Link href={deal.link} title={`View ${deal.name} deal`}>
+                <Link href={deal.link} title={`View ${deal.name} deal`}>
+                    <div className="deal-box-img">
+                        <div className="inner">
+
                             <img
                                 loading="lazy"
                                 src={deal.image}
                                 alt={deal.name}
-                                onError={(e) => { e.currentTarget.src = '/themes/vanaways/img/placeholder.png' }}
+                                onError={(e) => { e.currentTarget.src = getCloudinaryUrl('/themes/vanaways/img/placeholder.png') }}
                             />
-                        </Link>
-                        <div className="deal-box-highlight module">
-                            <span>3 Years Warranty & Breakdown Cover</span>
-                        </div>
-                    </div>
-                </div>
 
-                <div className="deal-box-title padding">
-                    <div className="deal-box-content">
-                        <h3>
-                            <Link className="text-highlight" href={deal.link}>{deal.name}</Link>
-                        </h3>
-                        <p className="text-grey">{deal.model}</p>
-                    </div>
-                </div>
-
-                <div className="deal-box-tags padding">
-                    <span className="primary">
-                        <span>Special Offer</span>
-                    </span>
-                    <span className="secondary">
-                        <span>Fast Delivery</span>
-                    </span>
-                </div>
-
-                <div className="deal-box-features padding">
-                    <div className="feature-list">
-                        {featureConfig.map(feature => (
-                            <div key={feature.key} className="feature">
-                                <div className="feature-icon">
-                                    <img src={`/themes/vanaways/img/icons/features/${feature.icon}`} width="30" height="30" alt={feature.label} />
-                                </div>
-                                <div className="feature-text">
-                                    <span>{deal.features[feature.key]}</span>
-                                </div>
+                            <div className="deal-box-highlight module">
+                                <span>3 Years Warranty & Breakdown Cover</span>
                             </div>
-                        ))}
-                    </div>
-                </div>
-
-                <div className="deal-box-bottom padding">
-                    <div className="price">
-                        <div className="price-amount">
-                            <p className="price-business active">
-                                <span>
-                                    <span className="small"><span className="text-highlight medium">Monthly prices</span> available from</span>
-                                    <span>(per month + VAT)</span>
-                                </span>
-                                <Link href={deal.link} title={`View ${deal.name} deal`} className="button button-hover button-small button-green">
-                                    View Deal
-                                </Link>
-                                <span>
-                                    <span className="price text-highlight medium">&pound;{deal.price}.<span>00</span></span>
-                                </span>
-                            </p>
                         </div>
                     </div>
-                </div>
+
+                    <div className="deal-box-title ">
+                        <div className="deal-box-content">
+                            <h3>
+                                <span className="text-highlight">{deal.name}</span>
+                            </h3>
+                            <p className="text-grey">{deal.model}</p>
+                        </div>
+                    </div>
+
+                    <div className="deal-box-tags ">
+                        <span className="primary">
+                            <span>Special Offer</span>
+                        </span>
+                        <span className="secondary">
+                            <span>Fast Delivery</span>
+                        </span>
+                    </div>
+
+                    <div className="deal-box-features ">
+                        <div className="feature-list">
+                            {featureConfig.map(feature => (
+                                <div key={feature.key} className="feature">
+                                    <div className="feature-icon">
+                                        <img src={`/themes/vanaways/img/icons/features/${feature.icon}`} width="30" height="30" alt={feature.label} />
+                                    </div>
+                                    <div className="feature-text">
+                                        <span>{deal.features[feature.key]}</span>
+                                    </div>
+                                </div>
+                            ))}
+                        </div>
+                    </div>
+
+                    <div className="deal-box-bottom ">
+                        <div className="price">
+                            <div className="price-amount">
+                                <p className="price-business active">
+                                    <span>
+                                        <span className="small"><span className="text-highlight medium">Monthly prices</span> available from</span>
+                                        <span>(per month + VAT)</span>
+                                    </span>
+
+                                    <span>
+                                        <span className="price text-highlight medium">&pound;{deal.price}.<span>00</span></span>
+                                    </span>
+
+                                </p>
+                                {/* <Link href={deal.link} title={`View ${deal.name} deal`} className="button button-hover button-small button-green">
+                                View Deal
+                            </Link> */}
+                            </div>
+                        </div>
+                    </div>
+                </Link>
             </div>
         </div>
     );
