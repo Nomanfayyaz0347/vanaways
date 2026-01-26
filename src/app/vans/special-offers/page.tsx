@@ -11,6 +11,7 @@ import { USPSection } from '@/components/home/USPSection'
 import { ReviewsSlider } from '@/components/home/reviews/ReviewsSlider'
 import { ContactAboutSection } from '@/components/home/ContactAboutSection'
 import { Breadcrumbs } from '@/components/shared/Breadcrumbs'
+import { VansSearchLayout } from '@/components/vans/VansSearchLayout'
 
 export const metadata: Metadata = {
     title: 'Special Offer Van Deals | Best Prices UK | Vanaways',
@@ -75,42 +76,32 @@ export default async function VansSpecialOffersPage({
         <div id="page">
             <Breadcrumbs />
             <div className="body">
-                <div className="search ctr">
-                    <MobileFilterButton />
+                <VansSearchLayout sidebar={<VanFilters manufacturers={manufacturers} />}>
+                    <VanSearchHeader
+                        title="Top Van Deals at Unbeatable Prices"
+                        description="Discover unbeatable deals on brand new vans – Drive away your perfect van today. "
+                        backgroundImage="/uploads/Manufacturers logos (5)-image().png"
+                        benefits={[
+                            'Free UK Delivery',
+                            'Part Exchanges Welcome',
+                            'Low Rate Finance',
+                            'Manufacturers Warranty',
+                            'Manufacturers Road Side Assistance'
+                        ]}
+                    />
 
-                    <div className="search-content" data-module="Van.Size">
-                        <section className="search-aside">
-                            <VanFilters manufacturers={manufacturers} />
-                        </section>
+                    <VanSearchFilters />
 
-                        <div className="search-results">
-                            <VanSearchHeader
-                                title="Top Van Deals at Unbeatable Prices"
-                                description="Discover unbeatable deals on brand new vans – Drive away your perfect van today. "
-                                backgroundImage="/uploads/Manufacturers logos (5)-image().png"
-                                benefits={[
-                                    'Free UK Delivery',
-                                    'Part Exchanges Welcome',
-                                    'Low Rate Finance',
-                                    'Manufacturers Warranty',
-                                    'Manufacturers Road Side Assistance'
-                                ]}
-                            />
+                    <VanGrid vans={paginatedVans} />
 
-                            <VanSearchFilters />
-
-                            <VanGrid vans={paginatedVans} />
-
-                            <VanPagination
-                                currentPage={currentPage}
-                                totalPages={totalPages}
-                                totalResults={totalResults}
-                                perPage={perPage}
-                                baseUrl="/vans/special-offers"
-                            />
-                        </div>
-                    </div>
-                </div>
+                    <VanPagination
+                        currentPage={currentPage}
+                        totalPages={totalPages}
+                        totalResults={totalResults}
+                        perPage={perPage}
+                        baseUrl="/vans/special-offers"
+                    />
+                </VansSearchLayout>
 
                 <USPSection />
                 <ContactAboutSection />

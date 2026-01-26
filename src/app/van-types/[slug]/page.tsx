@@ -12,6 +12,7 @@ import { USPSection } from '@/components/home/USPSection'
 import { ReviewsSlider } from '@/components/home/reviews/ReviewsSlider'
 import { ContactAboutSection } from '@/components/home/ContactAboutSection'
 import { Breadcrumbs } from '@/components/shared/Breadcrumbs'
+import { VansSearchLayout } from '@/components/vans/VansSearchLayout'
 
 // Van type configurations
 const VAN_TYPES = {
@@ -210,35 +211,25 @@ export default async function VanTypePage({
         <div id="page">
             <Breadcrumbs />
             <div className="body">
-                <div className="search ctr">
-                    <MobileFilterButton />
+                <VansSearchLayout sidebar={<VanFilters manufacturers={manufacturers} />}>
+                    <VanSearchHeader
+                        title={vanType.title}
+                        description={vanType.description}
+                        backgroundImage="/uploads/Manufacturers logos (5)-image().png"
+                    />
 
-                    <div className="search-content" data-module="Van.Size">
-                        <section className="search-aside">
-                            <VanFilters manufacturers={manufacturers} />
-                        </section>
+                    <VanSearchFilters />
 
-                        <div className="search-results">
-                            <VanSearchHeader
-                                title={vanType.title}
-                                description={vanType.description}
-                                backgroundImage="/uploads/Manufacturers logos (5)-image().png"
-                            />
+                    <VanGrid vans={paginatedVans} />
 
-                            <VanSearchFilters />
-
-                            <VanGrid vans={paginatedVans} />
-
-                            <VanPagination
-                                currentPage={currentPage}
-                                totalPages={totalPages}
-                                totalResults={totalResults}
-                                perPage={perPage}
-                                baseUrl={`/van-types/${slug}`}
-                            />
-                        </div>
-                    </div>
-                </div>
+                    <VanPagination
+                        currentPage={currentPage}
+                        totalPages={totalPages}
+                        totalResults={totalResults}
+                        perPage={perPage}
+                        baseUrl={`/van-types/${slug}`}
+                    />
+                </VansSearchLayout>
 
                 <USPSection />
                 <ContactAboutSection />

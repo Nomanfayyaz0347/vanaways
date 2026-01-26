@@ -11,6 +11,7 @@ import { USPSection } from '@/components/home/USPSection'
 import { ReviewsSlider } from '@/components/home/reviews/ReviewsSlider'
 import { ContactAboutSection } from '@/components/home/ContactAboutSection'
 import { Breadcrumbs } from '@/components/shared/Breadcrumbs'
+import { VansSearchLayout } from '@/components/vans/VansSearchLayout'
 
 export const metadata: Metadata = {
     title: 'Vans Over £500 Per Month | Luxury Van Leasing UK | Vanaways',
@@ -75,35 +76,25 @@ export default async function Budget500PlusPage({
         <div id="page">
             <Breadcrumbs />
             <div className="body">
-                <div className="search ctr">
-                    <MobileFilterButton />
+                <VansSearchLayout sidebar={<VanFilters manufacturers={manufacturers} />}>
+                    <VanSearchHeader
+                        title="Vans Over £500 Per Month"
+                        description="Top-tier van leasing over £500 per month. Our premium range includes the largest vans, highest specifications, and most advanced features available. Perfect for businesses requiring maximum capability."
+                        backgroundImage="/uploads/Manufacturers logos (5)-image().png"
+                    />
 
-                    <div className="search-content" data-module="Van.Size">
-                        <section className="search-aside">
-                            <VanFilters manufacturers={manufacturers} />
-                        </section>
+                    <VanSearchFilters />
 
-                        <div className="search-results">
-                            <VanSearchHeader
-                                title="Vans Over £500 Per Month"
-                                description="Top-tier van leasing over £500 per month. Our premium range includes the largest vans, highest specifications, and most advanced features available. Perfect for businesses requiring maximum capability."
-                                backgroundImage="/uploads/Manufacturers logos (5)-image().png"
-                            />
+                    <VanGrid vans={paginatedVans} />
 
-                            <VanSearchFilters />
-
-                            <VanGrid vans={paginatedVans} />
-
-                            <VanPagination
-                                currentPage={currentPage}
-                                totalPages={totalPages}
-                                totalResults={totalResults}
-                                perPage={perPage}
-                                baseUrl="/vans/budget/500+"
-                            />
-                        </div>
-                    </div>
-                </div>
+                    <VanPagination
+                        currentPage={currentPage}
+                        totalPages={totalPages}
+                        totalResults={totalResults}
+                        perPage={perPage}
+                        baseUrl="/vans/budget/500+"
+                    />
+                </VansSearchLayout>
 
                 <USPSection />
                 <ContactAboutSection />

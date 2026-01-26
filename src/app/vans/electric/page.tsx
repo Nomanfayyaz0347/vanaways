@@ -11,6 +11,7 @@ import { USPSection } from '@/components/home/USPSection'
 import { ReviewsSlider } from '@/components/home/reviews/ReviewsSlider'
 import { ContactAboutSection } from '@/components/home/ContactAboutSection'
 import { Breadcrumbs } from '@/components/shared/Breadcrumbs'
+import { VansSearchLayout } from '@/components/vans/VansSearchLayout'
 
 export const metadata: Metadata = {
     title: 'Electric Vans for Sale | EV Van Deals UK | Vanaways',
@@ -75,34 +76,28 @@ export default async function VansElectricPage({
         <div id="page">
             <Breadcrumbs />
             <div className="body">
-                <div className="search ctr">
-                    <MobileFilterButton />
+                <VansSearchLayout sidebar={<VanFilters manufacturers={manufacturers} />}>
+                    {/* Header */}
+                    <VanSearchHeader
+                        title="Electric Van Offers"
+                        className="nav-strip-grid-item--title"
+                    />
 
-                    <div className="search-content" data-module="Van.Size">
-                        <section className="search-aside">
-                            <VanFilters manufacturers={manufacturers} />
-                        </section>
+                    {/* Search Filters & Sort */}
+                    <VanSearchFilters />
 
-                        <div className="search-results">
-                            <VanSearchHeader
-                                title="Electric Van Offers"
-                                className="nav-strip-grid-item--title"
-                            />
+                    {/* Van Grid */}
+                    <VanGrid vans={paginatedVans} />
 
-                            <VanSearchFilters />
-
-                            <VanGrid vans={paginatedVans} />
-
-                            <VanPagination
-                                currentPage={currentPage}
-                                totalPages={totalPages}
-                                totalResults={totalResults}
-                                perPage={perPage}
-                                baseUrl="/vans/electric"
-                            />
-                        </div>
-                    </div>
-                </div>
+                    {/* Pagination Bottom */}
+                    <VanPagination
+                        currentPage={currentPage}
+                        totalPages={totalPages}
+                        totalResults={totalResults}
+                        perPage={perPage}
+                        baseUrl="/vans/electric"
+                    />
+                </VansSearchLayout>
 
                 <USPSection />
                 <ContactAboutSection />

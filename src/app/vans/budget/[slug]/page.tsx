@@ -12,6 +12,7 @@ import { USPSection } from '@/components/home/USPSection'
 import { ReviewsSlider } from '@/components/home/reviews/ReviewsSlider'
 import { ContactAboutSection } from '@/components/home/ContactAboutSection'
 import { Breadcrumbs } from '@/components/shared/Breadcrumbs'
+import { VansSearchLayout } from '@/components/vans/VansSearchLayout'
 
 // Budget configurations
 const BUDGET_RANGES = {
@@ -133,35 +134,25 @@ export default async function BudgetPage({
         <div id="page">
             <Breadcrumbs />
             <div className="body">
-                <div className="search ctr">
-                    <MobileFilterButton />
+                <VansSearchLayout sidebar={<VanFilters manufacturers={manufacturers} />}>
+                    <VanSearchHeader
+                        title={budget.title}
+                        description={budget.description}
+                        backgroundImage="/uploads/Manufacturers logos (5)-image().png"
+                    />
 
-                    <div className="search-content" data-module="Van.Size">
-                        <section className="search-aside">
-                            <VanFilters manufacturers={manufacturers} />
-                        </section>
+                    <VanSearchFilters />
 
-                        <div className="search-results">
-                            <VanSearchHeader
-                                title={budget.title}
-                                description={budget.description}
-                                backgroundImage="/uploads/Manufacturers logos (5)-image().png"
-                            />
+                    <VanGrid vans={paginatedVans} />
 
-                            <VanSearchFilters />
-
-                            <VanGrid vans={paginatedVans} />
-
-                            <VanPagination
-                                currentPage={currentPage}
-                                totalPages={totalPages}
-                                totalResults={totalResults}
-                                perPage={perPage}
-                                baseUrl={`/vans/budget/${slug}`}
-                            />
-                        </div>
-                    </div>
-                </div>
+                    <VanPagination
+                        currentPage={currentPage}
+                        totalPages={totalPages}
+                        totalResults={totalResults}
+                        perPage={perPage}
+                        baseUrl={`/vans/budget/${slug}`}
+                    />
+                </VansSearchLayout>
 
                 <USPSection />
                 <ContactAboutSection />

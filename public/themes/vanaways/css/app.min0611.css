@@ -11863,12 +11863,33 @@ img {
     .range-table {
         grid-template-columns: repeat(3, 1fr);
     }
+
+    .road-svg {
+        transform: scale(0.6) !important;
+    }
 }
 
 @media only screen and (max-width: 1280px) {
     .range-table {
         grid-template-columns: repeat(2, 1fr);
     }
+
+
+
+}
+
+@media only screen and (max-width: 1098px) {
+
+
+    .road-svg {
+        transform: scale(0.5) !important;
+        right: 0px !important;
+        left: -109px !important;
+        height: 450px !important;
+        bottom: -30px !important;
+        top: auto !important;
+    }
+
 }
 
 @media only screen and (max-width: 768px) {
@@ -20856,10 +20877,15 @@ section.guides-header.full-header-ctr {
         font-size: 9px;
     }
 
+    .deal-box-features .feature-list {
+        display: grid;
+        grid-template-columns: 30% 30% 30%;
+    }
+
     .road-svg {
         transform: scale(0.4) !important;
-        top: 58px !important;
-        left: -97px !important;
+        top: 124px !important;
+        left: -45px !important;
         margin: auto !important;
         width: 100% !important;
     }
